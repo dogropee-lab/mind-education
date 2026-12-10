@@ -433,6 +433,52 @@ input[type=range]:hover::-webkit-slider-thumb{transform:scale(1.12)}
 .step b{margin-bottom:0}.step.on b{margin-bottom:.15rem}
 .step{align-items:center}.step.on{align-items:start}
 .exp{align-items:stretch}.stage .cast{border-bottom:0;border-top:1px dashed var(--line);padding:.7rem 0 0;margin:0}.stage{justify-content:flex-start}
+.step span{max-height:none!important;opacity:1!important;overflow:visible}
+.step,.step.on{transform:none!important;align-items:start!important}
+.step b{margin-bottom:.15rem!important}
+.step{opacity:.55}.step.on{opacity:1}
+.castnote{min-height:calc(.85rem*1.55*3 + 1.1rem);display:flex;align-items:center}
+.stage .words .fw{height:2.8rem}
+
+/* v5 spacing */
+.pair{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) 2.2rem minmax(0,1fr);gap:.6rem;align-items:center}
+.turnarrow{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--gold-l);color:var(--gold-d)}
+.story .side{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.story .side small{margin-bottom:.35rem}
+nav.tabs .in{-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.side-sticky,.gauge,.pscroll{position:sticky;top:5.5rem}
+.storytabs{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (max-width:860px){.side-sticky,.gauge{position:static}.pscroll{position:relative;top:0}}
+.mm-cols{align-items:start}
+.mm-col{display:flex;flex-direction:column;gap:1rem}
+.mm-g ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.8rem}
+.steps{gap:.5rem}
+.castnote{margin-bottom:.2rem}
+.flip,.flip .in{min-height:10rem!important}
+.flip .f p{margin-bottom:.6rem}
+.qctrl{justify-content:flex-end}
+.qctrl .l:first-child{margin-right:auto}
+.disc .card{grid-template-columns:1.8rem minmax(0,1fr);gap:.6rem;align-items:start}
+.pledge{align-items:start}
+.pscroll{min-height:0;margin-top:1.2rem;padding:1.8rem 1.5rem 1.6rem}
+.pscroll .who{margin-top:.6rem}
+.oneline{grid-template-columns:auto minmax(0,1fr) auto;justify-content:start}
+@media (max-width:860px){
+ section{padding:2.6rem 1rem}
+ .pair{grid-template-columns:1fr}
+ .turnarrow{justify-self:center;transform:rotate(90deg)}
+ .mm{padding:1rem}.mm-b{padding:1rem .9rem}.mm-g{padding:.55rem .7rem}
+ .mm-g ul{grid-template-columns:1fr}
+ .mm-cols{grid-template-columns:1fr}
+ .key{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.9rem;row-gap:.25rem;padding:1.2rem}
+ .key .ill{grid-row:1/4;width:3rem;height:3rem;margin:0}
+ .qlist{padding:.7rem}.qrow{padding:.75rem .8rem}
+ .gauge{padding:1.1rem}.gauge svg{max-width:200px}
+ .qtop{margin-bottom:.6rem}
+ .story .snav{padding-top:.7rem}
+ .stage .cast{padding-top:.5rem}
+ .steps{padding:.9rem}
+}
 </style>
 </head>
 <body>
@@ -908,7 +954,7 @@ const STORIES=[
 (()=>{const tabs=$('#stabs'),box=$('#stories'),gb=[...document.querySelectorAll('#sgroup button')];let g=0;
  STORIES.forEach((s,i)=>{const b=document.createElement('button');b.role='tab';b.dataset.i=i;b.innerHTML=(s.p?AV(s.p[0]):`<svg aria-hidden="true"><use href="#${s.ic}"/></svg>`)+s.t;b.onclick=()=>sel(i);tabs.appendChild(b);
   const a=document.createElement('article');a.className='card story'+(s.solo?' solo':'');
-  a.innerHTML=`<div class="top"><h3>${s.p?`<span class="duo">${s.p.map(k=>AV(k)).join('')}</span>`:`<svg aria-hidden="true"><use href="#${s.ic}"/></svg>`}${s.t}</h3>${VL(s.t2)}</div>`+(s.solo?`<div class="say">${s.solo}</div>`:`<div class="side a"><small>하만의 조서로 볼 때</small>${s.a}</div><div class="side b"><small>두 번째 조서로 볼 때</small>${s.b}</div><blockquote class="verse-in">${V[s.v]}<cite>${s.r} (개역개정)</cite></blockquote>`)+`<div class="snav"><button class="pv">‹ 이전</button><span></span><button class="nx">다음 이야기 ›</button></div>`;box.appendChild(a)});
+  a.innerHTML=`<div class="top"><h3>${s.p?`<span class="duo">${s.p.map(k=>AV(k)).join('')}</span>`:`<svg aria-hidden="true"><use href="#${s.ic}"/></svg>`}${s.t}</h3>${VL(s.t2)}</div>`+(s.solo?`<div class="say">${s.solo}</div>`:`<div class="pair"><div class="side a"><small>하만의 조서로 볼 때</small>${s.a}</div><span class="turnarrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="side b"><small>두 번째 조서로 볼 때</small>${s.b}</div></div><blockquote class="verse-in">${V[s.v]}<cite>${s.r} (개역개정)</cite></blockquote>`)+`<div class="snav"><button class="pv">‹ 이전</button><span></span><button class="nx">다음 이야기 ›</button></div>`;box.appendChild(a)});
  const vis=()=>STORIES.map((s,j)=>j).filter(j=>STORIES[j].g===g);
  function sel(i,scroll){[...tabs.children].forEach((b,j)=>b.classList.toggle('on',i===j));[...box.children].forEach((a,j)=>a.classList.toggle('on',i===j));
   const v=vis(),k=v.indexOf(i),art=box.children[i],tb=tabs.children[i];art.querySelector('.snav span').textContent=`${k+1} / ${v.length}`;
@@ -944,7 +990,7 @@ const TURN=[
  const FACE=[AV('haman')+AV('mordecai'),'<svg viewBox="0 0 64 64"><use href="#sealR"/></svg><svg viewBox="0 0 64 64"><use href="#sealG"/></svg>','<svg viewBox="0 0 48 48"><use href="#ic-tent"/></svg>',AV('jesus')+AV('aeneas')];
  const TS=[122,721,180,1682];
  $('#mmRoot').innerHTML=`<svg viewBox="0 0 64 64" width="22" height="22"><use href="#sealG"/></svg>${MM.name}`;
- $('#mmCols').innerHTML=MM.children.map((b,i)=>`<div class="mm-b c${i} reveal"><h4><em>${i+1}</em>${b.name}</h4><div class="faces">${FACE[i]||''}</div>${(b.children||[]).map(n=>n.children?`<div class="mm-g"><b>${n.name}</b><ul>${n.children.map(l=>`<li>${l.name}</li>`).join('')}</ul></div>`:`<div class="mm-g"><b>${n.name}</b>${NOTE[n.name]?`<p>${NOTE[n.name]}</p>`:''}</div>`).join('')}${VL(TS[i])}</div>`).join('');
+ const card=(b,i)=>`<div class="mm-b c${i} reveal"><h4><em>${i+1}</em>${b.name}</h4><div class="faces">${FACE[i]||''}</div>${(b.children||[]).map(n=>n.children?`<div class="mm-g"><b>${n.name}</b><ul>${n.children.map(l=>`<li>${l.name}</li>`).join('')}</ul></div>`:`<div class="mm-g"><b>${n.name}</b>${NOTE[n.name]?`<p>${NOTE[n.name]}</p>`:''}</div>`).join('')}${VL(TS[i])}</div>`;$('#mmCols').innerHTML=`<div class="mm-col">${card(MM.children[0],0)}${card(MM.children[2],2)}</div><div class="mm-col">${card(MM.children[1],1)}${card(MM.children[3],3)}</div>`;
  document.querySelectorAll('.mm-b').forEach(el=>{io.observe(el);if(location.hash==='#all')el.classList.add('in')})})();
 
 /* verse cards */
