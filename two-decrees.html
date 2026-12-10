@@ -4,645 +4,696 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>두 가지 조서 · 에스더 8장 9-14절 · 마인드교육</title>
+<title>나는 어떤 조서를 보고 있나요? · 에스더 8장 마인드교육</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
-  --bg:#F6F1E6;--paper:#FFFDF8;--ink:#1B2033;--ink2:#4A4F62;--mute:#7A7568;--line:#E5DCC8;
-  --navy:#22386B;--navy-d:#152447;--navy-l:#E6ECF7;--navy-m:#C9D5EC;
-  --gold:#C28A1E;--gold-d:#8A6112;--gold-l:#FAF0D7;
-  --ash:#77716A;--ash-l:#EDE9E2;--red:#9E3B2E;--red-l:#F5E3DF;
-  --r:1.1rem;--sh:0 1px 2px rgba(27,32,51,.05),0 8px 28px rgba(27,32,51,.08);
+  --bg:#F7F2E7; --paper:#FFFFFF; --ink:#1B2236; --ink2:#4A5064; --line:#E7DFCD;
+  --navy:#2B4482; --navy-d:#18284F; --navy-l:#E8EDF7;
+  --gold:#C8952C; --gold-d:#8E6514; --gold-l:#FAF0D6;
+  --ash:#7B746A; --ash-l:#EFEBE4; --crim:#A23B2E; --crim-l:#F7E4E0;
+  --r:1.25rem; --sh:0 1px 2px rgba(24,40,79,.06),0 8px 28px rgba(24,40,79,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:clamp(15px,.5vw + 11.5px,18px)}
-body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;font-size:clamp(15px,0.55vw + 12px,18px)}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
 body *{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
-h1,h2,h3,h4{line-height:1.3;text-wrap:balance;letter-spacing:-.022em}
+h1,h2,h3,h4{line-height:1.3;text-wrap:balance;letter-spacing:-.02em}
 p,li,blockquote{text-wrap:pretty}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .nw{white-space:nowrap}
-svg.i{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--navy));z-index:90}
-
-/* top bar */
-header.bar{position:sticky;top:0;z-index:70;background:rgba(246,241,230,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-header.bar .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:1rem;padding:.55rem 1.2rem}
-header.bar .brand{font-weight:800;font-size:.92rem;white-space:nowrap;color:var(--navy-d);text-decoration:none}
-header.bar nav{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none;margin-left:auto;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 .8rem,#000 calc(100% - 1.6rem),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 .8rem,#000 calc(100% - 1.6rem),transparent);padding:0 1.2rem 0 .6rem}
-header.bar nav::-webkit-scrollbar{display:none}
-header.bar nav a{flex:none;white-space:nowrap;text-decoration:none;font-size:.84rem;font-weight:650;color:var(--ink2);padding:.38rem .8rem;border-radius:99px;transition:.2s}
-header.bar nav a:hover{background:var(--paper)}
-header.bar nav a.on{background:var(--navy-d);color:#fff}
-
-.wrap{max-width:1240px;margin:0 auto;padding:0 1.2rem}
-.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--navy));z-index:60}
+nav.tabs{position:sticky;top:0;z-index:50;background:rgba(247,242,231,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.tabs .bar{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:.3rem;padding-right:1rem}
+nav.tabs .in{flex:1;min-width:0;display:flex;gap:.4rem;overflow-x:auto;padding:.6rem 1rem;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 1rem,#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 1rem,#000 calc(100% - 2rem),transparent)}
+nav.tabs .in::after{content:'';flex:none;width:1.5rem}
+nav.tabs .in::-webkit-scrollbar{display:none}
+nav.tabs a,nav.tabs button{flex:none;white-space:nowrap;text-decoration:none;color:var(--ink2);font-size:.86rem;font-weight:600;padding:.42rem .85rem;border-radius:99px;border:1px solid transparent;transition:.2s}
+nav.tabs a:hover{background:var(--paper);border-color:var(--line)}
+nav.tabs a.on{background:var(--navy-d);color:#fff}
+nav.tabs .vbtn{flex:none;display:inline-flex;align-items:center;gap:.35rem;color:var(--crim);border-color:#EBCFC9;background:var(--paper)}
+nav.tabs .vbtn i{width:.95rem;height:.95rem;border-radius:50%;background:var(--crim);display:grid;place-items:center}
+nav.tabs .vbtn i::after{content:"";border-left:5px solid #fff;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent;margin-left:1px}
+section{max-width:1080px;margin:0 auto;padding:4.5rem 1.25rem;scroll-margin-top:3.4rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;color:var(--gold-d);letter-spacing:.06em;margin-bottom:.7rem}
+.eyebrow b{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--gold-l);font-size:.78rem}
+h2{font-size:clamp(1.55rem,2.4vw + .6rem,2.3rem);margin-bottom:.6rem}
+.lead{color:var(--ink2);font-size:1.02rem;max-width:44rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap;font-weight:700;padding:.8rem 1.35rem;border-radius:99px;background:var(--navy-d);color:#fff;transition:transform .15s,background .2s;text-decoration:none}
+.btn:hover{transform:translateY(-2px);background:var(--navy)}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;transform:none;cursor:default}
+.vlink{display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap;font-size:.8rem;font-weight:700;color:var(--crim);padding:.3rem .75rem .3rem .4rem;border-radius:99px;background:var(--paper);border:1px solid #EBCFC9;transition:.2s;font-variant-numeric:tabular-nums}
+.vlink i{width:1.15rem;height:1.15rem;border-radius:50%;background:var(--crim);display:grid;place-items:center;flex:none}
+.vlink i::after{content:"";border-left:6px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent;margin-left:2px}
+.vlink:hover{background:var(--crim);color:#fff}
+.vlink:hover i{background:#fff}.vlink:hover i::after{border-left-color:var(--crim)}
+.headrow{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap;font-weight:700;padding:.78rem 1.3rem;border-radius:99px;background:var(--navy-d);color:#fff;transition:transform .15s,background .2s,opacity .2s;text-decoration:none}
-.btn:hover{transform:translateY(-2px);background:var(--navy)}
-.btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
-.btn.gold{background:var(--gold-d);color:#fff}
-.btn.gold:hover{background:#6E4D0C}
-.btn:disabled{opacity:.38;transform:none;cursor:default}
-.vt{display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap;font-size:.78rem;font-weight:700;color:var(--navy);padding:.28rem .7rem .28rem .5rem;border-radius:99px;border:1px solid var(--navy-m);background:var(--paper);transition:.2s;font-variant-numeric:tabular-nums}
-.vt:hover{background:var(--navy-d);border-color:var(--navy-d);color:#fff}
-.vt svg{width:.9rem;height:.9rem}
-
 /* HERO */
-.hero{min-height:calc(100svh - 3.2rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:2.5rem;padding:3rem 0 2rem}
-.hero h1{font-size:clamp(2.3rem,4.6vw + .4rem,4.3rem);font-weight:850;margin:.6rem 0 1.1rem;letter-spacing:-.035em}
-.hero h1 em{font-style:normal;color:var(--navy);background:linear-gradient(transparent 64%,var(--gold-l) 0)}
-.hero .ref{font-size:1.02rem;color:var(--ink2);font-weight:600}
-.hero blockquote{margin:1.6rem 0 2rem;padding:1.1rem 1.3rem;border-left:4px solid var(--gold);background:var(--paper);border-radius:0 1rem 1rem 0;font-size:1.08rem;font-weight:650;box-shadow:var(--sh)}
-.hero blockquote small{display:block;margin-top:.35rem;font-size:.78rem;color:var(--mute);font-weight:600}
+.hero{min-height:calc(100svh - 3.2rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:2rem;padding-top:3rem}
+.hero h1{font-size:clamp(2.1rem,4.4vw + .5rem,4rem);font-weight:800;margin:.4rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--navy);background:linear-gradient(transparent 62%,var(--gold-l) 0)}
+.hero .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 2rem}
+.chip{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap;font-size:.8rem;font-weight:600;padding:.32rem .75rem;border-radius:99px;background:var(--paper);border:1px solid var(--line);color:var(--ink2)}
+.chip svg{width:.95rem;height:.95rem}
 .hero .cta{display:flex;gap:.6rem;flex-wrap:wrap}
-.hero-art{position:relative;aspect-ratio:1/1;width:100%;max-width:440px;justify-self:center}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center}
 .hero-art .halo{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 50% 45%,#fff 0,var(--gold-l) 55%,transparent 72%)}
-.hero-art svg{position:absolute}
-.bob{animation:bob 3.4s ease-in-out infinite}
+.mascot{position:absolute;inset:0;margin:auto;width:76%;height:76%}
+.bob{animation:bob 3.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-12px)}}
-.blink{animation:blink 4.6s infinite;transform-origin:center;transform-box:fill-box}
+.blink{animation:blink 4.5s infinite;transform-origin:center;transform-box:fill-box}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-.spark{animation:spark 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
-@keyframes spark{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
-.hop{animation:hop 1.5s cubic-bezier(.3,.7,.4,1) infinite}
-@keyframes hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-10px)}}
+.hop{animation:hop 1.4s cubic-bezier(.3,.7,.4,1) infinite}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1,1)}10%{transform:translateY(0) scale(1.06,.94)}45%{transform:translateY(-16px) scale(.97,1.03)}80%{transform:translateY(0) scale(1.04,.96)}}
+.twinkle{animation:tw 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+.scrollcue{display:inline-flex;gap:.4rem;align-items:center;color:var(--ink2);font-size:.85rem;margin-top:1rem}
 
-/* FLOW */
-#flow{padding:4rem 0 2rem}
-#flow h2,.sec-h h2{font-size:clamp(1.6rem,2.4vw + .6rem,2.4rem);margin:.4rem 0 .5rem}
-.lead{color:var(--ink2);font-size:1.02rem;max-width:44rem}
-.flow{margin-top:2rem;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;position:relative}
-.flow::before{content:"";position:absolute;left:4%;right:4%;top:2.05rem;height:2px;background:repeating-linear-gradient(90deg,var(--navy-m) 0 8px,transparent 8px 14px);z-index:0}
-.fstep{position:relative;z-index:1;text-align:left;display:flex;flex-direction:column;gap:.5rem;padding:0;transition:transform .2s}
-.fstep:hover{transform:translateY(-3px)}
-.fstep .dot{width:4.1rem;height:4.1rem;border-radius:50%;background:var(--paper);border:2px solid var(--navy-m);display:grid;place-items:center;color:var(--navy);box-shadow:var(--sh);transition:.2s}
-.fstep:hover .dot{background:var(--navy-d);color:#fff;border-color:var(--navy-d)}
-.fstep .dot svg{width:1.7rem;height:1.7rem}
-.fstep .no{font-size:.72rem;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
-.fstep b{font-size:1rem;line-height:1.35}
-.fstep span.t{font-size:.76rem;color:var(--mute);font-variant-numeric:tabular-nums}
+/* KEY */
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.key{padding:1.5rem;display:flex;flex-direction:column;gap:.6rem}
+.key .ill{width:3.4rem;height:3.4rem;margin-bottom:.2rem}
+.key .n{font-size:.78rem;font-weight:800;color:var(--gold-d);letter-spacing:.08em}
+.key h3{font-size:1.15rem}
+.key p{color:var(--ink2);font-size:.95rem}
+.oneline{margin-top:1.4rem;padding:1.4rem 1.6rem;border-radius:var(--r);background:var(--navy-d);color:#fff;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center}
+.oneline .q{font-size:2.6rem;line-height:1;color:var(--gold)}
+.oneline p{font-size:1.12rem;font-weight:600}
+.oneline .vlink{background:transparent;color:#F3D9A0;border-color:rgba(243,217,160,.4)}
 
-/* READ layout */
-#read{padding:2rem 0 3rem}
-.rgrid{display:grid;grid-template-columns:minmax(0,1fr) 23rem;gap:2.5rem;align-items:start}
-aside.side{position:sticky;top:4.2rem;display:flex;flex-direction:column;gap:.9rem}
-.pslot{position:relative;aspect-ratio:16/9;border-radius:var(--r);background:#0f1320}
-.pwrap{position:absolute;inset:0;border-radius:var(--r);overflow:hidden;background:#0f1320;box-shadow:var(--sh)}
-.pwrap iframe,#ytp{position:absolute;inset:0;width:100%;height:100%;border:0}
-.pwrap .ph{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none;color:#fff}
-.pwrap .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8}
-.pwrap .ph .play{position:relative;width:4rem;height:4rem;border-radius:50%;background:rgba(158,59,46,.95);display:grid;place-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.pwrap .close{display:none}
-.pwrap.float{position:fixed;inset:auto .8rem calc(.8rem + env(safe-area-inset-bottom)) auto;width:min(64vw,330px);aspect-ratio:16/9;height:auto;z-index:85;box-shadow:0 12px 40px rgba(0,0,0,.35);animation:fade .3s}
-.pwrap.float .close{display:grid;place-items:center;position:absolute;top:.35rem;right:.35rem;width:1.8rem;height:1.8rem;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;z-index:3;font-size:1rem;line-height:1}
-.pnote{font-size:.8rem;color:var(--ink2);line-height:1.6}
-.pnote a{color:var(--navy);font-weight:700}
-.toc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:.6rem}
-.toc button{width:100%;display:grid;grid-template-columns:1.9rem minmax(0,1fr) auto;gap:.6rem;align-items:center;text-align:left;padding:.5rem .55rem;border-radius:.75rem;font-size:.88rem;font-weight:650;color:var(--ink2);transition:.2s}
-.toc button i{font-style:normal;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--ash-l);font-size:.75rem;font-weight:800;color:var(--ink2);transition:.2s}
-.toc button small{font-size:.72rem;color:var(--mute);font-variant-numeric:tabular-nums}
-.toc button:hover{background:var(--bg)}
-.toc button.on{background:var(--navy-l);color:var(--navy-d)}
-.toc button.on i{background:var(--navy-d);color:#fff}
-
-/* passage */
-.passage{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem 1.9rem;box-shadow:var(--sh);margin-bottom:3.5rem}
-.passage h3{font-size:1.15rem;margin-bottom:1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}
-.passage ol{list-style:none;display:flex;flex-direction:column;gap:.55rem}
-.passage li{display:grid;grid-template-columns:1.8rem minmax(0,1fr);gap:.3rem;font-size:.98rem;line-height:1.85}
-.passage li b{color:var(--gold-d);font-size:.8rem;padding-top:.25rem}
-.passage .src{margin-top:1rem;font-size:.76rem;color:var(--mute)}
-
-/* movement */
-.mv{padding:1rem 0 3.5rem;scroll-margin-top:4rem}
-.mv-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.1rem;align-items:center;margin-bottom:1.4rem}
-.mv-h .badge{width:3.6rem;height:3.6rem;border-radius:1.1rem;background:var(--navy-d);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(21,36,71,.25)}
-.mv-h .badge svg{width:1.7rem;height:1.7rem}
-.mv-h .no{font-size:.76rem;font-weight:800;color:var(--gold-d);letter-spacing:.08em;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
-.mv-h h2{font-size:clamp(1.45rem,2vw + .6rem,2.05rem);margin-top:.15rem}
-.mv p.body{font-size:1.02rem;color:#2B3044;margin:.9rem 0}
-.mv p.body b{color:var(--navy-d)}
-.key{margin:1.5rem 0;padding:1.3rem 1.5rem;border-radius:var(--r);background:var(--navy-d);color:#fff;font-size:1.14rem;font-weight:700;line-height:1.6;position:relative;overflow:hidden}
-.key::after{content:"";position:absolute;right:-2rem;top:-2rem;width:7rem;height:7rem;border-radius:50%;background:radial-gradient(circle,rgba(194,138,30,.45),transparent 70%)}
-.key small{display:block;margin-top:.5rem;font-size:.78rem;font-weight:600;color:#C9D5EC}
-.q{margin:1.2rem 0;padding:1.1rem 1.3rem 1rem 1.3rem;border-radius:var(--r);background:var(--paper);border:1px solid var(--line);position:relative}
-.q::before{content:"“";position:absolute;left:.9rem;top:-.35rem;font-size:3rem;line-height:1;color:var(--gold);font-weight:800;font-family:Georgia,serif}
-.q p{padding-left:1.4rem;font-size:.97rem;color:#2B3044;line-height:1.85}
-.q .foot{padding-left:1.4rem;margin-top:.6rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.78rem;color:var(--mute);font-weight:650}
-.verse{margin:1.2rem 0;padding:1.1rem 1.3rem;border-radius:var(--r);background:var(--gold-l);border:1px solid #EAD6A6}
-.verse p{font-size:1rem;line-height:1.85;color:#3A2D10;font-weight:550}
-.verse cite{display:block;margin-top:.45rem;font-style:normal;font-size:.78rem;font-weight:800;color:var(--gold-d)}
-.panel{margin:1.6rem 0;background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--r) + .3rem);box-shadow:var(--sh);padding:1.5rem;position:relative;overflow:hidden}
-.panel-h{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
-.panel-h h4{font-size:1.05rem;display:flex;align-items:center;gap:.5rem}
-.panel-h h4 .tag{font-size:.7rem;font-weight:800;padding:.18rem .55rem;border-radius:99px;background:var(--navy-l);color:var(--navy);white-space:nowrap}
-
-/* tabernacle */
-.tab{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.2rem;align-items:stretch}
-.tab svg.map{width:100%;height:auto;display:block}
-.hot{cursor:pointer}
-.hot .ring{fill:rgba(194,138,30,.12);stroke:var(--gold);stroke-width:2.5;opacity:0;transition:opacity .2s}
-.hot:hover .ring,.hot.on .ring{opacity:1}
-.curtain{transition:opacity .9s}
-.tab.inside .curtain{opacity:0;pointer-events:none}
-.lbl{font-size:12.5px;font-weight:750;paint-order:stroke;stroke:rgba(255,253,248,.95);stroke-width:4px;stroke-linejoin:round}
-.tinfo{display:flex;flex-direction:column;gap:.55rem;padding:.3rem}
-.tinfo .ic{width:3rem;height:3rem;border-radius:.9rem;background:var(--navy-l);color:var(--navy);display:grid;place-items:center}
-.tinfo .ic svg{width:1.5rem;height:1.5rem}
-.tinfo h5{font-size:1.15rem}
-.tinfo p{color:var(--ink2);font-size:.95rem}
-.tinfo .ctrl{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap}
-.chips{display:flex;gap:.35rem;flex-wrap:wrap}
-.chips span{font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:99px;background:var(--ash-l);color:var(--mute);white-space:nowrap;transition:.3s}
-.chips span.seen{background:var(--navy-l);color:var(--navy)}
-
-/* stepper */
-.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.5rem;margin-bottom:1rem}
-.steps button{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.6rem .2rem;border-radius:.9rem;font-size:.78rem;font-weight:700;color:var(--mute);transition:.2s;text-align:center;line-height:1.3}
-.steps button .c{width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;background:var(--ash-l);color:var(--ash);transition:.25s}
-.steps button.dark.on .c{background:var(--ash);color:#fff}
-.steps button.bright.on .c{background:var(--gold);color:#fff}
-.steps button.on{color:var(--ink)}
-.steps button.past .c{background:var(--navy-l);color:var(--navy)}
-.stage{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;min-height:11rem;padding:1.2rem 1.3rem;border-radius:1rem;transition:background .5s}
-.stage.dark{background:linear-gradient(135deg,#EFECE6,#E4E0D8)}
-.stage.bright{background:linear-gradient(135deg,#FCF4DE,#F6E7BF)}
-.stage .mood{display:inline-flex;align-self:start;justify-self:start;gap:.35rem;align-items:center;font-size:.74rem;font-weight:800;padding:.22rem .65rem;border-radius:99px;background:rgba(255,255,255,.7);white-space:nowrap}
-.stage h5{font-size:1.2rem}
-.stage p{font-size:.96rem;color:#33384A}
-.stage .bar{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
-
-/* decree */
-.scrolls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;margin-top:.6rem}
-.scroll{position:relative;border-radius:.5rem;padding:2rem 1.3rem 1.5rem;background:linear-gradient(180deg,#F5EACF,#EBDDB6);box-shadow:inset 0 0 0 1px rgba(120,90,30,.22),0 6px 18px rgba(60,40,10,.1)}
-.scroll::before,.scroll::after{content:"";position:absolute;left:-.35rem;right:-.35rem;height:.9rem;border-radius:99px;background:linear-gradient(180deg,#B08446,#7A5426)}
-.scroll::before{top:-.3rem}.scroll::after{bottom:-.3rem}
-.scroll .who{font-size:.74rem;font-weight:800;letter-spacing:.06em;display:block;margin-bottom:.2rem}
-.scroll h5{font-size:1.05rem;margin-bottom:.6rem}
-.scroll .txt{font-size:.9rem;line-height:1.8;color:#3B2F1A}
-.scroll cite{display:block;font-style:normal;font-size:.74rem;font-weight:750;margin-top:.5rem;color:#7A5A26}
-.scroll.haman .who{color:var(--red)}
-.scroll.mord .who{color:var(--navy)}
-.seal{position:absolute;right:.9rem;bottom:.9rem;width:3.6rem;height:3.6rem}
-.scroll.mord{filter:grayscale(.75)}
-.scroll.mord .txt,.scroll.mord h5,.scroll.mord cite{opacity:.25;transition:opacity .8s 1s}
-.scroll.mord .lock{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:800;color:var(--navy-d);font-size:.95rem;transition:opacity .5s}
-.scroll.mord .lock span{background:rgba(255,253,248,.94);padding:.65rem 1rem;border-radius:.9rem;border:1.5px dashed var(--navy)}
-.scroll.mord .seal{transform:scale(2.4) rotate(-30deg);opacity:0;transition:transform .5s cubic-bezier(.3,1.6,.5,1) 1.5s,opacity .3s 1.5s}
-.dec.issued .scroll.mord{filter:none}
-.dec.issued .scroll.mord .txt,.dec.issued .scroll.mord h5,.dec.issued .scroll.mord cite{opacity:1}
-.dec.issued .scroll.mord .lock{opacity:0;pointer-events:none}
-.dec.issued .scroll.mord .seal{transform:none;opacity:1}
-.dec.issued .scroll.haman{filter:grayscale(.85);opacity:.6}
-.shake{animation:shake .5s}
-@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
-.courier{position:absolute;top:38%;left:-14rem;width:12rem;pointer-events:none;z-index:5}
-.dec.run .courier{animation:gallop 2.2s cubic-bezier(.45,.05,.55,.95) forwards}
-@keyframes gallop{to{left:calc(100% + 2rem)}}
-.courier .legs{animation:legs .25s linear infinite;transform-origin:center;transform-box:fill-box}
-@keyframes legs{50%{transform:scaleX(-1)}}
-.flips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-top:1.2rem}
-.fw{perspective:600px;height:4.2rem}
+/* DECREE EXPERIENCE */
+.exp{margin-top:2rem;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.2rem}
+.stage{padding:1rem;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.8rem;justify-content:center}
+.stage svg{width:100%;height:auto;display:block;border-radius:.9rem}
+.steps{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem}
+.step{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.7rem;align-items:start;padding:.7rem .8rem;border-radius:1rem;border:1px solid var(--line);opacity:.72;transition:.4s;line-height:1.55}
+.step.on{opacity:1;border-color:var(--navy);background:var(--navy-l)}
+.step i{font-style:normal;display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--paper);border:1px solid var(--line);font-weight:800;color:var(--navy)}
+.step b{display:block;margin-bottom:.15rem}
+.step span{font-size:.9rem;color:var(--ink2)}
+.steps .ctrl{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.tag{font-size:15px;font-weight:700;paint-order:stroke;stroke:rgba(255,250,238,.92);stroke-width:4px;stroke-linejoin:round}
+.night,.cloud,.winoff{transition:opacity 1.4s}
+.lit .night,.lit .cloud{opacity:0}
+.win{fill:#5A5E6B;transition:fill .5s}
+.win.on{fill:#FFD66B}
+.glow{opacity:0;transition:opacity .6s}
+.glow.on{opacity:1}
+.sun{transform:translateY(60px);transition:transform 2s ease;transform-box:fill-box}
+.lit .sun{transform:none}
+#dHaman{transition:filter .8s,opacity .8s;transform-box:fill-box;transform-origin:center}
+.s1 #dHaman{animation:shake .55s}
+.s2 #dHaman,.s3 #dHaman{filter:grayscale(.6);opacity:.75}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+#lockTag{opacity:0;transition:opacity .4s}
+.s1 #lockTag{opacity:1}
+#slot2{transition:opacity .4s}.s2 #slot2,.s3 #slot2{opacity:0}
+#dNew{opacity:0;transform:translateY(-16px);transition:opacity .6s,transform .6s;transform-box:fill-box}
+.s2 #dNew,.s3 #dNew{opacity:1;transform:none}
+#newSeal{transform:scale(2.6) rotate(-30deg);opacity:0;transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.3,1.6,.5,1) .7s,opacity .3s .7s}
+.s2 #newSeal,.s3 #newSeal{transform:none;opacity:1}
+#rider{opacity:0}
+.s3 #rider{opacity:1}
+.legs line{animation:leg .28s linear infinite alternate;transform-box:fill-box;transform-origin:top center}
+.legs line:nth-child(2n){animation-direction:alternate-reverse}
+@keyframes leg{from{transform:rotate(22deg)}to{transform:rotate(-22deg)}}
+.words{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.fw{perspective:600px;height:3.1rem}
 .fw .in{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d}
-.fw span{position:absolute;inset:0;display:grid;place-items:center;border-radius:.9rem;font-weight:800;font-size:1.02rem;backface-visibility:hidden;-webkit-backface-visibility:hidden;white-space:nowrap}
+.fw span{position:absolute;inset:0;display:grid;place-items:center;border-radius:.8rem;font-weight:800;backface-visibility:hidden;-webkit-backface-visibility:hidden;white-space:nowrap}
 .fw .f{background:var(--ash-l);color:var(--ash)}
-.fw .b{background:var(--navy-d);color:#fff;transform:rotateX(180deg)}
-.dec.issued .fw .in,.ends .fw.on .in{transform:rotateX(180deg)}
-.dec.issued .fw:nth-child(2) .in{transition-delay:.15s}.dec.issued .fw:nth-child(3) .in{transition-delay:.3s}
-.toast{margin-top:1rem;padding:.85rem 1.1rem;border-radius:.9rem;background:var(--red-l);color:var(--red);font-weight:700;display:none;font-size:.92rem}
-.toast.show{display:block;animation:fade .3s}
-.dctrl{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+.fw .b{background:var(--gold-l);color:var(--gold-d);transform:rotateX(180deg);border:1px solid #EAD39C}
+.flipped .fw .in{transform:rotateX(180deg)}
+.flipped .fw:nth-child(2) .in{transition-delay:.25s}.flipped .fw:nth-child(3) .in{transition-delay:.5s}
 
-/* law compare */
-.laws{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
-.law{border-radius:1rem;padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem}
-.law.a{background:var(--ash-l)}.law.b{background:var(--navy-l)}
-.law small{font-size:.72rem;font-weight:800;letter-spacing:.06em}
-.law.a small{color:var(--ash)}.law.b small{color:var(--navy)}
-.law h5{font-size:1.1rem}
-.law ul{list-style:none;display:flex;flex-direction:column;gap:.35rem}
-.law li{position:relative;padding-left:1.1rem;font-size:.92rem;color:#33384A}
-.law li::before{content:"";position:absolute;left:.1rem;top:.7em;width:.42rem;height:.42rem;border-radius:50%;background:currentColor;opacity:.45}
-.law .say{margin-top:auto;padding-top:.6rem;border-top:1px dashed rgba(0,0,0,.15);font-weight:750;font-size:.98rem}
-.law.a .say{color:var(--ash)}.law.b .say{color:var(--navy-d)}
-.ends .fw{cursor:pointer;height:5rem}
-.ends .fw span{flex-direction:column;gap:.1rem;font-size:.98rem;white-space:normal;text-align:center;padding:.4rem}
-.ends .fw span small{font-size:.7rem;font-weight:700;opacity:.75}
+/* STORIES */
+.sgroup{display:flex;gap:.6rem;align-items:center;margin:1.8rem 0 0;flex-wrap:wrap}
+.sgroup button{font-weight:800;font-size:.86rem;padding:.4rem .9rem;border-radius:99px;color:var(--ink2);border:1px solid var(--line);background:transparent;white-space:nowrap}
+.sgroup button.on{background:var(--gold-l);border-color:#EAD39C;color:var(--gold-d)}
+.storytabs{display:flex;gap:.5rem;overflow-x:auto;margin:.9rem 0 1rem;padding-bottom:.3rem;scrollbar-width:none}
+.storytabs::after{content:'';flex:none;width:1rem}
+@media (max-width:860px){.storytabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2.5rem),transparent)}}
+@media (min-width:861px){.storytabs{flex-wrap:wrap;overflow:visible}}
+.storytabs::-webkit-scrollbar{display:none}
+.storytabs button{flex:none;display:inline-flex;align-items:center;gap:.45rem;white-space:nowrap;padding:.55rem 1rem .55rem .65rem;border-radius:99px;border:1px solid var(--line);background:var(--paper);font-weight:700;font-size:.92rem;color:var(--ink2);transition:.2s}
+.storytabs button svg{width:1.5rem;height:1.5rem}
+.storytabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.story{display:none;padding:1.8rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.2rem 1.4rem}
+.story.on{display:grid;animation:fade .45s ease}
+.story .top{grid-column:1/-1;display:flex;gap:.9rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.story h3{font-size:1.35rem;display:flex;gap:.7rem;align-items:center}
+.story h3 svg{width:2.4rem;height:2.4rem;flex:none}
+.side{padding:1.2rem 1.3rem;border-radius:1rem;font-size:.97rem}
+.side.a{background:var(--ash-l)}
+.side.b{background:var(--navy-l)}
+.side small{display:flex;align-items:center;gap:.4rem;font-weight:800;font-size:.76rem;letter-spacing:.04em;margin-bottom:.45rem}
+.side small::before{content:"";width:.7rem;height:.7rem;border-radius:50%}
+.side.a small{color:var(--ash)}.side.a small::before{background:var(--crim)}
+.side.b small{color:var(--navy-d)}.side.b small::before{background:var(--gold)}
+.side q{quotes:none}
+.verse-in{grid-column:1/-1;border-left:4px solid var(--gold);padding:.65rem 1rem;background:var(--gold-l);border-radius:0 .8rem .8rem 0;font-size:.95rem}
+.verse-in cite{display:block;font-style:normal;font-weight:700;font-size:.8rem;color:var(--gold-d);margin-top:.2rem}
+.story.solo .say{grid-column:1/-1;font-size:1rem;padding:1.3rem 1.4rem 1.2rem 3rem;border-radius:1rem;background:var(--navy-l);position:relative}
+.story.solo .say::before{content:"“";position:absolute;left:1rem;top:.3rem;font-size:2.8rem;line-height:1;font-family:Georgia,serif;color:var(--gold);font-weight:700}
 
-/* lens */
-.lsw{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:.25rem;position:relative}
-.lsw button{position:relative;z-index:1;white-space:nowrap;padding:.5rem 1rem;border-radius:99px;font-weight:800;font-size:.86rem;color:var(--ink2);transition:color .3s}
-.lsw .pill{position:absolute;top:.25rem;bottom:.25rem;left:.25rem;width:calc(50% - .25rem);border-radius:99px;background:var(--ash);transition:transform .4s cubic-bezier(.4,.2,.2,1),background .4s}
-.lsw.j .pill{transform:translateX(100%);background:var(--navy-d)}
-.lsw button.on{color:#fff}
-.lenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
-.lc{border-radius:1rem;padding:1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;background:var(--ash-l);transition:background .5s}
-.lenses.j .lc{background:var(--navy-l)}
-.lc .who{font-size:.76rem;font-weight:800;color:var(--ink2);letter-spacing:.04em}
-.lc .say{font-weight:750;font-size:1.02rem;color:var(--ash);min-height:3.4em;transition:color .4s}
-.lenses.j .lc .say{color:var(--navy-d)}
-.lc .vt{align-self:flex-start;margin-top:auto}
+/* SAME SITUATION */
+.meta-wrap{margin-top:2rem;padding:2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:center}
+.meta-art{aspect-ratio:5/3;position:relative;border-radius:1rem;overflow:hidden;background:#EDE6D6}
+.meta-art svg{position:absolute;inset:0;width:100%;height:100%}
+.ms{transition:opacity .7s}
+input[type=range]{width:100%;accent-color:var(--navy);height:2rem;margin-top:.8rem}
+.ticks{display:grid;grid-template-columns:repeat(3,1fr);font-size:.82rem;font-weight:700;color:var(--ink2);margin-top:.2rem}
+.ticks span{transition:color .3s}.ticks span.on{color:var(--navy-d);font-weight:800}
+.ticks span:nth-child(2){text-align:center}.ticks span:nth-child(3){text-align:right}
+.meta-text h3{font-size:1.4rem;margin-bottom:.5rem}
+.meta-text p{color:var(--ink2)}
+.meta-text .verse-in{margin-top:1rem}
+.punch{margin-top:1.2rem;font-weight:800;font-size:1.05rem;color:var(--navy-d);padding:.8rem 1rem;border-radius:.9rem;background:var(--gold-l);display:none}
+.punch.show{display:block;animation:fade .4s}
+.flame{animation:fl 1.1s ease-in-out infinite alternate;transform-origin:bottom center;transform-box:fill-box}
+@keyframes fl{to{transform:scale(.85,1.12)}}
 
-/* exchange */
-.xch{display:grid;grid-template-columns:minmax(0,1fr) 4.5rem minmax(0,1fr);gap:.6rem;align-items:stretch}
-.xcol{border-radius:1rem;padding:1rem;display:flex;flex-direction:column;gap:.5rem;min-height:15rem}
-.xcol.j{background:var(--gold-l)}.xcol.u{background:var(--navy-l)}
-.xcol h5{font-size:.95rem;text-align:center;margin-bottom:.2rem}
-.xcol .slot{display:flex;flex-direction:column;gap:.45rem}
-.xi{display:block;text-align:center;font-weight:800;padding:.55rem .6rem;border-radius:.8rem;font-size:.95rem;transition:transform .9s cubic-bezier(.5,0,.2,1),background .6s,color .6s}
-.xi.bad{background:#fff;color:var(--ash);border:1px solid var(--line)}
-.xi.good{background:var(--navy-d);color:#fff}
-.xmid{display:grid;place-items:center}
-.xmid svg{width:3.4rem;height:3.4rem;color:var(--gold-d)}
-.xch.done .xmid svg{animation:spin .9s ease}
-@keyframes spin{to{transform:rotate(360deg)}}
+/* MINDMAP */
+.mm{margin-top:2rem;padding:1.6rem}
+.mm-root{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.05rem;padding:.7rem 1.1rem;border-radius:1rem;background:var(--ink);color:#fff;margin-bottom:1.2rem}
+.mm-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.mm-b{border-radius:1rem;padding:1rem;border:1px solid var(--line)}
+.mm-b.c0{background:var(--ash-l)}.mm-b.c1{background:var(--gold-l)}.mm-b.c2{background:#F1ECE1}.mm-b.c3{background:var(--navy-l)}
+.mm-b>h4{font-size:1rem;margin-bottom:.6rem;display:flex;gap:.5rem;align-items:center}
+.mm-b>h4 em{font-style:normal;display:grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:#fff;font-size:.78rem;color:var(--gold-d)}
+.mm-n{margin-top:.45rem}
+.mm-n>button{width:100%;text-align:left;display:grid;grid-template-columns:1.2rem minmax(0,1fr);gap:.35rem;align-items:start;font-weight:700;font-size:.92rem;padding:.5rem .6rem;border-radius:.7rem;background:rgba(255,255,255,.75);transition:.2s}
+.mm-n>button:hover{background:#fff}
+.mm-n>button .ar{transition:transform .25s;color:var(--ink2)}
+.mm-n.open>button .ar{transform:rotate(90deg)}
+.mm-n ul{list-style:none;display:none;padding:.35rem 0 .2rem .6rem}
+.mm-n.open ul{display:block;animation:fade .3s}
+.mm-n li{position:relative;padding:.22rem 0 .22rem 1.1rem;font-size:.9rem;color:var(--ink2)}
+.mm-n li::before{content:"";position:absolute;left:.15rem;top:.85em;width:.4rem;height:.4rem;border-radius:50%;background:currentColor;opacity:.5}
+.mm-tools{display:flex;gap:.5rem;float:right}
 
-/* choice */
-.choice{display:flex;flex-direction:column;gap:1rem}
-.cq{border:1px solid var(--line);border-radius:1rem;padding:1rem 1.1rem;background:var(--bg)}
-.cq h5{font-size:.98rem;margin-bottom:.6rem}
-.cq .opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem}
-.cq .opts button{text-align:left;padding:.75rem .9rem;border-radius:.85rem;border:1.5px solid var(--line);background:var(--paper);font-size:.93rem;font-weight:650;transition:.25s;line-height:1.55}
-.cq .opts button:hover{border-color:var(--navy)}
-.cq .opts button.pick{border-color:var(--navy-d);background:var(--navy-d);color:#fff}
-.cq .opts button.dim{opacity:.7}
-.cq .ans{display:none;margin-top:.7rem;font-size:.92rem;color:#2B3044;padding:.7rem .9rem;border-radius:.8rem;background:var(--gold-l)}
-.cq .ans.show{display:block;animation:fade .35s}
+/* VERSES */
+.verses{margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
+.flip{perspective:1200px;min-height:11.5rem;cursor:pointer}
+.flip .in{position:relative;width:100%;height:100%;min-height:11.5rem;transition:transform .7s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r);padding:1.3rem;display:flex;flex-direction:column}
+.flip .f{background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh)}
+.flip .f::after{content:"";position:absolute;right:1rem;top:1rem;width:1.7rem;height:1.7rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F6D27C,#C8952C 60%,#8E6514);opacity:.85}
+.flip .b{background:var(--navy-d);color:#fff;transform:rotateY(180deg)}
+.flip .ref{font-weight:800;font-size:.82rem;color:var(--gold-d);letter-spacing:.04em}
+.flip .f h4{font-size:1.15rem;margin:.5rem 0;padding-right:1.6rem}
+.flip .f p{font-size:.9rem;color:var(--ink2)}
+.flip .f .tap{margin-top:auto;font-size:.82rem;color:var(--navy);font-weight:700}
+.flip .b p{font-size:.95rem;line-height:1.75}
+.flip .b .ref{color:#F3D9A0;margin-top:auto;padding-top:.6rem}
 
-/* finale */
-.finale{margin-top:1.6rem;border-radius:calc(var(--r) + .3rem);padding:2.2rem 2rem;background:linear-gradient(135deg,var(--navy-d),#2B4583);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:center;position:relative;overflow:hidden}
-.finale p{font-size:1.25rem;font-weight:750;line-height:1.6}
-.finale small{display:block;margin-top:.6rem;color:#C9D5EC;font-size:.8rem}
-.finale svg.m{width:7rem;height:7.6rem}
+/* CHECK */
+.check{margin-top:2rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1.2rem}
+.qlist{padding:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.qrow{padding:.9rem 1rem;border-radius:1rem;border:1px solid var(--line)}
+.qrow p{font-weight:700;margin-bottom:.6rem;font-size:.95rem}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.seg button{padding:.6rem .7rem;border-radius:.75rem;border:1px solid var(--line);font-size:.86rem;font-weight:650;text-align:left;line-height:1.45;transition:.2s;background:var(--bg)}
+.seg button.a.on{background:var(--ash);color:#fff;border-color:var(--ash)}
+.seg button.b.on{background:var(--navy-d);color:#fff;border-color:var(--navy-d)}
+.gauge{padding:1.6rem;position:sticky;top:4.2rem;align-self:start;text-align:center}
+.gauge svg{width:100%;max-width:240px}
+.gauge h3{font-size:1.2rem;margin:.6rem 0 .4rem}
+.gauge p{color:var(--ink2);font-size:.92rem}
 
 /* QUIZ */
-.sec{padding:4.5rem 0;scroll-margin-top:3.6rem}
-.quiz{margin:2rem auto 0;padding:1.8rem;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--r) + .3rem);box-shadow:var(--sh);max-width:52rem}
+.quiz{margin-top:2rem;padding:1.8rem;position:relative}
 .qtop{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
-.qbar{flex:1;height:.45rem;background:var(--ash-l);border-radius:99px;overflow:hidden}
-.qbar i{display:block;height:100%;width:0;background:var(--navy-d);transition:width .4s}
+.qbar{flex:1;height:.5rem;background:var(--ash-l);border-radius:99px;overflow:hidden}
+.qbar i{display:block;height:100%;width:0;background:var(--navy);transition:width .4s}
 .qnum{font-weight:800;color:var(--ink2);font-size:.85rem;white-space:nowrap}
-.qtype{display:inline-block;font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:99px;background:var(--navy-l);color:var(--navy);margin-bottom:.6rem;white-space:nowrap}
-.qq{font-size:1.15rem;font-weight:700;margin-bottom:1.1rem}
-.opts2{display:flex;flex-direction:column;gap:.55rem}
-.opt{text-align:left;padding:.8rem 1rem .8rem 2.9rem;position:relative;border-radius:.95rem;border:1.5px solid var(--line);background:var(--bg);font-size:.96rem;transition:.2s}
-.opt::before{content:attr(data-k);position:absolute;left:.85rem;top:.8rem;width:1.45rem;height:1.45rem;border-radius:50%;display:grid;place-items:center;font-size:.74rem;font-weight:800;background:var(--paper);border:1px solid var(--line)}
+.qtype{display:inline-block;font-size:.74rem;font-weight:800;padding:.2rem .6rem;border-radius:99px;background:var(--navy-l);color:var(--navy);margin-bottom:.6rem;white-space:nowrap}
+.qq{font-size:1.2rem;font-weight:700;margin-bottom:1.2rem}
+.opts{display:flex;flex-direction:column;gap:.55rem}
+.opt{text-align:left;padding:.85rem 1rem .85rem 2.9rem;position:relative;border-radius:1rem;border:1.5px solid var(--line);background:var(--bg);font-size:.97rem;transition:.2s}
+.opt::before{content:attr(data-k);position:absolute;left:.85rem;top:.82rem;width:1.45rem;height:1.45rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;background:var(--paper);border:1px solid var(--line)}
 .opt:hover:not(:disabled){border-color:var(--navy)}
 .opt.sel{border-color:var(--ink);background:#fff}
-.opt.ok{border-color:#2F7D55;background:#DDF0E4}
-.opt.no{border-color:var(--red);background:var(--red-l)}
+.opt.ok{border-color:#3C7A52;background:#E2F1E6}
+.opt.no{border-color:var(--crim);background:var(--crim-l)}
+.opt .why[hidden]{display:none}
 .opt .why{display:block;font-size:.85rem;color:var(--ink2);margin-top:.35rem}
-.qin{width:100%;font:inherit;font-size:16px;padding:.8rem 1rem;border-radius:.95rem;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.qin{width:100%;font:inherit;font-size:16px;padding:.85rem 1rem;border-radius:1rem;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
 textarea.qin{min-height:6rem;resize:vertical}
-.fb{margin-top:1rem;padding:1rem 1.1rem;border-radius:.95rem;display:none;font-size:.95rem}
+.fb{margin-top:1rem;padding:1rem 1.1rem;border-radius:1rem;display:none;font-size:.95rem}
 .fb.show{display:block;animation:fade .35s}
-.fb.good{background:#DDF0E4}.fb.bad{background:var(--red-l)}.fb.info{background:var(--navy-l)}
+.fb.good{background:#E2F1E6}.fb.bad{background:var(--crim-l)}.fb.info{background:var(--navy-l)}
 .fb ul{margin:.4rem 0 0 1.1rem}
-.fb .vt{margin-top:.7rem}
+.fb .vlink{margin-top:.7rem}
 .qctrl{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem;justify-content:space-between}
 .qctrl .l{display:flex;gap:.5rem;flex-wrap:wrap}
 .hint{display:none;margin-top:.8rem;font-size:.9rem;color:var(--ink2);padding:.7rem 1rem;border:1px dashed var(--gold);border-radius:.8rem;background:var(--gold-l)}
 .hint.show{display:block}
 .result{text-align:center;padding:1.5rem .5rem}
-.result .big{font-size:3.2rem;font-weight:850;color:var(--navy-d)}
-.quiz-m{position:absolute;right:1.4rem;top:-4.2rem;width:4.6rem;height:5rem}
+.result .big{font-size:3.4rem;font-weight:800;color:var(--navy)}
+.quiz-mascot{position:absolute;right:1.2rem;top:-3.6rem;width:4.4rem;height:4.8rem}
 
 /* TALK */
 .disc{margin-top:2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-.dq{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.8rem}
-.dq .no{font-weight:850;font-size:1.25rem;color:var(--gold)}
-.dq h4{font-size:1rem;margin-bottom:.25rem}
-.dq p{font-size:.9rem;color:var(--ink2)}
-.pledge{margin-top:1.4rem;padding:1.6rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:calc(var(--r) + .3rem);box-shadow:var(--sh)}
-.pledge label{font-weight:700;display:block;margin:.8rem 0 .4rem;font-size:.92rem}
+.disc .card{padding:1.4rem;display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.8rem}
+.disc .no{font-weight:800;font-size:1.3rem;color:var(--gold)}
+.disc h4{font-size:1.02rem;margin-bottom:.3rem}
+.disc p{font-size:.9rem;color:var(--ink2)}
+.pledge{margin-top:1.4rem;padding:1.6rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.6rem;align-items:center}
+.pledge label{font-weight:700;display:block;margin:.8rem 0 .45rem;font-size:.95rem}
 .pledge label:first-child{margin-top:0}
-.pscroll{position:relative;border-radius:.5rem;padding:2.1rem 1.5rem 1.9rem;background:linear-gradient(180deg,#F5EACF,#EBDDB6);box-shadow:inset 0 0 0 1px rgba(120,90,30,.22),0 10px 26px rgba(60,40,10,.14);min-height:15rem;display:flex;flex-direction:column;gap:.7rem}
-.pscroll::before,.pscroll::after{content:"";position:absolute;left:-.35rem;right:-.35rem;height:.9rem;border-radius:99px;background:linear-gradient(180deg,#B08446,#7A5426)}
-.pscroll::before{top:-.3rem}.pscroll::after{bottom:-.3rem}
-.pscroll small{font-weight:800;letter-spacing:.08em;color:#7A5A26;font-size:.72rem}
-.pscroll .old{color:var(--ash);text-decoration:line-through;text-decoration-color:var(--red);font-size:.95rem}
+.pscroll{position:relative;border-radius:.4rem;margin:.6rem .3rem;padding:2.2rem 1.6rem 2rem;background:linear-gradient(180deg,#FBF3DD,#EEDDB3);box-shadow:inset 0 0 0 1px rgba(142,101,20,.22),0 10px 26px rgba(60,40,10,.14);min-height:15rem;display:flex;flex-direction:column;gap:.6rem}
+.pscroll::before,.pscroll::after{content:"";position:absolute;left:-.45rem;right:-.45rem;height:1rem;border-radius:99px;background:linear-gradient(180deg,#C99A55,#7A5426)}
+.pscroll::before{top:-.4rem}.pscroll::after{bottom:-.4rem}
+.pscroll small{font-weight:800;letter-spacing:.08em;color:var(--gold-d);font-size:.74rem}
+.pscroll .old{color:var(--ash);text-decoration:line-through;text-decoration-color:var(--crim);font-size:.95rem}
 .pscroll .new{font-size:1.15rem;font-weight:800;color:var(--navy-d);line-height:1.55}
-.pscroll .who{margin-top:auto;font-size:.8rem;color:#7A5A26;font-weight:700}
-.pscroll .seal{opacity:0;transform:scale(2.2) rotate(-25deg)}
+.pscroll .who{margin-top:auto;font-size:.82rem;color:var(--gold-d);font-weight:700;padding-right:4rem}
+.pscroll .seal{position:absolute;right:1.1rem;bottom:1.1rem;width:3.6rem;height:3.6rem;opacity:0;transform:scale(2.2) rotate(-25deg)}
 .pscroll.stamped .seal{animation:stamp .5s cubic-bezier(.3,1.6,.5,1) forwards}
 @keyframes stamp{to{opacity:1;transform:none}}
-footer{border-top:1px solid var(--line);padding:2.2rem 0 4rem;color:var(--mute);font-size:.8rem;line-height:1.7}
+footer{max-width:1080px;margin:0 auto;padding:2.5rem 1.25rem 4rem;color:var(--ash);font-size:.82rem;border-top:1px solid var(--line)}
 
-@media (max-width:1080px){
-  .rgrid{grid-template-columns:minmax(0,1fr)}
-  aside.side{position:relative;top:0;order:-1}
-  .toc{display:none}
-}
+/* VIDEO MODAL */
+.fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:70;display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem .55rem .55rem;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:.88rem;box-shadow:0 10px 30px rgba(24,40,79,.3);transform:translateY(160%);transition:transform .4s cubic-bezier(.3,1.3,.5,1)}
+.fab.show{transform:none}
+.fab i{width:2rem;height:2rem;border-radius:50%;background:var(--crim);display:grid;place-items:center}
+.fab i::after{content:"";border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:3px}
+.vm{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(15,20,36,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.vm.open{display:flex;animation:fade .3s}
+.vm .box{position:relative;width:min(960px,100%,calc((100svh - 13rem)*16/9));max-height:calc(100svh - 2rem);overflow:auto;background:var(--paper);border-radius:1.3rem;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.vm .player{position:relative;aspect-ratio:16/9;background:#0F1424;border-radius:1.3rem 1.3rem 0 0;overflow:hidden}
+.vm .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vm .player a.ph{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-decoration:none}
+.vm .player a.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.vm .player a.ph span{position:relative;background:rgba(15,20,36,.8);padding:.8rem 1.1rem;border-radius:.9rem;font-weight:700;font-size:.92rem;max-width:80%;text-align:center}
+.vm .ch{padding:1rem 1.2rem 1.2rem}
+.vm .ch .hd{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem}
+#chap{display:grid;grid-template-columns:repeat(auto-fill,minmax(13.5rem,1fr));gap:.25rem .5rem}
+.vm .ch h4{font-size:.98rem;margin-bottom:.1rem}
+.vm .ch .sub{font-size:.8rem;color:var(--ash)}
+.vm .ch button.c{display:grid;grid-template-columns:3.1rem minmax(0,1fr);gap:.4rem;align-items:start;text-align:left;padding:.5rem .55rem;border-radius:.7rem;font-size:.88rem;font-weight:650;color:var(--ink2);transition:.2s;line-height:1.45}
+.vm .ch button.c small{font-variant-numeric:tabular-nums;color:var(--crim);font-weight:800;font-size:.8rem;padding-top:.05rem}
+.vm .ch button.c:hover,.vm .ch button.c.on{background:var(--navy-l);color:var(--navy-d)}
+.vm .x{position:absolute;top:.7rem;right:.7rem;width:2.6rem;height:2.6rem;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;font-size:1.4rem;line-height:1;color:var(--ink);box-shadow:var(--sh);z-index:2}
+
 @media (max-width:860px){
-  .hero{grid-template-columns:1fr;min-height:auto;padding-top:1.6rem;gap:1rem}
-  .hero-art{max-width:220px;order:-1}
-  header.bar .brand{display:none}
-  header.bar nav{margin-left:0}
-  .flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
-  .flow::before{display:none}
-  .fstep{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.2rem .7rem;align-items:center}
-  .fstep .dot{width:3.2rem;height:3.2rem;grid-row:span 3}
-  .fstep .dot svg{width:1.35rem;height:1.35rem}
-  .tab,.laws,.scrolls,.pledge,.disc{grid-template-columns:1fr}
-  .lenses{grid-template-columns:1fr}
-  .lc .say{min-height:0}
-  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .cq .opts{grid-template-columns:1fr}
-  .xch{grid-template-columns:minmax(0,1fr) 2.6rem minmax(0,1fr)}
-  .xmid svg{width:2.2rem;height:2.2rem}
-  .finale{grid-template-columns:1fr;padding:1.7rem 1.4rem}
-  .finale svg.m{width:5rem;height:5.4rem;justify-self:end;margin-top:-1rem}
-  .passage{padding:1.4rem 1.2rem}
-  .panel{padding:1.2rem}
+  section{padding:3.4rem 1.1rem}
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:2rem}
+  .hero-art{max-width:240px;order:-1}
+  .keys,.disc{grid-template-columns:1fr}
+  .mm-cols{grid-template-columns:1fr}
+  .exp,.check,.meta-wrap,.pledge{grid-template-columns:1fr}
+  .meta-wrap{padding:1.3rem}
+  .story{grid-template-columns:1fr;padding:1.3rem}
+  .gauge{position:static}
+  .seg{grid-template-columns:1fr}
   .quiz{padding:1.3rem}
-  .quiz-m{top:-3.6rem;width:3.8rem;height:4.1rem}
-  .mv-h .badge{width:3rem;height:3rem;border-radius:.9rem}
+  .quiz-mascot{top:-3rem;width:3.6rem;height:4rem}
+  .mm-tools{float:none;margin-bottom:.8rem}
+  .oneline{grid-template-columns:auto minmax(0,1fr)}
+  .oneline .vlink{grid-column:2;justify-self:start}
+  .vm{padding:0;align-items:flex-end}
+  .vm .box{width:100%;border-radius:1.2rem 1.2rem 0 0;max-height:92svh}
+  .vm .player{border-radius:1.2rem 1.2rem 0 0}
+  .vm .x{top:.6rem;right:.6rem;width:2.2rem;height:2.2rem}
+  .fab span{display:none}
+  .fab{padding:.5rem}
 }
-@media (max-width:420px){.flow{grid-template-columns:1fr}.flips{gap:.4rem}.fw span{font-size:.92rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div id="prog"></div>
+<nav class="tabs" aria-label="목차"><div class="bar"><div class="in">
+  <a href="#home">처음</a><a href="#key">핵심 메시지</a><a href="#exp">조서 체험</a><a href="#story">이야기</a><a href="#turn">마음의 반전</a><a href="#map">마인드맵</a><a href="#verse">말씀 카드</a><a href="#check">조서 점검</a><a href="#quiz">퀴즈</a><a href="#talk">나눔·새 조서</a>
+</div><button class="vbtn" data-v="0"><i></i>설교 영상</button></div></nav>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
-  <linearGradient id="gPaper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF1D6"/><stop offset="1" stop-color="#E7D3A2"/></linearGradient>
-  <radialGradient id="gRod" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#E2B66E"/><stop offset=".6" stop-color="#9C6B30"/><stop offset="1" stop-color="#5E3C14"/></radialGradient>
-  <radialGradient id="gSeal" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#F6D27C"/><stop offset=".55" stop-color="#C28A1E"/><stop offset="1" stop-color="#7E5A12"/></radialGradient>
-  <radialGradient id="gWax" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#D9776A"/><stop offset=".55" stop-color="#9E3B2E"/><stop offset="1" stop-color="#5E1C14"/></radialGradient>
-  <radialGradient id="gShadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1B2033" stop-opacity=".22"/><stop offset="1" stop-color="#1B2033" stop-opacity="0"/></radialGradient>
-  <symbol id="sealG" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="url(#gSeal)"/><circle cx="32" cy="32" r="21" fill="none" stroke="#7E5A12" stroke-width="2" stroke-dasharray="3 3"/><path d="M20 38 L24 24 L32 32 L40 24 L44 38 Z" fill="#FFF3D0" opacity=".9"/><ellipse cx="24" cy="22" rx="7" ry="4" fill="#fff" opacity=".35"/></symbol>
-  <symbol id="sealR" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="url(#gWax)"/><circle cx="32" cy="32" r="21" fill="none" stroke="#5E1C14" stroke-width="2" stroke-dasharray="3 3"/><path d="M20 38 L24 24 L32 32 L40 24 L44 38 Z" fill="#F6C9C0" opacity=".85"/></symbol>
-  <symbol id="scrolly" viewBox="0 0 200 220">
+  <linearGradient id="gPaper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDF6E2"/><stop offset="1" stop-color="#EBD7A6"/></linearGradient>
+  <linearGradient id="gRod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0B774"/><stop offset=".5" stop-color="#A2722F"/><stop offset="1" stop-color="#6A4416"/></linearGradient>
+  <radialGradient id="gGold" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#FBE2A0"/><stop offset=".5" stop-color="#C8952C"/><stop offset="1" stop-color="#7E5A12"/></radialGradient>
+  <radialGradient id="gWax" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#DE8274"/><stop offset=".55" stop-color="#A23B2E"/><stop offset="1" stop-color="#5E1C14"/></radialGradient>
+  <radialGradient id="gShadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#18284F" stop-opacity=".26"/><stop offset="1" stop-color="#18284F" stop-opacity="0"/></radialGradient>
+  <symbol id="sealG" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="url(#gGold)"/><circle cx="32" cy="32" r="22" fill="none" stroke="#7E5A12" stroke-width="2" stroke-dasharray="2.5 3"/><path d="M19 39 L22 24 L28 31 L32 21 L36 31 L42 24 L45 39 Z" fill="#FFF4D4"/><ellipse cx="22" cy="20" rx="8" ry="4" fill="#fff" opacity=".4" transform="rotate(-25 22 20)"/></symbol>
+  <symbol id="sealR" viewBox="0 0 64 64"><path d="M32 3 C44 5 58 12 60 26 C63 40 54 58 36 61 C20 63 6 54 4 38 C2 22 16 2 32 3Z" fill="url(#gWax)"/><circle cx="32" cy="32" r="20" fill="none" stroke="#5E1C14" stroke-width="2" stroke-dasharray="2.5 3"/><path d="M19 39 L22 24 L28 31 L32 21 L36 31 L42 24 L45 39 Z" fill="#F4C3B9" opacity=".9"/></symbol>
+  <!-- mascot: royal decree scroll -->
+  <symbol id="joseo" viewBox="0 0 200 220">
     <ellipse cx="100" cy="208" rx="58" ry="9" fill="url(#gShadow)"/>
-    <rect x="44" y="40" width="112" height="146" rx="10" fill="url(#gPaper)" stroke="#B08446" stroke-width="2"/>
-    <rect x="34" y="28" width="132" height="20" rx="10" fill="url(#gRod)"/><rect x="34" y="178" width="132" height="20" rx="10" fill="url(#gRod)"/>
-    <circle cx="34" cy="38" r="9" fill="url(#gSeal)"/><circle cx="166" cy="38" r="9" fill="url(#gSeal)"/><circle cx="34" cy="188" r="9" fill="url(#gSeal)"/><circle cx="166" cy="188" r="9" fill="url(#gSeal)"/>
-    <path d="M62 66 h76 M62 78 h60" stroke="#C4A671" stroke-width="3" stroke-linecap="round"/>
-    <g class="blink"><ellipse cx="80" cy="112" rx="7" ry="9.5" fill="#1B2033"/><ellipse cx="120" cy="112" rx="7" ry="9.5" fill="#1B2033"/><circle cx="82.5" cy="108" r="2.6" fill="#fff"/><circle cx="122.5" cy="108" r="2.6" fill="#fff"/></g>
-    <ellipse cx="66" cy="132" rx="9" ry="5.5" fill="#F19A7A" opacity=".55"/><ellipse cx="134" cy="132" rx="9" ry="5.5" fill="#F19A7A" opacity=".55"/>
-    <path d="M88 134 Q100 146 112 134" stroke="#1B2033" stroke-width="4" fill="none" stroke-linecap="round"/>
-    <use href="#sealG" x="118" y="146" width="30" height="30"/>
+    <path d="M52 44 H148 V180 H52 Z" fill="url(#gPaper)"/>
+    <path d="M52 44 H148 V180 H52 Z" fill="none" stroke="#C9A462" stroke-width="2"/>
+    <rect x="38" y="28" width="124" height="22" rx="11" fill="url(#gRod)"/>
+    <rect x="38" y="174" width="124" height="22" rx="11" fill="url(#gRod)"/>
+    <circle cx="38" cy="39" r="10" fill="url(#gGold)"/><circle cx="162" cy="39" r="10" fill="url(#gGold)"/>
+    <circle cx="38" cy="185" r="10" fill="url(#gGold)"/><circle cx="162" cy="185" r="10" fill="url(#gGold)"/>
+    <path d="M86 28 L90 14 L96 22 L100 10 L104 22 L110 14 L114 28 Z" fill="url(#gGold)" stroke="#8E6514" stroke-width="1.2"/>
+    <ellipse cx="72" cy="62" rx="14" ry="6" fill="#fff" opacity=".55"/>
+    <g class="blink"><ellipse cx="80" cy="104" rx="7.5" ry="10" fill="#1B2236"/><ellipse cx="120" cy="104" rx="7.5" ry="10" fill="#1B2236"/><circle cx="82.5" cy="100" r="2.6" fill="#fff"/><circle cx="122.5" cy="100" r="2.6" fill="#fff"/></g>
+    <ellipse cx="66" cy="124" rx="9.5" ry="5.5" fill="#F19A7A" opacity=".55"/><ellipse cx="134" cy="124" rx="9.5" ry="5.5" fill="#F19A7A" opacity=".55"/>
+    <path d="M89 126 Q100 137 111 126" stroke="#1B2236" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M70 150 H130 M78 160 H122" stroke="#D5B77C" stroke-width="3.5" stroke-linecap="round"/>
+    <use href="#sealG" x="122" y="136" width="34" height="34"/>
   </symbol>
-  <!-- line icon set -->
-  <symbol id="i-tent" viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M10 20v-6h4v6"/></symbol>
-  <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M7 4h11a2 2 0 0 1 2 2v1h-4M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7"/><path d="M9 9h6M9 13h6M9 17h3"/></symbol>
-  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
-  <symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M4 14a8 8 0 0 0 16 0"/></symbol>
-  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-3 5-3 8a6 6 0 0 0 6 6z"/></symbol>
-  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5L3 8z"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
-  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16l-1 4zM14 7l3 3"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="i-door" viewBox="0 0 24 24"><path d="M5 21V4h14v17M3 21h18"/><circle cx="15" cy="13" r="1"/></symbol>
-  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M4 21h16M6 21v-6h12v6"/><path d="M12 15c-2 0-3-1.5-3-3 0-2 3-3 3-6 1 2 3 3 3 6 0 1.5-1 3-3 3z"/></symbol>
-  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
-  <symbol id="i-bread" viewBox="0 0 24 24"><path d="M4 11a4 4 0 0 1 3-6h10a4 4 0 0 1 3 6v8H4v-8z"/><path d="M9 9v3M15 9v3"/></symbol>
-  <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M12 21v-9M8 21h8M6 6v3a6 6 0 0 0 12 0V6M12 3v3"/></symbol>
-  <symbol id="i-pray" viewBox="0 0 24 24"><path d="M12 3c-1 4 0 6 1 8M12 3c1 4 0 6-1 8M7 21v-4l5-6 5 6v4"/></symbol>
-  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 9h18v10H3zM5 9V6h14v3M3 13h18"/></symbol>
+  <!-- duotone story icons (48x48) -->
+  <symbol id="ic-people" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E8EDF7"/><circle cx="17" cy="19" r="5" fill="#2B4482"/><circle cx="31" cy="19" r="5" fill="#C8952C"/><path d="M8 36c1-7 5-10 9-10s8 3 9 10z" fill="#2B4482"/><path d="M22 36c1-7 5-10 9-10s8 3 9 10z" fill="#C8952C"/></symbol>
+  <symbol id="ic-mat" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E8EDF7"/><rect x="9" y="27" width="30" height="6" rx="3" fill="#C8952C"/><circle cx="15" cy="23" r="4" fill="#2B4482"/><path d="M19 21h16a3 3 0 0 1 3 3v3H19z" fill="#2B4482"/><path d="M24 9v8M20 13h8" stroke="#C8952C" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="ic-cal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FAF0D6"/><rect x="11" y="13" width="26" height="23" rx="4" fill="#fff" stroke="#2B4482" stroke-width="2.4"/><rect x="11" y="13" width="26" height="7" rx="3" fill="#2B4482"/><path d="M17 10v6M31 10v6" stroke="#2B4482" stroke-width="2.4" stroke-linecap="round"/><text x="24" y="32" text-anchor="middle" font-size="10" font-weight="800" fill="#8E6514">19</text></symbol>
+  <symbol id="ic-hosp" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E8EDF7"/><rect x="12" y="14" width="24" height="22" rx="3" fill="#2B4482"/><rect x="21" y="18" width="6" height="14" rx="1.5" fill="#fff"/><rect x="17" y="22" width="14" height="6" rx="1.5" fill="#fff"/><circle cx="35" cy="14" r="5" fill="#C8952C"/></symbol>
+  <symbol id="ic-whole" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FAF0D6"/><path d="M24 9l12 5v9c0 8-5 13-12 16-7-3-12-8-12-16v-9z" fill="#2B4482"/><path d="M18 24l4 4 8-9" stroke="#F3D9A0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FAF0D6"/><ellipse cx="24" cy="31" rx="11" ry="4" fill="#8E6514"/><ellipse cx="24" cy="27" rx="11" ry="4" fill="#C8952C"/><ellipse cx="24" cy="22" rx="11" ry="4" fill="#8E6514"/><ellipse cx="24" cy="18" rx="11" ry="4" fill="#E0B05A"/><path d="M33 9l1.2 2.8L37 13l-2.8 1.2L33 17l-1.2-2.8L29 13l2.8-1.2z" fill="#2B4482"/></symbol>
+  <symbol id="ic-storm" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#EFEBE4"/><path d="M14 26a6 6 0 0 1 1-12 8 8 0 0 1 15-1 6 6 0 0 1 3 13z" fill="#7B746A"/><path d="M25 27l-4 7h5l-3 6" stroke="#C8952C" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-tent" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FAF0D6"/><rect x="9" y="18" width="30" height="17" rx="2" fill="#fff" stroke="#C8952C" stroke-width="2"/><path d="M14 18v17M19 18v17M29 18v17M34 18v17" stroke="#EAD9B2" stroke-width="1.6"/><rect x="21" y="22" width="6" height="13" fill="#2B4482"/><path d="M24 9l3 5h-6z" fill="#2B4482"/></symbol>
+  <symbol id="ic-doc" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E8EDF7"/><path d="M15 30a9 9 0 0 0 18 0" stroke="#2B4482" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M15 12v18M33 12v10" stroke="#2B4482" stroke-width="2.6" stroke-linecap="round"/><circle cx="33" cy="25" r="4" fill="#C8952C"/></symbol>
+  <symbol id="ic-forum" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#E8EDF7"/><rect x="10" y="18" width="28" height="18" rx="3" fill="#2B4482"/><path d="M19 18v-3a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3" stroke="#2B4482" stroke-width="2.4" fill="none"/><rect x="10" y="25" width="28" height="3" fill="#C8952C"/></symbol>
+  <symbol id="ic-sprout" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#FAF0D6"/><path d="M24 38V22" stroke="#2B4482" stroke-width="2.8" stroke-linecap="round"/><path d="M24 24c0-7-6-11-12-10 0 7 5 11 12 10z" fill="#2B4482"/><path d="M24 22c0-6 5-10 11-9 0 6-4 10-11 9z" fill="#C8952C"/><rect x="15" y="36" width="18" height="4" rx="2" fill="#8E6514"/></symbol>
 </defs>
 </svg>
 
-<header class="bar"><div class="in">
-  <a class="brand" href="#home">두 가지 조서</a>
-  <nav aria-label="목차">
-    <a href="#home">처음</a><a href="#flow">설교 흐름</a><a href="#m1">1 구경꾼</a><a href="#m2">2 두 조서</a><a href="#m3">3 두 법</a><a href="#m4">4 보는 눈</a><a href="#m5">5 살려 주는 영</a><a href="#m6">6 믿음</a><a href="#quiz">퀴즈</a><a href="#talk">나눔</a>
-  </nav>
-</div></header>
-
-<div class="wrap">
 <section id="home" class="hero">
   <div>
-    <span class="eyebrow">2026.12.6 주일설교 · 기쁜소식부산대연교회 · 이강우 목사</span>
-    <h1>두 가지 <em>조서</em></h1>
-    <p class="ref">에스더 8장 9~14절</p>
-    <blockquote>인간에게 길이 끝났다고 해서 하나님도 끝난 게 아닙니다.<small>17:01</small></blockquote>
-    <div class="cta"><a class="btn" href="#flow">설교 따라가기</a><button class="btn ghost" data-t="0"><svg class="i"><use href="#i-play"/></svg>영상 처음부터</button></div>
+    <div class="eyebrow"><b><svg viewBox="0 0 64 64" width="16" height="16"><use href="#sealG"/></svg></b>부산링컨학교 마인드교육</div>
+    <h1>나는 어떤<br><em>조서</em>를 보고 있나요?</h1>
+    <p class="lead">왕의 조서는 아무도 취소할 수 없었습니다. 그런데 하나님은 <b>두 번째 조서</b>를 쓰셨어요. 에스더 8장의 두 조서 이야기로, 내가 날마다 어떤 말을 믿으며 사는지 함께 살펴봅니다.</p>
+    <div class="meta"><span class="chip">📖 에스더 8장 9~14절</span><span class="chip">⏱ 약 20분</span><span class="chip">🧩 체험·퀴즈·나눔</span></div>
+    <div class="cta"><a class="btn" href="#key">함께 시작하기 →</a><button class="btn ghost" data-v="0" style="color:var(--crim)">▶ 설교 영상 (60분)</button></div>
+    <div class="scrollcue">↓ 아래로 내려가며 하나씩 눌러 보세요</div>
   </div>
   <div class="hero-art" aria-hidden="true">
     <div class="halo"></div>
-    <svg class="bob" viewBox="0 0 200 220" style="width:72%;height:72%;inset:0;margin:auto"><use href="#scrolly"/></svg>
-    <svg viewBox="0 0 40 40" style="width:9%;height:9%;left:13%;top:15%" class="spark"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16Z" fill="#C28A1E"/></svg>
-    <svg viewBox="0 0 40 40" style="width:6%;height:6%;left:80%;top:22%;animation-delay:1.2s" class="spark"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16Z" fill="#22386B"/></svg>
+    <svg class="mascot bob" viewBox="0 0 200 220"><use href="#joseo"/></svg>
+    <svg viewBox="0 0 40 40" style="position:absolute;width:9%;left:12%;top:16%" class="twinkle"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16Z" fill="#C8952C"/></svg>
+    <svg viewBox="0 0 40 40" style="position:absolute;width:6%;left:82%;top:24%;animation-delay:1.3s" class="twinkle"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16Z" fill="#2B4482"/></svg>
+    <svg viewBox="0 0 40 40" style="position:absolute;width:5%;left:76%;top:74%;animation-delay:.6s" class="twinkle"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16Z" fill="#C8952C"/></svg>
   </div>
 </section>
 
-<section id="flow">
+<section id="key">
   <div class="reveal">
-    <span class="eyebrow">설교 흐름</span>
-    <h2>여섯 걸음으로 따라가는 설교</h2>
-    <p class="lead">에스더서의 두 조서에서 시작해, 예수 안에서 나를 보는 믿음까지 이어집니다. 단계를 누르면 그 내용으로 이동합니다.</p>
+    <div class="eyebrow"><b>1</b>핵심 메시지</div>
+    <h2>오늘 꼭 기억할 세 가지</h2>
+    <p class="lead">설교 전체를 세 문장으로 정리하면 이렇습니다.</p>
   </div>
-  <div class="flow reveal" id="flowBox"></div>
+  <div class="keys">
+    <article class="card key reveal">
+      <svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F7E4E0"/><rect x="18" y="16" width="28" height="32" rx="3" fill="url(#gPaper)" stroke="#C9A462"/><path d="M23 24h18M23 30h14" stroke="#D5B77C" stroke-width="2.4" stroke-linecap="round"/><use href="#sealR" x="32" y="34" width="18" height="18"/><path d="M14 50L50 14" stroke="#A23B2E" stroke-width="3.5" stroke-linecap="round" opacity=".0"/></svg>
+      <span class="n">POINT 01</span><h3>사망의 조서는 아무도 취소할 수 없었습니다</h3><p>왕의 이름으로 쓰고 왕의 반지로 인친 하만의 조서. 죄와 사망의 법도 그렇습니다. 내가 애쓰고 고쳐서 지울 수 있는 게 아니에요.</p></article>
+    <article class="card key reveal">
+      <svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#FAF0D6"/><rect x="18" y="16" width="28" height="32" rx="3" fill="url(#gPaper)" stroke="#C9A462"/><path d="M23 24h18M23 30h14" stroke="#D5B77C" stroke-width="2.4" stroke-linecap="round"/><use href="#sealG" x="32" y="34" width="18" height="18"/></svg>
+      <span class="n">POINT 02</span><h3>하나님은 두 번째 조서를 쓰셨습니다</h3><p>예수님으로 주신 생명의 성령의 법이 죄와 사망의 법에서 우리를 해방했습니다. 형편은 그대로인데 사망이 생명으로 바뀌었어요.</p></article>
+    <article class="card key reveal">
+      <svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#E8EDF7"/><path d="M10 32s8-13 22-13 22 13 22 13-8 13-22 13S10 32 10 32z" fill="#fff" stroke="#2B4482" stroke-width="2.6"/><circle cx="32" cy="32" r="7" fill="#2B4482"/><circle cx="29.5" cy="29.5" r="2.2" fill="#fff"/><path d="M45 13l1.3 3 3 1.3-3 1.3-1.3 3-1.3-3-3-1.3 3-1.3z" fill="#C8952C"/></svg>
+      <span class="n">POINT 03</span><h3>내가 보는 나보다 예수 안의 나를 믿습니다</h3><p>사탄은 형편과 내 모습을 보게 합니다. 믿음은 예수 안에서 말씀이 나를 뭐라고 하시는지 믿는 거예요.</p></article>
+  </div>
+  <div class="oneline reveal"><span class="q">“</span><p>인간에게 길이 끝났다고 해서 <span class="nw">하나님도 끝난 게</span> 아닙니다.</p><button class="vlink" data-v="1021"><i></i>17:01</button></div>
 </section>
-</div>
 
-<section id="read"><div class="wrap rgrid">
-<main>
-  <div class="passage reveal">
-    <h3>본문 · 에스더 8장 9~14절 <button class="vt" data-t="2"></button></h3>
-    <ol id="passage"></ol>
-    <p class="src">개역개정 · 대한성서공회</p>
+<section id="exp">
+  <div class="reveal headrow">
+    <div><div class="eyebrow"><b>2</b>조서 체험</div>
+    <h2>왕의 조서를 직접 다뤄 보세요</h2>
+    <p class="lead">사망의 조서를 취소할 수 있을까요? 버튼을 눌러 단계마다 무슨 일이 일어나는지 확인해 보세요.</p></div>
+    <button class="vlink" data-v="784"><i></i>영상 13:04</button>
   </div>
-
-  <!-- M1 -->
-  <article class="mv" id="m1">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-tent"/></svg></span><div><span class="no">MOVEMENT 1 <button class="vt" data-t="122"></button></span><h2>구경꾼이 아닌, 경험하는 신앙</h2></div></div>
-    <p class="body reveal">에스더서에는 ‘하나님’이라는 단어가 한 번도 나오지 않습니다. 그러나 하만을 대표로 하는 사탄의 세력과 모르드개를 대표로 하는 하나님의 세력이 맞서는, 어떤 성경보다 치열한 영적 전쟁이 펼쳐집니다. 그 속에서 하나님은 악의 세력을 물리치시고, <b>사망에서 생명으로, 고통에서 평안으로, 슬픔에서 기쁨으로</b> 바뀌는 극적인 반전을 이루십니다.</p>
-    <p class="body reveal">지금 전국과 전 세계에서 성막을 통해 복음이 전해지고 있습니다. 얼마 전 동명대학교 성막 전시회에서도 부산의 약 1,600여 명을 모시고 복음을 전할 기회가 있었습니다. 성막 책에는 <b>‘구경꾼’</b>이라는 말이 나옵니다. 밖에서 구경하면 흰 휘장만 둘러쳐 있어서, 안에 무엇이 있는지 전혀 볼 수 없습니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>성막 안으로 들어가 보기 <span class="tag">눌러 보세요</span></h4><div class="chips" id="tabChips"></div></div>
-      <div class="tab" id="tabStage">
-        <svg class="map" viewBox="0 0 640 340" role="img" aria-label="성막을 위에서 본 모습">
-          <rect x="20" y="40" width="600" height="260" rx="8" fill="#EFE6D0" stroke="#C4A671" stroke-width="3"/>
-          <rect x="70" y="105" width="250" height="130" rx="4" fill="#E3D2AA" stroke="#9C6B30" stroke-width="2"/>
-          <line x1="150" y1="105" x2="150" y2="235" stroke="#9C6B30" stroke-width="3" stroke-dasharray="6 4"/>
-          <text x="110" y="128" text-anchor="middle" class="lbl" fill="#5E3C14">지성소</text>
-          <text x="235" y="128" text-anchor="middle" class="lbl" fill="#5E3C14">성소</text>
-          <g class="hot" data-k="ark"><circle class="ring" cx="110" cy="170" r="26"/><rect x="92" y="158" width="36" height="24" rx="4" fill="url(#gSeal)"/><text x="110" y="208" text-anchor="middle" class="lbl" fill="#1B2033">법궤</text></g>
-          <g class="hot" data-k="bread"><circle class="ring" cx="235" cy="146" r="22"/><rect x="220" y="137" width="30" height="16" rx="3" fill="#B08446"/><circle cx="228" cy="145" r="3.5" fill="#F3E0B5"/><circle cx="242" cy="145" r="3.5" fill="#F3E0B5"/><text x="275" y="150" class="lbl" fill="#1B2033">떡상</text></g>
-          <g class="hot" data-k="incense"><circle class="ring" cx="180" cy="170" r="20"/><rect x="172" y="162" width="16" height="16" rx="2" fill="url(#gSeal)"/><path d="M180 160 q-5 -8 0 -14 q5 -6 0 -12" stroke="#9AA3B8" stroke-width="2" fill="none"/><text x="180" y="200" text-anchor="middle" class="lbl" fill="#1B2033">향단</text></g>
-          <g class="hot" data-k="lamp"><circle class="ring" cx="235" cy="200" r="22"/><path d="M235 214 v-20 M223 198 q12 10 24 0 M227 194 v-6 M243 194 v-6 M235 194 v-8" stroke="url(#gSeal)" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="235" cy="184" r="3" fill="#F6B73C" class="spark"/><text x="275" y="208" class="lbl" fill="#1B2033">등대</text></g>
-          <g class="hot" data-k="laver"><circle class="ring" cx="375" cy="170" r="24"/><ellipse cx="375" cy="170" rx="16" ry="12" fill="#9CC5DA" stroke="#5E8FA8" stroke-width="2"/><text x="375" y="206" text-anchor="middle" class="lbl" fill="#1B2033">물두멍</text></g>
-          <g class="hot" data-k="altar"><circle class="ring" cx="470" cy="170" r="30"/><rect x="450" y="150" width="40" height="40" rx="4" fill="#9C6B30"/><path d="M460 168 q10 -18 20 0 q-10 14 -20 0Z" fill="#E8742C"/><text x="470" y="215" text-anchor="middle" class="lbl" fill="#1B2033">번제단</text></g>
-          <g class="hot" data-k="gate"><circle class="ring" cx="600" cy="170" r="28"/><rect x="592" y="130" width="16" height="80" rx="3" fill="#22386B"/><rect x="592" y="150" width="16" height="40" fill="#9E3B2E" opacity=".75"/><text x="566" y="174" text-anchor="middle" class="lbl" fill="#1B2033">문</text></g>
-          <g class="curtain">
-            <rect x="20" y="40" width="600" height="260" rx="8" fill="#FFFFFF" stroke="#9C6B30" stroke-width="4"/>
-            <path d="M50 40v260M80 40v260M110 40v260M140 40v260M170 40v260M200 40v260M230 40v260M260 40v260M290 40v260M320 40v260M350 40v260M380 40v260M410 40v260M440 40v260M470 40v260M500 40v260M530 40v260M560 40v260M590 40v260" stroke="#E2D7C1" stroke-width="2.5"/>
-            <rect x="200" y="140" width="240" height="64" rx="12" fill="rgba(255,253,248,.95)"/>
-            <text x="320" y="168" text-anchor="middle" font-size="21" font-weight="800" fill="#4A4F62">흰 휘장만 보입니다</text>
-            <text x="320" y="192" text-anchor="middle" font-size="14" font-weight="600" fill="#7A7568">구경꾼은 안을 볼 수 없어요</text>
+  <div class="exp reveal" id="exp1">
+    <div class="card stage" id="stage">
+      <svg viewBox="0 0 640 440" role="img" aria-label="도성 수산의 조서가 127 지방으로 전해지는 그림">
+        <defs>
+          <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D894"/><stop offset=".55" stop-color="#FCEBC6"/><stop offset="1" stop-color="#FFF7E6"/></linearGradient>
+          <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232A47"/><stop offset=".7" stop-color="#4D5068"/><stop offset="1" stop-color="#6E6C78"/></linearGradient>
+          <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D2A3"/><stop offset="1" stop-color="#D4BB87"/></linearGradient>
+          <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8BF8A"/><stop offset="1" stop-color="#BB9C66"/></linearGradient>
+          <linearGradient id="wallG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1E6CE"/><stop offset=".7" stop-color="#E6D6B5"/><stop offset="1" stop-color="#D3BF97"/></linearGradient>
+          <linearGradient id="cloudG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#676C82"/><stop offset="1" stop-color="#383C4E"/></linearGradient>
+          <radialGradient id="winGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD66B" stop-opacity=".8"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+          <radialGradient id="sunG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".4" stop-color="#F8CA62"/><stop offset="1" stop-color="#F8CA62" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="640" height="440" fill="url(#skyD)"/>
+        <circle class="sun" cx="505" cy="118" r="78" fill="url(#sunG)"/>
+        <rect class="night" width="640" height="440" fill="url(#skyN)"/>
+        <g class="night" fill="#fff"><circle cx="300" cy="46" r="1.6"/><circle cx="380" cy="80" r="1.2"/><circle cx="460" cy="36" r="1.8"/><circle cx="560" cy="60" r="1.3"/><circle cx="610" cy="28" r="1.5"/><circle cx="250" cy="96" r="1.2"/><path d="M590 92 a14 14 0 1 0 10 -22 a11 11 0 1 1 -10 22z" fill="#E9E3C8"/></g>
+        <path d="M0 262 C 120 228 230 252 340 236 C 450 220 540 244 640 226 V440 H0Z" fill="url(#hill1)"/>
+        <path d="M0 336 C 150 310 270 334 390 318 C 500 304 570 322 640 312 V440 H0Z" fill="url(#hill2)"/>
+        <rect class="night" y="220" width="640" height="220" fill="#1C2134" opacity=".45"/>
+        <!-- road -->
+        <path id="road" d="M188 332 C 262 338 330 320 400 309 C 458 300 482 282 530 277 C 572 273 592 259 632 252" fill="none" stroke="#F5E8C8" stroke-width="11" stroke-linecap="round"/>
+        <path d="M188 332 C 262 338 330 320 400 309 C 458 300 482 282 530 277 C 572 273 592 259 632 252" fill="none" stroke="#CDB07A" stroke-width="2" stroke-dasharray="5 9"/>
+        <!-- palace -->
+        <g>
+          <ellipse cx="110" cy="336" rx="104" ry="9" fill="url(#gShadow)"/>
+          <rect x="24" y="204" width="172" height="126" fill="url(#wallG)" stroke="#B89A62" stroke-width="1.5"/>
+          <path d="M16 204 h188 l-8 -16 h-172z" fill="#C6A566"/>
+          <g fill="#DCC79C" stroke="#B89A62" stroke-width="1"><rect x="20" y="174" width="14" height="14"/><rect x="44" y="174" width="14" height="14"/><rect x="68" y="174" width="14" height="14"/><rect x="138" y="174" width="14" height="14"/><rect x="162" y="174" width="14" height="14"/><rect x="186" y="174" width="14" height="14"/></g>
+          <path d="M82 188 V156 a28 28 0 0 1 56 0 V188z" fill="#2B4482"/>
+          <path d="M92 188 V160 a18 18 0 0 1 14 -18" stroke="#5E7AB8" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="110" cy="128" r="5.5" fill="url(#gGold)"/>
+          <path d="M110 122 V96" stroke="#6A4416" stroke-width="2"/><path d="M110 96 l22 6 -22 6z" fill="#A23B2E"/>
+          <g fill="#D8C59E"><rect x="36" y="218" width="11" height="102" rx="3"/><rect x="60" y="218" width="11" height="102" rx="3"/><rect x="149" y="218" width="11" height="102" rx="3"/><rect x="173" y="218" width="11" height="102" rx="3"/></g>
+          <g fill="#B89A62"><rect x="33" y="214" width="17" height="6" rx="2"/><rect x="57" y="214" width="17" height="6" rx="2"/><rect x="146" y="214" width="17" height="6" rx="2"/><rect x="170" y="214" width="17" height="6" rx="2"/></g>
+          <path d="M86 330 V266 a24 24 0 0 1 48 0 V330z" fill="#7E5A12"/>
+          <path d="M91 330 V268 a19 19 0 0 1 38 0 V330z" fill="url(#gGold)"/>
+          <line x1="110" y1="250" x2="110" y2="330" stroke="#7E5A12" stroke-width="1.5"/>
+          <rect x="74" y="330" width="72" height="6" rx="2" fill="#CDB98F"/>
+          <text x="110" y="366" text-anchor="middle" class="tag" fill="#3E3016">도성 수산</text>
+        </g>
+        <!-- proclamation boards -->
+        <g id="dHaman">
+          <rect x="224" y="230" width="5" height="96" fill="#7A5426"/><rect x="278" y="230" width="5" height="96" fill="#7A5426"/>
+          <rect x="216" y="190" width="76" height="92" rx="3" fill="url(#gPaper)" stroke="#B89A62"/>
+          <rect x="210" y="184" width="88" height="11" rx="5.5" fill="url(#gRod)"/><rect x="210" y="277" width="88" height="11" rx="5.5" fill="url(#gRod)"/>
+          <text x="254" y="216" text-anchor="middle" font-size="12.5" font-weight="800" fill="#A23B2E">사망의 조서</text>
+          <path d="M228 228h52M228 238h44M228 248h48" stroke="#D5B77C" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="243" y="270" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5A26">아달월 13일</text>
+          <use href="#sealR" x="262" y="248" width="26" height="26"/>
+        </g>
+        <g id="lockTag"><rect x="200" y="146" width="108" height="28" rx="14" fill="#A23B2E"/><text x="254" y="165" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">철회할 수 없음</text></g>
+        <g id="slot2"><rect x="320" y="230" width="5" height="88" fill="#7A5426" opacity=".5"/><rect x="374" y="230" width="5" height="88" fill="#7A5426" opacity=".5"/><rect x="312" y="190" width="76" height="92" rx="3" fill="rgba(255,250,235,.35)" stroke="#B89A62" stroke-dasharray="5 5"/><text x="350" y="244" text-anchor="middle" font-size="26" font-weight="800" fill="#B89A62" opacity=".8">?</text></g>
+        <g id="dNew">
+          <rect x="320" y="230" width="5" height="88" fill="#7A5426"/><rect x="374" y="230" width="5" height="88" fill="#7A5426"/>
+          <rect x="312" y="190" width="76" height="92" rx="3" fill="url(#gPaper)" stroke="#B89A62"/>
+          <rect x="306" y="184" width="88" height="11" rx="5.5" fill="url(#gRod)"/><rect x="306" y="277" width="88" height="11" rx="5.5" fill="url(#gRod)"/>
+          <text x="350" y="216" text-anchor="middle" font-size="12.5" font-weight="800" fill="#18284F">두 번째 조서</text>
+          <path d="M324 228h52M324 238h44M324 248h48" stroke="#D5B77C" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="338" y="270" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5A26">생명을 보호하라</text>
+          <use id="newSeal" href="#sealG" x="358" y="246" width="28" height="28"/>
+        </g>
+        <!-- villages -->
+        <g id="towns">
+          <g transform="translate(410 280)"><ellipse class="glow" cx="12" cy="10" rx="28" ry="22" fill="url(#winGlow)"/><rect x="0" y="0" width="24" height="20" fill="#E5D4B0" stroke="#A88B57"/><path d="M-3 1 L12 -12 L27 1z" fill="#A86B3A"/><rect class="win" x="8" y="6" width="8" height="8" rx="1"/></g>
+          <g transform="translate(462 260)"><ellipse class="glow" cx="15" cy="10" rx="32" ry="24" fill="url(#winGlow)"/><rect x="0" y="0" width="30" height="22" fill="#E5D4B0" stroke="#A88B57"/><path d="M-3 1 L15 -14 L33 1z" fill="#A86B3A"/><rect class="win" x="5" y="7" width="7" height="8" rx="1"/><rect class="win" x="18" y="7" width="7" height="8" rx="1"/></g>
+          <g transform="translate(516 252)"><ellipse class="glow" cx="12" cy="10" rx="28" ry="22" fill="url(#winGlow)"/><rect x="0" y="0" width="24" height="20" fill="#E5D4B0" stroke="#A88B57"/><path d="M12 -11 a10 10 0 0 1 10 10 H2 a10 10 0 0 1 10-10z" fill="#5E7AA8"/><rect class="win" x="8" y="6" width="8" height="8" rx="1"/></g>
+          <g transform="translate(560 240)"><ellipse class="glow" cx="15" cy="10" rx="32" ry="24" fill="url(#winGlow)"/><rect x="0" y="0" width="30" height="22" fill="#E5D4B0" stroke="#A88B57"/><path d="M-3 1 L15 -14 L33 1z" fill="#A86B3A"/><rect class="win" x="5" y="7" width="7" height="8" rx="1"/><rect class="win" x="18" y="7" width="7" height="8" rx="1"/></g>
+          <g transform="translate(604 228)"><ellipse class="glow" cx="11" cy="9" rx="24" ry="20" fill="url(#winGlow)"/><rect x="0" y="0" width="22" height="18" fill="#E5D4B0" stroke="#A88B57"/><path d="M-3 1 L11 -11 L25 1z" fill="#A86B3A"/><rect class="win" x="7" y="5" width="8" height="8" rx="1"/></g>
+          <text x="505" y="356" text-anchor="middle" class="tag" fill="#3E3016">127 지방의 유다인</text>
+          <text x="505" y="376" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6A5630" style="paint-order:stroke;stroke:rgba(255,250,238,.85);stroke-width:3px">인도에서 구스까지</text>
+        </g>
+        <!-- storm cloud -->
+        <g class="cloud">
+          <path d="M404 192 a24 24 0 0 1 18 -40 a32 32 0 0 1 58 -18 a36 36 0 0 1 66 0 a28 28 0 0 1 50 22 a22 22 0 0 1 28 36 Z" fill="url(#cloudG)"/>
+          <path d="M426 152 a32 32 0 0 1 54 -18 a36 36 0 0 1 66 0" fill="none" stroke="#8F94AA" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+          <g stroke="#9DB0CF" stroke-width="2.2" stroke-linecap="round" opacity=".85"><path d="M430 200 l-6 15"/><path d="M466 200 l-6 15"/><path d="M502 200 l-6 15"/><path d="M538 200 l-6 15"/><path d="M574 200 l-6 15"/><path d="M610 200 l-6 15"/><path d="M448 220 l-5 12"/><path d="M520 220 l-5 12"/><path d="M592 220 l-5 12"/></g>
+        </g>
+        <!-- rider -->
+        <g id="rider">
+          <g id="riderIn">
+            <g transform="translate(0 -24)">
+              <ellipse cx="0" cy="24" rx="22" ry="3.5" fill="#000" opacity=".15"/>
+              <g class="legs" stroke="#5A3A1A" stroke-width="3.6" stroke-linecap="round"><line x1="-11" y1="4" x2="-13" y2="21"/><line x1="-5" y1="5" x2="-4" y2="21"/><line x1="8" y1="5" x2="7" y2="21"/><line x1="13" y1="4" x2="16" y2="20"/></g>
+              <path d="M-17 -2 Q-29 -2 -27 12" stroke="#3E2812" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <ellipse cx="0" cy="0" rx="18" ry="8.5" fill="#8A5A2B"/>
+              <path d="M11 -4 L20 -17 L27 -15 L21 3 Z" fill="#8A5A2B"/>
+              <path d="M20 -17 L33 -13 Q35 -9 31 -8 L23 -9 Z" fill="#8A5A2B"/><circle cx="26" cy="-13" r="1.3" fill="#1B2236"/>
+              <path d="M14 -9 L19 -19" stroke="#3E2812" stroke-width="3" stroke-linecap="round"/>
+              <rect x="-6" y="-24" width="10" height="17" rx="4" fill="#2B4482"/>
+              <circle cx="-1" cy="-29" r="5.2" fill="#F2C9A0"/><path d="M-7 -31 Q-1 -39 5 -31z" fill="#C8952C"/>
+              <path d="M-6 -17 Q-16 -12 -20 -18" stroke="#A23B2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <rect x="3" y="-21" width="13" height="5" rx="2.5" fill="url(#gPaper)" stroke="#9C6B30" stroke-width=".8"/>
+            </g>
           </g>
-        </svg>
-        <div class="tinfo" id="tabInfo"></div>
-      </div>
-    </div>
-    <p class="body reveal">신앙은 실제로 우리 마음과 삶 속에서 <b>경험하는 것</b>입니다. 사탄은 우리가 생각 속에, 형편 속에 머물러 그냥 문제없이 살기를 원합니다. 그러나 인생에는 문제와 어려움과 고통이 없을 수 없습니다. 하나님이 우리를 구원하시고도 이 땅에 남겨 두신 것은, 이 땅에서 예수님과 더불어 사는 삶을 가르치고 맛보고 경험하고 깨닫게 하시기 위해서입니다. 어린아이가 젖과 이유식을 먹다가 자라면서 단단한 음식을 먹듯, 그렇게 경험하며 믿음이 자랍니다.</p>
-    <div class="verse reveal"><p id="v-heb5"></p><cite>히브리서 5장 13절</cite></div>
-    <div class="q reveal"><p>예수님이 함께하고 계시고 죄 사함 받았으니까 어려움이 안 올 줄 알았거든요. 문제가 안 올 줄 알았어요. … 구원 받았는데 왜 이런 어려움이 닥쳐오지, 구원 받았는데 왜 내 형편은 전혀 달라지지 않고 여전히 내 앞길은 절망적인 상황 속에 있을까.</p><div class="foot"><button class="vt" data-t="481"></button></div></div>
-    <p class="body reveal">하나님이 인생 속에 그런 일들을 주시는 것은 <b>하나님을, 말씀을, 예수님을 경험하게 하시기 위해서</b>입니다. 믿음의 조상 아브라함도 처음부터 아들을 번제로 드릴 믿음을 가진 사람이 아니었습니다. 자신도 아내도 늙어 아들을 낳을 수 없는 불가능 속에서, 하나님은 “네가 아들을 낳는다”고 계속 말씀하셨습니다. 아브라함은 아들이 자기 조건이 아니라 생명이신 하나님의 약속으로 태어난다는 것을 경험했습니다.</p>
-  </article>
-
-  <!-- M2 -->
-  <article class="mv" id="m2">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-scroll"/></svg></span><div><span class="no">MOVEMENT 2 <button class="vt" data-t="661"></button></span><h2>에스더서의 두 가지 조서</h2></div></div>
-    <p class="body reveal">조서는 왕이 내리는 공문입니다. 에스더서에는 두 가지 조서가 나옵니다. 하나는 모든 유다인을 죽이라는 <b>사망의 조서</b>, 또 하나는 유다인을 살리는 <b>두 번째 조서</b>입니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>절망에서 반전까지 <span class="tag">여섯 장면</span></h4></div>
-      <div class="steps" id="steps"></div>
-      <div class="stage" id="stage"></div>
-    </div>
-    <div class="key reveal">인간에게 길이 끝났다고 해서 하나님도 끝난 게 아닙니다. 하나님의 지혜는 또 다른 조서를 썼습니다.<small>17:01</small></div>
-    <div class="panel dec reveal" id="dec">
-      <svg class="courier" viewBox="0 0 240 140" aria-hidden="true">
-        <ellipse cx="120" cy="132" rx="80" ry="6" fill="url(#gShadow)"/>
-        <g class="legs"><path d="M70 90 L58 128 M90 92 L96 128 M150 92 L140 128 M170 88 L184 126" stroke="#5E3C14" stroke-width="8" stroke-linecap="round"/></g>
-        <ellipse cx="120" cy="80" rx="62" ry="26" fill="#8A5A2B"/>
-        <path d="M170 70 Q196 40 210 44 Q220 50 214 62 Q200 70 186 86 Z" fill="#8A5A2B"/><circle cx="206" cy="52" r="2.5" fill="#1B2033"/>
-        <path d="M60 66 Q40 60 30 78" stroke="#3B2614" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <rect x="104" y="30" width="22" height="34" rx="9" fill="#22386B"/><circle cx="115" cy="22" r="11" fill="#F2C9A0"/><path d="M104 18 Q115 6 126 18 Z" fill="#C28A1E"/>
-        <rect x="124" y="34" width="26" height="9" rx="4" fill="url(#gPaper)" stroke="#9C6B30"/>
+        </g>
       </svg>
-      <div class="panel-h"><h4>사망의 조서는 취소할 수 있을까? <span class="tag">체험</span></h4></div>
-      <div class="scrolls">
-        <div class="scroll haman" id="sHaman"><span class="who">첫 번째 조서 · 하만</span><h5>사망의 조서</h5><p class="txt" id="vHaman"></p><cite>에스더 3장 13절</cite><svg class="seal"><use href="#sealR"/></svg></div>
-        <div class="scroll mord"><span class="who">두 번째 조서 · 모르드개</span><h5>생명의 조서</h5><p class="txt" id="vMord"></p><cite>에스더 8장 11절</cite><svg class="seal"><use href="#sealG"/></svg><div class="lock"><span>아직 반포되지 않은 조서<br><small style="font-weight:600">아래 버튼을 눌러 보세요</small></span></div></div>
-      </div>
-      <div class="flips"><div class="fw"><div class="in"><span class="f">사망</span><span class="b">생명</span></div></div><div class="fw"><div class="in"><span class="f">슬픔</span><span class="b">기쁨</span></div></div><div class="fw"><div class="in"><span class="f">두려움</span><span class="b">평안</span></div></div></div>
-      <div class="toast" id="toast"></div>
-      <div class="dctrl"><button class="btn ghost" id="dCancel">사망의 조서 취소하기</button><button class="btn gold" id="dIssue" disabled>두 번째 조서 반포하기</button><button class="btn ghost" id="dReset">처음으로</button></div>
+      <div class="words" id="words"><div class="fw"><div class="in"><span class="f">사망</span><span class="b">생명</span></div></div><div class="fw"><div class="in"><span class="f">슬픔</span><span class="b">기쁨</span></div></div><div class="fw"><div class="in"><span class="f">두려움</span><span class="b">평안</span></div></div></div>
     </div>
-    <p class="body reveal">두 번째 조서가 반포되자 유다인들은 <b>사망에서 생명으로, 고통에서 기쁨으로, 슬픔에서 기쁨으로, 두려움에서 평안으로</b> 바뀌었습니다. 형편이 바뀐 것이 아니라, 두 번째 조서에 의해서 바뀐 것입니다.</p>
-  </article>
-
-  <!-- M3 -->
-  <article class="mv" id="m3">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-scale"/></svg></span><div><span class="no">MOVEMENT 3 <button class="vt" data-t="1080"></button></span><h2>죄와 사망의 법, 생명의 성령의 법</h2></div></div>
-    <div class="verse reveal"><p id="v-rom1"></p><p id="v-rom2" style="margin-top:.35rem"></p><cite>로마서 8장 1~2절</cite></div>
-    <p class="body reveal">예수 안에 있는 사람은 어떤 경우에도 죄로 정할 수가 없습니다. 그 이유는 생명의 성령의 법이 죄와 사망의 법에서 우리를 해방했기 때문입니다. <b>죄와 사망의 법</b>은 모세로 말미암아 주어진 율법입니다. 아담의 범죄로 죄가 들어왔고 사망이 지배하게 되었습니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>두 조서, 두 법</h4></div>
-      <div class="laws">
-        <div class="law a"><small>하만의 조서</small><h5>죄와 사망의 법</h5><ul><li>모세로 말미암아 주어진 율법</li><li>내 자신과 내 행위를 보게 함</li><li>틀림없는 죄인, 부족하고 연약한 사람, 하나님의 복을 받기에 턱없이 모자라는 사람</li></ul><p class="say">“우리는 다 죽었다.”</p></div>
-        <div class="law b"><small>모르드개의 조서</small><h5>생명의 성령의 법</h5><ul><li>예수님으로 말미암아 주신 은혜의 법, 생명의 법</li><li>예수님이 우리 죄를 영원히 씻으심</li><li>하나님의 은혜로 값없이 의롭게 됨</li><li>“저희 죄와 저희 불법을 내가 다시는 기억지 아니하리라”</li></ul><p class="say">“우리는 살았다. 기쁘다. 감사하다. 행복하다.”</p></div>
-      </div>
+    <div class="card steps">
+      <div class="step on"><i>1</i><div><b>사망의 조서</b><span>아달월 13일에 유다인을 남녀노소 다 죽이라는 하만의 조서. 살아 있지만 이미 죽은 목숨이었어요.</span></div></div>
+      <div class="step"><i>2</i><div><b>취소할 수 없는 조서</b><span>“왕의 이름을 쓰고 왕의 반지로 인친 조서는 누구든지 철회할 수 없음이니라”(에 8:8). 죄와 사망의 법도 내 힘으로 지울 수 없어요.</span></div></div>
+      <div class="step"><i>3</i><div><b>두 번째 조서</b><span>길이 없을 때 하나님의 지혜는 또 다른 조서를 썼어요(에 8:11). 예수님으로 주신 생명의 성령의 법입니다.</span></div></div>
+      <div class="step"><i>4</i><div><b>역졸이 달려갑니다</b><span>준마를 탄 역졸이 조서를 전하자(에 8:14), 형편은 그대로인데 사망이 생명으로 바뀌었어요.</span></div></div>
+      <div class="ctrl"><button class="btn" id="eNext">취소해 보기 ✋</button><button class="btn ghost" id="eReset">처음으로</button></div>
     </div>
-    <p class="body reveal">많은 사람들이 자기가 노력하고 애쓰고 수고해서 죄에서, 연약함과 부족함과 허물에서 벗어나려고 합니다. 세상도 병에 걸리면 내가 고치려 하고, 못 고치면 병원에 가서 의사의 손길로 고치려 합니다.</p>
-    <div class="q reveal"><p>제가 아는 어떤 유명한 의사분은 이 현대 의학을 아주 나쁘게 이야기를 해요. … “목사님, 당뇨 걸려 가지고 병원에 가 보세요. 평생 죽을 때까지 당뇨 약 먹다가 죽습니다. 고혈압 걸려 가지고 병원 가 보세요. 평생 고혈압 하다가 죽습니다. 암에 걸려 가지고 병원에 가 보세요. 평생 방사선 치료, 항암 치료 1차 2차 하다가 병 못 고칩니다.” 그분의 치료는 하나님이 우리에게 생명을 주실 때 그 생명이 병을 이길 수 있도록 해 주셨다는 거예요. “다 나았다고 해라. 믿어라. 건강하다고 믿어라.” 환자를 붙잡고 20분씩 30분씩 교제를 해 주시는, 상담을 해 주시는 분이에요. 제 이야기는 병원 가지 말라는 게 아니고 치료받지 말라는 이야기가 아니고, 신앙은 마음으로 이루어지는 것인데…</p><div class="foot"><button class="vt" data-t="1263"></button></div></div>
-    <div class="key reveal">똑같은 형편이고 똑같은 사람들인데, 하만의 조서를 보면 “우리는 다 죽었다”가 되고, 모르드개로 말미암아 주어진 조서를 보면 “우리는 살았다. 기쁘다. 감사하다. 행복하다”가 됩니다.<small>22:31</small></div>
-    <div class="q reveal"><p>저도 어릴 때부터 교회 다니면서 “주여 죄인입니다. 주여 연약합니다. 주여 부족합니다.” 저를 바꾸고 고치려고 막 애를 써 왔는데 안 되는 거예요. 그래서 교회 가서 무릎만 꿇으면 제 마음에서 탄식이 나오는 거예요. 제 신앙이 죄와 사망의 법 아래에 있는 신앙이었기 때문에 그렇게 살아올 수밖에 없었다는 사실을 19살 될 때까지 깨닫지를 못했던 거예요. 그때 <span class="nw">77년 5월</span> 첫째 주에, 이 성경 속에 또 다른 법이 있는데 그 새로운 법은 모세로 말미암아 준 율법이 아니고 하나님이 예수님으로 말미암아 주신 은혜의 법, 생명의 법, 성령의 법인 거예요.</p><div class="foot"><button class="vt" data-t="1381"></button></div></div>
-    <div class="q reveal"><p>“아멘.” 우리 모친님, 부친들이 아멘 제일 잘 하시는 것 같아요. 요즘 후원도 제일 많이 하시는 것 같더라고요.</p><div class="foot"><button class="vt" data-t="1530"></button></div></div>
-    <p class="body reveal">예수님으로 말미암아 하나님이 주신 새 언약, 새 조서는 우리 죄를 영원히 씻었습니다. 그래서 끝난 것이 있고, 시작된 것이 있습니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>무엇이 끝나고, 무엇이 시작되었나 <span class="tag">카드를 눌러 보세요</span></h4></div>
-      <div class="flips ends" id="ends">
-        <div class="fw"><div class="in"><span class="f">심판<small>끝났다</small></span><span class="b">자유<small>의 시작</small></span></div></div>
-        <div class="fw"><div class="in"><span class="f">저주<small>끝났다</small></span><span class="b">축복<small>밖에 없다</small></span></div></div>
-        <div class="fw"><div class="in"><span class="f">사망<small>끝났다</small></span><span class="b">생명<small>의 시작</small></span></div></div>
-      </div>
-    </div>
-    <div class="q reveal"><p>사람들은 하만의 조서를 보면 저절로 “아, 우리는 이제 죽었다. 우리 이제 망했다. 다 끝났다. 우리가 포로로 여기까지 잡혀 와 가지고 이제 겨우 먹고 살 만하게 터전을 잡았는데 우리 다 죽는단 말이냐.” 그렇게 되는데, 모르드개의 조서를 본 사람들은 “이제 우리 살았다. 이제 우리 평안이다. 우리 기쁨이다. 우리 감사하다. 우리 은혜다.” 그렇게 되는 거예요.</p><div class="foot"><button class="vt" data-t="1620"></button></div></div>
-  </article>
-
-  <!-- M4 -->
-  <article class="mv" id="m4">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-eye"/></svg></span><div><span class="no">MOVEMENT 4 <button class="vt" data-t="1682"></button></span><h2>내가 보는 나, 예수 안의 나</h2></div></div>
-    <p class="body reveal">살아가는 동안 <b>우리가 보는 우리 모습</b>이 있고, <b>예수 안에 있는 우리 모습</b>이 있습니다. 사탄은 자꾸 형편을 보게 하고 내 자신을 보게 합니다. 자기가 보는 자기 모습을 가지고 형편 안에서 마음이 살면, 어려움이 오면 어렵고, 문제가 오면 골치 아프고, 병이 걸리면 “구원받았는데 나한테는 왜 이런 몹쓸 병이 찾아오냐”가 됩니다.</p>
-    <div class="verse reveal"><p id="v-act"></p><cite>사도행전 9장 32~34절</cite></div>
-    <p class="body reveal">애니아는 구원받은 성도, 예수님의 피로 거룩하게 된 사람이었습니다. 그런데 중풍병으로 8년을 누워 있었습니다. 그는 “나는 구원은 받았지만 참 불행하다” 생각했을 것입니다. 본인도 고통스럽고, 간호하고 돌보는 가족들도 힘들었을 것입니다. 그런 애니아에게 베드로가 말합니다. “일어나 네 자리를 정돈하라.” <b>이 말은 중풍병자라는 것입니까, 건강한 사람이라는 것입니까?</b> 예수님이 너를 고치셨으니 너는 중풍병자가 아니라 건강한 사람이라는 것입니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>같은 사람, 다른 눈</h4><div class="lsw" id="lsw"><span class="pill"></span><button class="on" data-m="0">내가 보는 나</button><button data-m="1">예수 안의 나</button></div></div>
-      <div class="lenses" id="lenses"></div>
-    </div>
-    <div class="q reveal"><p>제가 수많은 암 환자를 만났습니다. 저도 처음에는 “이 구원받았는데 이런 힘든 분에게 내가 무슨 이야기를 해야 되냐.” 참 저도 마음이 약해요. 저는 하나님의 은혜로 다행히 암에 걸리지 않았지만, 주변에 수술하고 항암 치료하고 방사선 치료하고 진짜 힘들잖아요. … 근데 신앙생활을 하면서 주님이 저한테 가르쳐 주신 것은, 내가 이분을 만나는 것은 아무 의미가 없다. 내 마음 안에 예수님이 살아 계시기 때문에 내가 예수님으로 이분을 만나는 거다. 예수님은 중풍병자를 보고도 일어나라고 말씀하시는 분이고, 38년 된 병자를 보고도 일어나라고 하시는 분이고, 죽은 지 나흘이 돼서 냄새가 나는 나사로에게도 “나사로야 나오너라” 하시는 분이에요.</p><div class="foot"><button class="vt" data-t="1952"></button></div></div>
-    <div class="key reveal">예수님 안에는 죄인만 없는 게 아니고 암 환자가 없어요. 건강한 사람밖에 없어요. 예수님 안에는 불행한 사람이 없습니다. 예수님 안에는 안식이에요.<small>35:31</small></div>
-    <p class="body reveal">그런데 우리는 왜 안식을 누리지 못하고, 병 때문에 고통하고, 가난의 지배를 받을까요? <b>사탄이 보여 주는 것</b>이기 때문입니다. 사탄은 항상 형편과 문제를 보여 줍니다. 암이라는 말을 듣는 순간 바로 죽음까지 갑니다. 삼성병원 암 병동에 가 보면, 병 때문만이 아니라 마음이 다 죽어서 얼굴 밝은 사람이 아무도 없습니다.</p>
-    <p class="body reveal">예수님은 우리의 모든 죄와 모든 고통, 모든 불행, 모든 슬픔을 다 짊어지셨습니다. 그래서 예수 안에서 우리는 더 이상 짐을 진 사람이 아니라 짐이 벗어진 사람입니다. <b>예수 안에는 병자가 없습니다.</b> 우리가 예수 안에서 거룩하고 의롭고 온전할 뿐 아니라, 건강하고 부유하고 복된 사람으로 살도록 다 이루어 놓으셨습니다.</p>
-    <div class="q reveal"><p>어저께 우리 비즈니스 포럼을 참석했습니다. 저보고 말씀을 전해 달래요. 사례 발표하는 분들이 은혜롭기는 한데 그 시간을 얼마나 많이 뺏어 가는지. 4시에 시작하면 6시는 마쳐야 되는데 5시 40분에 저를 불러내면서 “지금 이 시간 가장 중요한 시간입니다.” 그래서 제가 한마디 했어요. 제일 중요한 시간이라 해 놓고는 시간 제일 조금밖에 안 준다고. … 저는 대전에 와서 살면서, 잘 모르고 그러지만 어떤 생각으로 사느냐면 <b>하나님이 예수 안에서 나를 많은 사람을 부유하게 하는 자로 살게 하셨다.</b> 다른 건 몰라요. 그 마음 가지고 사는 거예요.</p><div class="foot"><button class="vt" data-t="2371"></button></div></div>
-    <div class="q reveal"><p>저는 특히 청년들이 관심이 많아요. 그렇다고 실버 관심 없다는 이야기 아니에요. 앞으로 우리 청년들이 우리 교회를 이끌어 갈 다음 세대인데, 하나님이 이 사람들을 복되고 은혜롭고 기쁘고 감사하게 살 수 있도록 준비를 다 해 놓고 길을 열어 가시는 거예요. 목사님이 우리 IYF 출신들이 다음 세대를 이끌어 가는 지도자가 되고 리더가 된다고 하셨다면, 하나님이 이 사람들을 어떻게 그렇게 만들어 가실까? 저는 그거 생각하며 매일같이 꿈같은 시간을 보내는 거예요. 하나님이 길을 여시면 우리가 생각할 수 없는 방법으로, 상상할 수 없는 길을 우리 앞에 펼치십니다.</p><div class="foot"><button class="vt" data-t="2492"></button></div></div>
-  </article>
-
-  <!-- M5 -->
-  <article class="mv" id="m5">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-swap"/></svg></span><div><span class="no">MOVEMENT 5 <button class="vt" data-t="2552"></button></span><h2>살려 주는 영, 대신 지신 예수님</h2></div></div>
-    <p class="body reveal">사탄은 하만을 통해, 빠져나갈 구멍도 예외도 없이 유다인이 다 죽을 수밖에 없는 왕의 조서를 받아 냈습니다. 유다인들은 울고불고 슬퍼하며 금식하고 재를 무릅쓰고 통곡했습니다. 그러나 <b>하나님은 살아 계시기 때문에 생명을 살리시는 일</b>을 하십니다.</p>
-    <div class="verse reveal"><p id="v-1co"></p><cite>고린도전서 15장 45절</cite></div>
-    <p class="body reveal">하나님이 흙으로 지으시고 코에 생기를 불어넣으신 첫 사람 아담은 산 영이었지만, 죄가 들어오자 영이 죽었습니다. 마지막 아담 예수님은 <b>살려 주는 영</b>, 죽은 것을 살려 내시는 분입니다. 사탄이 우리를 불행으로 얽어매고 죄로 저주 아래 빠뜨렸지만, 예수님은 친히 나무에 달려 그 몸으로 저주를 받으셨습니다. 우리가 짊어져야 할 죄, 받아야 할 저주, 당해야 할 고통과 슬픔과 괴로움을 예수님이 대신 당하셨습니다.</p>
-    <div class="verse reveal"><p id="v-isa"></p><cite>이사야 53장 4절</cite></div>
-    <p class="body reveal">예수님은 38년 된 병자도 말씀으로 일으키셨습니다. 모든 것을 말씀으로 하신 예수님이 육체를 입고 오신 것은, 그 육체에 우리가 당해야 할 불행과 고통과 질병과 저주와 죄를 친히 짊어지시기 위해서였습니다.</p>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>십자가에서 바뀐 것 <span class="tag">눌러 보세요</span></h4><button class="btn gold" id="xBtn">바꾸기</button></div>
-      <div class="xch" id="xch">
-        <div class="xcol j"><h5>예수님</h5><div class="slot" id="xJ"></div></div>
-        <div class="xmid"><svg class="i"><use href="#i-swap"/></svg></div>
-        <div class="xcol u"><h5>우리</h5><div class="slot" id="xU"></div></div>
-      </div>
-    </div>
-    <div class="key reveal">슬픔은 예수님의 것입니다. 기쁨은 우리의 것입니다. 고통은 예수님의 것이 되었고, 예수님의 평안이 우리의 것이 되었습니다. 저주는 예수님이 받았고, 축복은 우리가 받도록 되어 있습니다.<small>47:30</small></div>
-    <p class="body reveal">이것만이 아니라 모든 것이 그렇습니다. 우리가 문제로 삼는 모든 것을 예수님이 이미 담당하셨기 때문에, 예수님 안에는 그것이 다 끝나 있습니다. 질병도 십자가의 죽음으로 끝이 납니다. 그래서 베드로 안에 성령으로 살아 계신 예수님이 애니아에게 말씀하신 것입니다. “너는 병자가 아니야. 너는 건강한 사람이야.”</p>
-  </article>
-
-  <!-- M6 -->
-  <article class="mv" id="m6">
-    <div class="mv-h reveal"><span class="badge"><svg class="i"><use href="#i-anchor"/></svg></span><div><span class="no">MOVEMENT 6 <button class="vt" data-t="2973"></button></span><h2>믿음, 예수 안에서 사는 법</h2></div></div>
-    <div class="panel reveal">
-      <div class="panel-h"><h4>어느 게 좋습니까? <span class="tag">골라 보세요</span></h4></div>
-      <div class="choice" id="choice"></div>
-    </div>
-    <div class="q reveal"><p>제가 늘 노래 부르는 것도 그거예요. 저는 정말 어려서부터 가난한 사람이고, 돈 벌 능력도 없고 돈 벌 재주도 없고. 돈 잘 버는 사람들 보면 돈이 흘러가는 게 보인대요. 저는 암만 봐도 안 보여요. 길 가다가 돈 주운 경우도 별로 없어요. 크리스마스 때 컴퓨터로 추첨해서 맥북도 주고 하잖아요. 이 교회 안에서 몇십 년 동안 한 번도 당첨된 적이 없어요. 그런 사람이 복권 당첨되겠습니까? 로또 당첨될 확률이 700만 분의 1인가 800만 분의 1이라 그러는데, 근데 목사님이 제게 가르쳐 주신 것은 <b>“자네는 부유한 사람이야.”</b></p><div class="foot"><button class="vt" data-t="3000"></button></div></div>
-    <p class="body reveal">신앙은 <b>예수 안에서 사는 법</b>을 배우는 것이고, 성경은 그것을 믿음이라고 말합니다. 많은 사람이 자기가 보는 것을 믿고, 눈에 보이는 것을 실상으로 여깁니다. 그러나 그것은 하나님이 하시는 말씀도, 하나님이 보여 주시는 것도 아닙니다.</p>
-    <div class="verse reveal"><p id="v-heb11"></p><cite>히브리서 11장 1절</cite></div>
-    <p class="body reveal">믿음은 예수 안에서 예수님이 뭐라고 말씀하시느냐입니다. 그 말씀을 경험하게 하시려고, 예수 안에 있어도 병도 가난도 어려움도 실패도 찾아올 수 있습니다.</p>
-    <div class="q reveal"><p>저도 여러분하고 똑같아요. 여러분보다 못해요, 정말. 근데 제가 다 망했다, 그렇게 생각했어요. 하나님이 나한테 보여 주신 거 뭐냐면 “네가 볼 때 너 망했는지 몰라도 예수님은 망할 수 없는 분이다. 너는 다 실패했다. 그렇지만 예수님은 실패할 수 없는 분이다. 너는 가난하지만 예수 안에서 너는 모든 것을 가진 자다.” 저는 모든 걸 잃어버렸다고, 나에게는 고통밖에 없다고 생각을 했습니다. 근데 하나님이 제게 베풀어 주신 은혜는 딴 게 아니고, 예수 안에서 내가 어떤 사람이냐 그걸 가르쳐 주시려고 하는 거예요.</p><div class="foot"><button class="vt" data-t="3181"></button></div></div>
-    <p class="body reveal">어려움이 오면 말씀을 펴고 생각해야 합니다. “내가 볼 때는 어려움이지만, 하나님은 이것을 통해 나에게 무엇을 경험하게 하려 하시는가?” 바로 <b>의의 말씀</b>입니다. 하나님이 나를 건강하다고 하셨다면 나는 건강한 사람이고, 부요케 하는 자라고 하셨다면 나는 부요케 하는 사람입니다.</p>
-    <p class="body reveal">사탄은 우리를 속입니다. 죄와 사망의 법, 율법으로 보면 우리는 늘 부족하고 연약하고 허물과 실수가 많고 주님도 잘 못 섬기는 사람입니다. 그러나 예수님이 세우신 새 언약, 생명의 성령의 법으로 보면, 예수님과 우리는 나눌 수도 끊을 수도 없습니다.</p>
-    <div class="verse reveal"><p id="v-rom35"></p><p id="v-rom39" style="margin-top:.35rem"></p><cite>로마서 8장 35, 39절</cite></div>
-    <p class="body reveal">예수님 안에서는 어떤 형편, 어떤 문제, 어떤 고통과 불행을 당해도 예수님으로 다 이기고 복되게 살 수 있습니다. 하나님은 그 이기는 법을 가르치시려 합니다. “내가 이런 모양인데, 목사도 장로도 구역장도 아닌데 내가 무슨 믿음…” 그 생각은 버려야 합니다. 내가 무슨 믿음이 아니라, <b>예수 안에서 예수님으로 살아가도록 되어 있는 사람</b>입니다. 예수님으로 살면 병도 가난도 고통도 슬픔도 이기고, 사망이 생명이 된 것처럼 슬픔이 기쁨이 되고 고통이 평안이 됩니다.</p>
-    <p class="body reveal">애니아는 이것을 몰랐습니다. 구원은 받았지만 어쩌다 몹쓸 병이 찾아와 병자로 산다고 여겼습니다. 기도해도 낫지 않자 “하나님이 내 기도를 안 들어 주시는 모양이다, 나를 안 도우시는 모양이다” 하고 속았습니다. 자기 자신 안에서 보고 생각했기 때문입니다. 그런데 베드로가 와서 말합니다. “예수 안에서 너는 병자가 아니야. 예수 안에서 너는 건강한 사람이야. 예수 안에서 너는 온전한 사람이야.”</p>
-    <div class="q reveal"><p>그 심홍섭 목사님 보고도, 20년 알코올 중독자인데 히브리서 10장 14절, “저가 한 제물로 거룩하게 된 자들을 영원히 온전케 하셨느니라.” 자네 온전한 사람이야. 그 자기 모습 아무리 봐도 온전치 않잖아요. 내가 무슨 온전해, 말이 안 되지. 온전한데 내가 이렇게 살아? 온전한데 내가 이래 술에서 못 벗어나 가지고 병원을 다니고 하루에 소주를 열 병씩 마시고. 근데 <b>말씀이 온전하다면 온전한 거다.</b> 그거예요. 예수님이 나를 낫게 하셨다면 나는 건강한 사람이다.</p><div class="foot"><button class="vt" data-t="3542"></button></div></div>
-    <div class="verse reveal"><p id="v-heb10"></p><cite>히브리서 10장 14절 (개역개정)</cite></div>
-    <div class="finale reveal">
-      <div><p>하나님은 우리 신앙이 구경꾼으로 하게 하시는 게 아니고, 우리 삶 속에서 말씀을 경험하게 하려고 하시는 거예요.</p><small>59:30 · 설교의 마지막 말씀</small><div style="margin-top:1rem"><button class="vt" data-t="3570"></button></div></div>
-      <svg class="m hop" viewBox="0 0 200 220" aria-hidden="true"><use href="#scrolly"/></svg>
-    </div>
-  </article>
-</main>
-
-<aside class="side">
-  <div class="pslot"><div class="pwrap" id="pwrap"><button class="close" id="pClose" aria-label="작은 화면 닫기">×</button><div id="player"></div></div></div>
-  <p class="pnote" id="pnote"></p>
-  <nav class="toc" id="toc" aria-label="설교 단계"></nav>
-</aside>
-</div></section>
-
-<div class="wrap">
-<section id="quiz" class="sec" style="text-align:center">
-  <span class="eyebrow">확인 퀴즈</span>
-  <div class="sec-h"><h2>얼마나 이해했는지 확인해 봐요</h2></div>
-  <p class="lead" style="margin:0 auto">NotebookLM이 설교에서 뽑은 10문제입니다. 답을 확인한 뒤 해당 장면을 영상으로 다시 볼 수 있어요.</p>
-  <div class="quiz" style="text-align:left"><svg class="quiz-m hop" viewBox="0 0 200 220" aria-hidden="true"><use href="#scrolly"/></svg><div id="quizBox"></div></div>
+  </div>
 </section>
 
-<section id="talk" class="sec" style="padding-top:1rem">
-  <span class="eyebrow">나눔</span>
-  <div class="sec-h"><h2>함께 이야기하고, 나의 새 조서를 써요</h2></div>
-  <div class="disc">
-    <div class="dq reveal"><span class="no">01</span><div><h4>같은 형편, 다른 조서</h4><p>유다인의 형편은 그대로였는데, 두 번째 조서를 보고 마음이 사망에서 생명으로 바뀌었어요. 나는 요즘 어떤 조서를 보며 살고 있나요?</p></div></div>
-    <div class="dq reveal"><span class="no">02</span><div><h4>내가 보는 나</h4><p>“나는 부족하다, 연약하다, 안 된다”처럼 내가 보는 내 모습이 있나요? 예수 안에서 나는 어떤 사람인가요?</p></div></div>
-    <div class="dq reveal"><span class="no">03</span><div><h4>애니아가 놓친 것</h4><p>8년 동안 애니아는 무엇을 보고 있었을까요? 기도해도 안 될 때 나는 어떤 생각을 하나요?</p></div></div>
-    <div class="dq reveal"><span class="no">04</span><div><h4>구경꾼에서 경험하는 사람으로</h4><p>지금 겪는 어려움을 통해 하나님은 나에게 어떤 말씀을 경험하게 하실까요?</p></div></div>
+<section id="story">
+  <div class="reveal">
+    <div class="eyebrow"><b>3</b>이야기로 보기</div>
+    <h2>두 조서 앞에 선 사람들</h2>
+    <p class="lead">설교에 나온 이야기를 하나씩 눌러 “하만의 조서로 볼 때”와 “두 번째 조서로 볼 때”를 비교해 보세요. 따옴표 안은 설교 원문입니다.</p>
   </div>
-  <div class="pledge reveal">
+  <div class="sgroup reveal" id="sgroup"><button class="on" data-g="0">성경 속 사람들</button><button data-g="1">설교 속 이야기</button></div>
+  <div class="storytabs reveal" role="tablist" id="stabs"></div>
+  <div id="stories" class="reveal"></div>
+</section>
+
+<section id="turn">
+  <div class="reveal">
+    <div class="eyebrow"><b>4</b>마음의 반전</div>
+    <h2>같은 집, 같은 사람, 다른 마음</h2>
+    <p class="lead">유다인의 형편은 하나도 달라지지 않았어요. 바뀐 건 그들이 붙든 조서였습니다. 막대를 옮겨 보세요.</p>
+  </div>
+  <div class="card meta-wrap reveal">
+    <div>
+      <div class="meta-art" aria-hidden="true">
+        <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFE5D0"/><stop offset="1" stop-color="#E2D3B4"/></linearGradient>
+            <linearGradient id="win0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3150"/><stop offset="1" stop-color="#555A70"/></linearGradient>
+            <linearGradient id="win2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBD77F"/><stop offset="1" stop-color="#FFF3D6"/></linearGradient>
+            <radialGradient id="candle" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD66B" stop-opacity=".55"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="400" height="240" fill="url(#wl)"/>
+          <rect y="196" width="400" height="44" fill="#C9AE7C"/><rect y="196" width="400" height="4" fill="#B0935E"/>
+          <rect x="262" y="34" width="96" height="84" rx="46" fill="#B89A62"/>
+          <rect x="268" y="40" width="84" height="76" rx="40" fill="url(#win0)"/>
+          <rect class="ms" id="w1" x="268" y="40" width="84" height="76" rx="40" fill="#3E4362" style="opacity:0"/>
+          <rect class="ms" id="w2" x="268" y="40" width="84" height="76" rx="40" fill="url(#win2)" style="opacity:0"/>
+          <circle class="ms" id="sunw" cx="326" cy="88" r="16" fill="#F7C65A" style="opacity:0"/>
+          <path d="M310 40 V116 M268 80 H352" stroke="#B89A62" stroke-width="3"/>
+          <path class="ms" id="beam" d="M272 96 L348 96 L330 196 L120 196Z" fill="#FFE6A0" opacity="0" style="mix-blend-mode:screen"/>
+          <!-- wall decree -->
+          <g transform="translate(60 40)" id="wallD" style="transition:opacity .7s">
+            <rect x="0" y="6" width="56" height="64" fill="url(#gPaper)" stroke="#B89A62"/>
+            <rect x="-5" y="0" width="66" height="9" rx="4.5" fill="url(#gRod)"/><rect x="-5" y="67" width="66" height="9" rx="4.5" fill="url(#gRod)"/>
+            <path d="M10 22h36M10 31h28M10 40h32" stroke="#D5B77C" stroke-width="2.4" stroke-linecap="round"/>
+            <g class="ms" id="sealA"><use href="#sealR" x="30" y="44" width="20" height="20"/></g>
+            
+          </g>
+          <!-- candle -->
+          <g class="ms" id="cdl" style="opacity:0"><ellipse cx="200" cy="160" rx="110" ry="80" fill="url(#candle)"/><rect x="214" y="168" width="12" height="28" rx="2" fill="#FBF3DD"/><path class="flame" d="M220 150 q8 10 0 18 q-8 -8 0 -18z" fill="#F7A93C"/></g>
+          <!-- people -->
+          <g id="ppl">
+            <g transform="translate(140 196)">
+              <path d="M-26 0 C-26 -40 -18 -62 0 -62 C18 -62 26 -40 26 0Z" fill="#3D5A9A" id="robe1"/>
+              <circle cx="0" cy="-78" r="19" fill="#F2C9A0"/>
+              <path d="M-19 -80 C-19 -100 19 -100 19 -80 C14 -92 -14 -92 -19 -80Z" fill="#3B2A1A"/>
+            </g>
+            <g transform="translate(186 196)">
+              <path d="M-17 0 C-17 -26 -12 -40 0 -40 C12 -40 17 -26 17 0Z" fill="#C8952C" id="robe2"/>
+              <circle cx="0" cy="-52" r="14" fill="#F2C9A0"/>
+              <path d="M-14 -54 C-14 -68 14 -68 14 -54 C10 -62 -10 -62 -14 -54Z" fill="#3B2A1A"/>
+            </g>
+            <!-- faces -->
+            <g class="ms" id="f0">
+              <g stroke="#34508C" stroke-width="9" fill="none" stroke-linecap="round"><path d="M124 152 Q114 172 119 188"/><path d="M156 152 Q172 150 176 166"/></g>
+              <g stroke="#B8851F" stroke-width="7" fill="none" stroke-linecap="round"><path d="M197 170 Q202 180 200 190"/></g>
+              <g fill="#F2C9A0"><circle cx="119" cy="190" r="4.5"/><circle cx="177" cy="168" r="4.5"/><circle cx="200" cy="192" r="3.6"/></g>
+              <g transform="translate(140 118)"><path d="M-10 -8 l7 3 M10 -8 l-7 3" stroke="#1B2236" stroke-width="2.2" stroke-linecap="round"/><circle cx="-7" cy="-1" r="2.6" fill="#1B2236"/><circle cx="7" cy="-1" r="2.6" fill="#1B2236"/><path d="M-6 10 Q0 5 6 10" stroke="#1B2236" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M-9 4 q-2 5 0 7 q2 -2 0 -7z" fill="#7FB4D8"/></g>
+              <g transform="translate(186 144)"><path d="M-7 -6 l5 2 M7 -6 l-5 2" stroke="#1B2236" stroke-width="2" stroke-linecap="round"/><circle cx="-5" cy="0" r="2.2" fill="#1B2236"/><circle cx="5" cy="0" r="2.2" fill="#1B2236"/><path d="M-4 8 Q0 4 4 8" stroke="#1B2236" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M6 3 q2 4 0 6 q-2 -2 0 -6z" fill="#7FB4D8"/></g>
+            </g>
+            <g class="ms" id="f1" style="opacity:0">
+              <g stroke="#34508C" stroke-width="9" fill="none" stroke-linecap="round"><path d="M124 152 Q124 170 136 168"/><path d="M156 152 Q156 170 144 168"/></g>
+              <g stroke="#B8851F" stroke-width="7" fill="none" stroke-linecap="round"><path d="M175 170 Q176 182 183 180"/><path d="M197 170 Q196 182 189 180"/></g>
+              <ellipse cx="140" cy="163" rx="5.5" ry="8" fill="#F2C9A0" stroke="#D9A97E"/><ellipse cx="186" cy="176" rx="4.2" ry="6" fill="#F2C9A0" stroke="#D9A97E"/>
+              <g transform="translate(140 118)"><path d="M-10 -1 q3 3 6 0 M4 -1 q3 3 6 0" stroke="#1B2236" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M-3 9 h6" stroke="#1B2236" stroke-width="2.2" stroke-linecap="round"/></g>
+              <g transform="translate(186 144)"><path d="M-7 0 q2.5 2.5 5 0 M2 0 q2.5 2.5 5 0" stroke="#1B2236" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-2 7 h4" stroke="#1B2236" stroke-width="2" stroke-linecap="round"/></g>
+            </g>
+            <g class="ms" id="f2" style="opacity:0">
+              <g stroke="#34508C" stroke-width="9" fill="none" stroke-linecap="round"><path d="M124 152 Q108 134 111 112"/><path d="M156 152 Q172 134 169 112"/></g>
+              <g stroke="#B8851F" stroke-width="7" fill="none" stroke-linecap="round"><path d="M175 170 Q164 148 175 124"/><path d="M197 170 Q208 148 197 124"/></g>
+              <g fill="#F2C9A0"><circle cx="111" cy="109" r="4.8"/><circle cx="169" cy="109" r="4.8"/><circle cx="175" cy="122" r="3.8"/><circle cx="197" cy="122" r="3.8"/></g>
+              <g><rect x="172" y="100" width="28" height="20" fill="url(#gPaper)" stroke="#B89A62"/><rect x="169" y="96" width="34" height="6" rx="3" fill="url(#gRod)"/><rect x="169" y="118" width="34" height="6" rx="3" fill="url(#gRod)"/><use href="#sealG" x="188" y="106" width="12" height="12"/></g>
+              <g transform="translate(140 118)"><path d="M-10 0 q3 -4 6 0 M4 0 q3 -4 6 0" stroke="#1B2236" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M-7 6 Q0 15 7 6Z" fill="#1B2236"/><ellipse cx="-12" cy="6" rx="4" ry="2.6" fill="#F19A7A" opacity=".7"/><ellipse cx="12" cy="6" rx="4" ry="2.6" fill="#F19A7A" opacity=".7"/></g>
+              <g transform="translate(186 144)"><path d="M-7 0 q2.5 -3 5 0 M2 0 q2.5 -3 5 0" stroke="#1B2236" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-5 5 Q0 12 5 5Z" fill="#1B2236"/><ellipse cx="-9" cy="5" rx="3" ry="2" fill="#F19A7A" opacity=".7"/><ellipse cx="9" cy="5" rx="3" ry="2" fill="#F19A7A" opacity=".7"/></g>
+              <g fill="#C8952C" class="twinkle"><path d="M96 84 l2 5 5 2 -5 2 -2 5 -2-5 -5-2 5-2z"/></g>
+              <g fill="#C8952C" class="twinkle" style="animation-delay:.8s"><path d="M216 92 l2 5 5 2 -5 2 -2 5 -2-5 -5-2 5-2z"/></g>
+            </g>
+          </g>
+          <rect class="ms" id="dim" width="400" height="240" fill="#1F2438" opacity=".22"/>
+        </svg>
+      </div>
+      <input type="range" min="0" max="2" step="1" value="0" id="turnR" aria-label="장면 단계">
+      <div class="ticks"><span>사망의 조서</span><span>죽으면 죽으리라</span><span>두 번째 조서</span></div>
+    </div>
+    <div class="meta-text" id="turnT"></div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="reveal">
+    <div class="eyebrow"><b>5</b>마인드맵</div>
+    <h2>설교 한눈에 보기</h2>
+    <p class="lead">NotebookLM이 정리한 설교 구조입니다. 항목을 누르면 세부 내용이 펼쳐집니다.</p>
+  </div>
+  <div class="card mm reveal">
+    <div class="mm-tools"><button class="btn ghost" id="mmAll">모두 펼치기</button></div>
+    <div class="mm-root" id="mmRoot"></div>
+    <div class="mm-cols" id="mmCols"></div>
+  </div>
+</section>
+
+<section id="verse">
+  <div class="reveal">
+    <div class="eyebrow"><b>6</b>말씀 카드</div>
+    <h2>카드를 눌러 말씀을 확인하세요</h2>
+    <p class="lead">앞면은 핵심 뜻, 뒷면은 성경 본문(개역개정)입니다.</p>
+  </div>
+  <div class="verses" id="verses"></div>
+</section>
+
+<section id="check">
+  <div class="reveal">
+    <div class="eyebrow"><b>7</b>나의 조서 점검</div>
+    <h2>요즘 나는 어떤 조서를 보며 살고 있나요?</h2>
+    <p class="lead">정답은 없어요. 솔직하게 내 마음과 더 가까운 쪽을 골라 보세요.</p>
+  </div>
+  <div class="check reveal">
+    <div class="card qlist" id="qlist"></div>
+    <div class="card gauge">
+      <svg viewBox="0 0 240 160" aria-hidden="true">
+        <defs><linearGradient id="gArc"><stop offset="0" stop-color="#A23B2E"/><stop offset=".5" stop-color="#C8952C"/><stop offset="1" stop-color="#2B4482"/></linearGradient></defs>
+        <path d="M20 130 A100 100 0 0 1 220 130" stroke="#EFEBE4" stroke-width="22" fill="none" stroke-linecap="round"/>
+        <path id="garc" d="M20 130 A100 100 0 0 1 220 130" stroke="url(#gArc)" stroke-width="22" fill="none" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" style="transition:stroke-dashoffset .6s"/>
+        <use href="#sealG" x="96" y="66" width="48" height="48" id="gseal" style="opacity:.25;transition:opacity .5s"/>
+        <text x="120" y="132" text-anchor="middle" font-size="22" font-weight="800" fill="#1B2236" id="gpct">0 / 6</text>
+        <text x="20" y="156" font-size="11" fill="#A23B2E" font-weight="700">하만의 조서</text><text x="220" y="156" font-size="11" fill="#2B4482" font-weight="700" text-anchor="end">두 번째 조서</text>
+      </svg>
+      <h3 id="gtitle">하나씩 골라 보세요</h3>
+      <p id="gdesc">6개 상황에 답하면 내가 붙들고 있는 조서가 보여요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="reveal">
+    <div class="eyebrow"><b>8</b>확인 퀴즈</div>
+    <h2>얼마나 이해했는지 확인해 봐요</h2>
+    <p class="lead">NotebookLM이 설교에서 뽑은 10문제입니다. 막히면 힌트를, 답을 본 뒤엔 영상 장면을 눌러 보세요.</p>
+  </div>
+  <div class="card quiz reveal">
+    <svg class="quiz-mascot hop" viewBox="0 0 200 220" aria-hidden="true"><use href="#joseo"/></svg>
+    <div id="quizBox"></div>
+  </div>
+</section>
+
+<section id="talk">
+  <div class="reveal">
+    <div class="eyebrow"><b>9</b>나눔·새 조서</div>
+    <h2>함께 이야기하고, 나의 새 조서를 써요</h2>
+  </div>
+  <div class="disc">
+    <div class="card reveal"><span class="no">01</span><div><h4>내가 붙든 조서</h4><p>시험, 친구, 가족, 진로 앞에서 “이제 끝났다” 싶었던 적이 있나요? 그때 나는 어떤 말을 믿고 있었나요?</p></div></div>
+    <div class="card reveal"><span class="no">02</span><div><h4>내가 보는 나</h4><p>“나는 원래 이래, 나는 안 돼”처럼 내가 나에게 내린 조서가 있나요? 예수 안에서 나는 어떤 사람인가요?</p></div></div>
+    <div class="card reveal"><span class="no">03</span><div><h4>애니아의 8년</h4><p>애니아는 8년 동안 무엇을 보고 있었을까요? 기도해도 안 될 때 나는 보통 어떤 생각을 하나요?</p></div></div>
+    <div class="card reveal"><span class="no">04</span><div><h4>구경꾼에서 경험하는 사람으로</h4><p>지금 겪는 어려움을 통해 하나님은 나에게 어떤 말씀을 경험하게 하실까요?</p></div></div>
+  </div>
+  <div class="card pledge reveal">
     <div>
       <label for="pOld">내가 보는 나 (옛 조서)</label>
       <input class="qin" id="pOld" maxlength="40" placeholder="예) 나는 늘 실수만 하는 사람이다">
@@ -650,139 +701,126 @@ footer{border-top:1px solid var(--line);padding:2.2rem 0 4rem;color:var(--mute);
       <input class="qin" id="pNew" maxlength="50" placeholder="예) 정죄함이 없는, 의롭게 된 사람이다">
       <label for="pName">이름 (선택)</label>
       <input class="qin" id="pName" maxlength="12" placeholder="이름">
-      <div style="margin-top:1rem"><button class="btn gold" id="pMake">새 조서에 옥새 찍기</button></div>
+      <div style="margin-top:1rem"><button class="btn" id="pMake">새 조서에 옥새 찍기</button></div>
     </div>
-    <div class="pscroll" id="pScroll"><small>새 조서 · 왕의 이름으로 반포함</small><p class="old" id="pOldT">나는 늘 부족한 사람이다</p><p class="new" id="pNewT">예수 안에서 나는 결코 정죄함이 없는 사람이다.</p><span class="who" id="pWho">로마서 8장 1절에 근거하여</span><svg class="seal"><use href="#sealG"/></svg></div>
+    <div class="pscroll" id="pScroll"><small>새 조서 · 왕의 이름으로 반포함</small><p class="old" id="pOldT">나는 늘 부족한 사람이다</p><p class="new" id="pNewT">예수 안에서 나는 결코 정죄함이 없는 사람이다.</p><span class="who" id="pWho">로마서 8장 1절에 근거하여</span><svg class="seal" viewBox="0 0 64 64"><use href="#sealG"/></svg></div>
   </div>
 </section>
 
 <footer>
-  자료: 기쁜소식부산대연교회 2026년 12월 6일 주일설교 「두 가지 조서」(에스더 8:9-14, 이강우 목사). 유튜브 자막을 정리해 설교 순서대로 구성했고, 따옴표 안은 설교 원문입니다(구어체, 일부 줄임). 퀴즈는 Google NotebookLM으로 만들었습니다. 성경 본문은 대한성서공회 개역개정입니다.
+  자료: 기쁜소식부산대연교회 2026년 12월 6일 주일설교 「두 가지 조서」(에스더 8:9-14, 이강우 목사). 유튜브 자막을 정리하고 Google NotebookLM으로 학습 가이드·마인드맵·퀴즈를 만들어 구성한 학생 마인드교육용 페이지입니다. 이야기 속 실명과 개인 이야기는 원고 그대로 실었고, 따옴표 안은 설교 원문(구어체, 일부 줄임)입니다. 성경 본문은 대한성서공회 개역개정입니다.
 </footer>
+
+<div class="vm" id="vm" role="dialog" aria-modal="true" aria-label="설교 영상">
+  <div class="box">
+    <div class="player" id="vplayer"></div>
+    <div class="ch"><div class="hd"><h4>두 가지 조서 · 설교 영상</h4><p class="sub">2026.12.6 · 이강우 목사 · 1시간 · 원하는 부분을 누르세요</p></div><div id="chap"></div></div>
+    <button class="x" id="vx" aria-label="닫기">×</button>
+  </div>
 </div>
 
 <script>
 const VID='oXY2gYkeaXY', PAGE='https://dogropee-lab.github.io/mind-education/two-decrees.html';
-const QUIZ={"title": "에스더서와 복음 퀴즈", "questions": [{"type": "multiple_choice", "question": "에스더서에서 총리 하만이 왕의 인장으로 인을 쳐서 반포한 첫 번째 조서(사망의 조서)의 주된 내용은 무엇인가요?", "answerOptions": [{"text": "아달월(12월) 13일에 유다인을 남녀노소 막론하고 다 죽이고 그 재산을 탈취하게 하였다.", "isCorrect": true, "rationale": "하만은 모르드개와 유다 민족을 진멸하기 위해 왕의 명의와 인장으로 유다인 살육 및 재산 몰수를 명하는 조서를 내렸습니다."}, {"text": "유다인들에게 자유를 주고 고국으로 안전하게 돌아가도록 허락하였다.", "isCorrect": false, "rationale": "유다인을 고국으로 돌려보내는 것은 사망의 조서가 아니라 해방과 귀환에 관한 내용이므로 하만의 의도와 반대됩니다."}, {"text": "모르드개 한 사람만 포로로 잡고 나머지 유다인은 무죄로 방면하게 하였다.", "isCorrect": false, "rationale": "하만은 모르드개 개인뿐만 아니라 제국 내의 모든 유다 민족 전체를 진멸하고자 했습니다."}, {"text": "유다인들이 성벽을 재건하고 스스로 법률을 제정할 수 있는 권한을 주었다.", "isCorrect": false, "rationale": "하만의 조서는 유다인을 멸망시키기 위한 폭력적인 조서였으며 자치권을 부여하는 내용이 아닙니다."}], "hint": "하만이 유다 민족 전체를 멸절하기 위해 정한 날짜와 목적을 생각해 보세요."}, {"type": "multiple_choice", "question": "에스더 8장에서 모르드개를 통해 반포된 두 번째 조서(생명의 조서)가 유다인에게 가져다준 권한은 무엇인가요?", "answerOptions": [{"text": "유다인들이 함께 모여 스스로 생명을 보호하고 대적하는 자들을 치며 원수를 갚게 하였다.", "isCorrect": true, "rationale": "첫 번째 조서를 취소할 수 없었기에, 왕은 두 번째 조서를 통해 유다인이 대적에 맞서 스스로를 보호하고 승리할 수 있는 권리를 허락했습니다."}, {"text": "첫 번째 조서를 완벽하게 취소하고 하만의 모든 지위를 원상복구 시켰다.", "isCorrect": false, "rationale": "페르시아의 법상 이미 왕의 인장으로 찍힌 조서는 취소할 수 없었기에 새로운 대항 조서가 필요했습니다."}, {"text": "유다인들이 싸우지 않고 모두 다른 나라로 피신하도록 명령하였다.", "isCorrect": false, "rationale": "두 번째 조서는 도망치는 것이 아니라 당당히 모여 생명을 지키고 대적을 이기도록 명했습니다."}, {"text": "유다인들에게 무기를 반납하고 하만의 신하들에게 굴복하도록 명령하였다.", "isCorrect": false, "rationale": "두 번째 조서는 대적에게 맞서 대항할 수 있는 생명과 승리의 길이 열린 조서입니다."}], "hint": "이미 반포된 사망의 조서에 맞서 유다인들이 생명을 지키기 위해 취할 수 있게 된 행동을 떠올려 보세요."}, {"type": "fill_in_the_blank", "question": "로마서 8장 2절에서는 '이는 그리스도 예수 안에 있는 생명의 성령의 법이 ___와 사망의 법에서 너를 해방하였음이라'고 선포합니다.", "bestAnswer": "죄", "acceptableAnswers": ["죄"], "rationale": "로마서 8장 2절은 예수 그리스도로 말미암아 주어진 생명의 성령의 법이 우리를 죄와 사망의 법에서 완전하게 해방시켰음을 증언합니다.", "hint": "사망과 함께 인간을 얽매고 있던 구약의 율법적 상태를 뜻하는 단어입니다."}, {"type": "multiple_choice", "question": "성경에서 말하는 '죄와 사망의 법'과 '생명의 성령의 법'에 대한 설명으로 가장 올바른 것은 무엇인가요?", "answerOptions": [{"text": "생명의 성령의 법은 예수 그리스도의 은혜로 죄 사함과 의로움을 거저 주어 우리를 해방시키는 법이다.", "isCorrect": true, "rationale": "예수님 안에서 새로 주어진 생명의 성령의 법은 인간의 행위가 아닌 하나님의 은혜와 구원을 다루는 새 언약의 법입니다."}, {"text": "죄와 사망의 법은 인간이 스스로 노력하면 충분히 지켜서 구원에 이를 수 있는 법이다.", "isCorrect": false, "rationale": "율법 아래에서는 인간의 노력으로 죄와 사망의 결과에서 벗어날 수 없습니다."}, {"text": "두 법은 서로 동일한 목적을 가지고 있어 어느 법을 따르든 결과가 같다.", "isCorrect": false, "rationale": "하나는 인간을 정죄로 이끄는 법이고, 다른 하나는 생명과 해방을 주는 법으로 완전히 다릅니다."}, {"text": "생명의 성령의 법은 구원받은 후에도 매일 죄를 짓지 않아야만 효력이 유지되는 법이다.", "isCorrect": false, "rationale": "생명의 성령의 법은 조건부 법이 아니라 예수님이 십자가에서 완전히 이루신 영원한 은혜의 법입니다."}], "hint": "인간의 행위와 노력에 매인 법과 예수님의 십자가로 이루어진 은혜의 법의 차이를 생각해 보세요."}, {"type": "multiple_select", "question": "에스더서에 나타난 하나님의 역사와 반전의 특징에 대한 올바른 설명을 모두 고르세요.", "answerOptions": [{"text": "에스더서 본문에는 '하나님'이라는 단어가 직접 등장하지 않는다.", "isCorrect": true, "rationale": "에스더서에는 하나님이라는 명칭이 직접 언급되지 않지만 그분의 손길과 영적 전쟁이 매우 세밀하게 묘사되어 있습니다."}, {"text": "모르드개의 조서가 반포되자 유다인들의 마음은 두려움에서 기쁨과 평안으로 바뀌었다.", "isCorrect": true, "rationale": "사망의 조서 때문에 절망하던 유다인들은 생명을 지킬 수 있는 새 조서를 통해 슬픔이 기쁨으로 역전되는 경험을 했습니다."}, {"text": "인간에게 길이 끝난 절망적인 상황에서도 하나님은 새로운 법(조서)으로 구원의 길을 여신다.", "isCorrect": true, "rationale": "인간의 시선으로는 해결 불가능한 사망의 법 앞에서 하나님은 새로운 생명의 조서를 준비하여 승리를 주셨습니다."}, {"text": "에스더는 아무런 죽음의 위험을 무릅쓰지 않고 왕비의 권력만으로 유다인을 구했다.", "isCorrect": false, "rationale": "에스더는 '죽으면 죽으리이다'라는 마음으로 금식하며 목숨을 걸고 왕 앞에 나아갔습니다."}], "hint": "에스더서의 독특한 서술 방식과 조서가 바뀜으로 인해 일어난 반전의 변화를 떠올려 보세요.", "hasAllOfTheAbove": false, "hasNoneOfTheAbove": false}, {"type": "short_answer", "question": "사도행전 9장에서 베드로가 8년 동안 중풍병으로 누워 있던 애니아를 찾아가 '애니아야 예수 그리스도께서 너를 낫게 하시니 일어나 네 자리를 정돈하라'고 말했을 때, 이 선포에 담긴 의미는 무엇인가요?", "grading": {"modelAnswer": "애니아가 눈으로 볼 때는 여전히 누워 있는 중풍병자처럼 보이지만, 예수 그리스도께서 이미 그를 고치셨으므로 더 이상 병자가 아니라 건강한 사람이라는 선포입니다.", "rationale": "베드로의 선포는 눈앞의 병든 형편을 보는 것이 아니라 예수 그리스도가 이루신 완성을 바탕으로 애니아가 이미 건강해졌음을 밝히는 믿음의 선포입니다.", "requiredAttributes": ["예수 그리스도가 애니아가 이미 낫게 하셨다(고치셨다)는 사실", "애니아가 더 이상 중풍병자가 아닌 건강한 사람이라는 신분의 변화"], "errors": {"misconceptions": ["애니아가 열심히 기도하고 노력해야 나중에 나을 것이라는 뜻으로 해석하는 경우"], "bluffs": ["베드로의 개인적인 의술이나 능력으로 병을 고쳐주었다고 쓰는 경우"]}}, "hint": "베드로가 말한 시점에 애니아가 이미 병자인지, 아니면 예수님 안에서 건강한 사람인지에 집중해 보세요."}, {"type": "fill_in_the_blank", "question": "사탄은 항상 문제, 연약함, 질병과 같은 눈앞의 ___을 보게 만들어 우리를 절망케 하지만, 성도는 말씀과 예수 그리스도 안에서 나의 진짜 모습을 바라보아야 합니다.", "bestAnswer": "형편", "acceptableAnswers": ["형편", "환경"], "rationale": "사탄은 우리를 속이기 위해 눈에 보이는 불리한 상황이나 형편을 자꾸 의식하게 만듭니다.", "hint": "눈에 보이는 시련, 문제, 상황 등을 통틀어 표현하는 단어입니다."}, {"type": "multiple_choice", "question": "이사야 53장 4절 '그는 실로 우리의 질고를 지고 우리의 슬픔을 당하였거늘'이라는 말씀처럼, 예수님이 십자가에서 직접 맡아 처리하신 것은 무엇인가요?", "answerOptions": [{"text": "인간이 당해야 할 질병, 고통, 슬픔과 죄의 짐", "isCorrect": true, "rationale": "예수님은 십자가에서 우리가 지고 있던 모든 질고, 슬픔, 죄를 친히 짊어지심으로 우리에게 평안과 자유를 주셨습니다."}, {"text": "세상에서 성공하기 위해 필요한 명예와 권력", "isCorrect": false, "rationale": "십자가는 세상의 물질적 성공이나 권력을 획득하기 위한 수단이 아닙니다."}, {"text": "율법을 하나씩 지켜나가는 인간의 도덕적 행위", "isCorrect": false, "rationale": "예수님은 우리의 죄와 질고를 대신 담당하신 것이지 인간의 율법적 행위를 십자가에 달으신 것이 아닙니다."}, {"text": "하만이 만든 사망의 조서를 집행하는 권한", "isCorrect": false, "rationale": "하만의 조서는 성경 비유 속 사탄의 사망 권세를 뜻하며 예수님이 담당하신 우리의 질고와는 구별됩니다."}], "hint": "예수님이 십자가에서 우리 대신 지신 짐이 무엇인지 본문 구절을 떠올려 보세요."}, {"type": "multiple_choice", "question": "로마서 8장 35절과 39절에서 강조하듯 환난이나 곤고, 핍박이나 그 어떤 피조물이라도 우리를 결코 끊을 수 없는 것은 무엇인가요?", "answerOptions": [{"text": "그리스도 예수 안에 있는 하나님의 사랑", "isCorrect": true, "rationale": "로마서 8장은 예수 그리스도 안에 있는 하나님의 사랑에서 그 어떤 시련이나 피조물도 우리를 끊을 수 없다고 분명히 선언합니다."}, {"text": "인간이 가진 강한 의지와 도덕적 결단력", "isCorrect": false, "rationale": "인간의 의지나 결단력은 형편에 따라 쉽게 흔들리고 끊어질 수 있습니다."}, {"text": "하만이 왕에게 받은 총리의 절대적인 정치적 권력", "isCorrect": false, "rationale": "하만의 권력은 한순간에 무너진 세상의 권력일 뿐입니다."}, {"text": "율법을 하나도 어기지 않고 스스로를 지키는 행위", "isCorrect": false, "rationale": "율법 아래에서의 행위는 결코 완전한 보장이 되지 못합니다."}], "hint": "예수님 안에 거하는 성도에게 영원히 유지되는 하나님의 마음을 생각해 보세요."}, {"type": "short_answer", "question": "자기 모습이나 형편을 바라보는 신앙과 '예수 안에서 나를 바라보는 신앙'의 차이점을 한두 문장으로 설명하세요.", "grading": {"modelAnswer": "자기 형편을 보는 신앙은 눈에 보이는 연약함과 문제에 매여 절망하지만, 예수 안에서 나를 보는 신앙은 내가 어떠하든 예수님이 십자가에서 이루신 의로움과 온전함을 믿고 담대히 살아가는 것입니다.", "rationale": "눈앞의 형편을 바라보면 절망할 수밖에 없으나, 예수님 안에 있는 나의 신분(의인, 온전함, 건강함)을 바라보는 것이 성경이 말하는 올바른 믿음입니다.", "requiredAttributes": ["눈에 보이는 자신의 연약함이나 형편에 매이지 않음", "예수 그리스도 안에서 주어진 의롭고 온전한 신분/약속을 믿음"], "errors": {"misconceptions": ["자신의 행위를 개선해서 더 좋은 형편을 만드는 것이 믿음이라고 착각하는 경우"], "bluffs": ["단순히 긍정적인 생각을 가지면 마음이 편해진다는 식의 세상적 처세술로 설명하는 경우"]}}, "hint": "눈에 보이는 내 모습(부족함, 병, 문제)과 예수님의 십자가로 완성된 내 모습의 차이에 집중하세요."}]}, V={"est 8:9": "그 때 시완월 곧 삼월 이십삼일에 왕의 서기관이 소집되고 모르드개가 시키는 대로 조서를 써서 인도로부터 구스까지의 백이십칠 지방 유다인과 대신과 지방관과 관원에게 전할새 각 지방의 문자와 각 민족의 언어와 유다인의 문자와 언어로 쓰되", "est 8:10": "아하수에로 왕의 명의로 쓰고 왕의 반지로 인을 치고 그 조서를 역졸들에게 부쳐 전하게 하니 그들은 왕궁에서 길러서 왕의 일에 쓰는 준마를 타는 자들이라", "est 8:11": "조서에는 왕이 여러 고을에 있는 유다인에게 허락하여 그들이 함께 모여 스스로 생명을 보호하여 각 지방의 백성 중 세력을 가지고 그들을 치려하는 자들과 그들의 처자를 죽이고 도륙하고 진멸하고 그 재산을 탈취하게 하되", "est 8:12": "아하수에로 왕의 각 지방에서 아달월 곧 십이월 십삼일 하루 동안에 하게 하였고", "est 8:13": "이 조서 초본을 각 지방에 전하고 각 민족에게 반포하고 유다인들에게 준비하였다가 그 날에 대적에게 원수를 갚게 한지라", "est 8:14": "왕의 어명이 매우 급하매 역졸이 왕의 일에 쓰는 준마를 타고 빨리 나가고 그 조서가 도성 수산에도 반포되니라", "rom 8:1": "그러므로 이제 그리스도 예수 안에 있는 자에게는 결코 정죄함이 없나니", "rom 8:2": "이는 그리스도 예수 안에 있는 생명의 성령의 법이 죄와 사망의 법에서 너를 해방하였음이라", "rom 8:35": "누가 우리를 그리스도의 사랑에서 끊으리요 환난이나 곤고나 박해나 기근이나 적신이나 위험이나 칼이랴", "rom 8:39": "높음이나 깊음이나 다른 어떤 피조물이라도 우리를 우리 주 그리스도 예수 안에 있는 하나님의 사랑에서 끊을 수 없으리라", "act 9:32": "그 때에 베드로가 사방으로 두루 다니다가 룻다에 사는 성도들에게도 내려갔더니", "act 9:33": "거기서 애니아라 하는 사람을 만나매 그는 중풍병으로 침상 위에 누운 지 여덟 해라", "act 9:34": "베드로가 이르되 애니아야 예수 그리스도께서 너를 낫게 하시니 일어나 네 자리를 정돈하라 한대 곧 일어나니", "isa 53:4": "그는 실로 우리의 질고를 지고 우리의 슬픔을 당하였거늘 우리는 생각하기를 그는 징벌을 받아 하나님께 맞으며 고난을 당한다 하였노라", "isa 53:5": "그가 찔림은 우리의 허물 때문이요 그가 상함은 우리의 죄악 때문이라 그가 징계를 받으므로 우리는 평화를 누리고 그가 채찍에 맞으므로 우리는 나음을 받았도다", "1co 15:45": "기록된 바 첫 사람 아담은 생령이 되었다 함과 같이 마지막 아담은 살려 주는 영이 되었나니", "heb 10:14": "그가 거룩하게 된 자들을 한 번의 제사로 영원히 온전하게 하셨느니라", "heb 11:1": "믿음은 바라는 것들의 실상이요 보이지 않는 것들의 증거니", "heb 5:13": "이는 젖을 먹는 자마다 어린 아이니 의의 말씀을 경험하지 못한 자요", "est 4:14": "이 때에 네가 만일 잠잠하여 말이 없으면 유다인은 다른 데로 말미암아 놓임과 구원을 얻으려니와 너와 네 아버지 집은 멸망하리라 네가 왕후의 자리를 얻은 것이 이 때를 위함이 아닌지 누가 알겠느냐 하니", "est 4:16": "당신은 가서 수산에 있는 유다인을 다 모으고 나를 위하여 금식하되 밤낮 삼 일을 먹지도 말고 마시지도 마소서 나도 나의 시녀와 더불어 이렇게 금식한 후에 규례를 어기고 왕에게 나아가리니 죽으면 죽으리이다 하니라", "est 3:13": "이에 그 조서를 역졸에게 맡겨 왕의 각 지방에 보내니 열두째 달 곧 아달월 십삼일 하루 동안에 모든 유다인을 젊은이 늙은이 어린이 여인들을 막론하고 죽이고 도륙하고 진멸하고 또 그 재산을 탈취하라 하였고", "est 8:8": "너희는 왕의 명의로 유다인에게 조서를 뜻대로 쓰고 왕의 반지로 인을 칠지어다 왕의 이름을 쓰고 왕의 반지로 인친 조서는 누구든지 철회할 수 없음이니라 하니라"};
-const fmt=s=>{s=+s;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):String(m).padStart(2,'0'))+':'+String(x).padStart(2,'0')};
-const ICON=n=>`<svg class="i"><use href="#${n}"/></svg>`;
+const QUIZ={"title": "에스더서와 복음 퀴즈", "questions": [{"type": "multiple_choice", "question": "에스더서에서 총리 하만이 왕의 인장으로 인을 쳐서 반포한 첫 번째 조서(사망의 조서)의 주된 내용은 무엇인가요?", "answerOptions": [{"text": "아달월(12월) 13일에 유다인을 남녀노소 막론하고 다 죽이고 그 재산을 탈취하게 하였다.", "isCorrect": true, "rationale": "하만은 모르드개와 유다 민족을 진멸하기 위해 왕의 명의와 인장으로 유다인 살육 및 재산 몰수를 명하는 조서를 내렸습니다."}, {"text": "유다인들에게 자유를 주고 고국으로 안전하게 돌아가도록 허락하였다.", "isCorrect": false, "rationale": "유다인을 고국으로 돌려보내는 것은 사망의 조서가 아니라 해방과 귀환에 관한 내용이므로 하만의 의도와 반대됩니다."}, {"text": "모르드개 한 사람만 포로로 잡고 나머지 유다인은 무죄로 방면하게 하였다.", "isCorrect": false, "rationale": "하만은 모르드개 개인뿐만 아니라 제국 내의 모든 유다 민족 전체를 진멸하고자 했습니다."}, {"text": "유다인들이 성벽을 재건하고 스스로 법률을 제정할 수 있는 권한을 주었다.", "isCorrect": false, "rationale": "하만의 조서는 유다인을 멸망시키기 위한 폭력적인 조서였으며 자치권을 부여하는 내용이 아닙니다."}], "hint": "하만이 유다 민족 전체를 멸절하기 위해 정한 날짜와 목적을 생각해 보세요."}, {"type": "multiple_choice", "question": "에스더 8장에서 모르드개를 통해 반포된 두 번째 조서(생명의 조서)가 유다인에게 가져다준 권한은 무엇인가요?", "answerOptions": [{"text": "유다인들이 함께 모여 스스로 생명을 보호하고 대적하는 자들을 치며 원수를 갚게 하였다.", "isCorrect": true, "rationale": "첫 번째 조서를 취소할 수 없었기에, 왕은 두 번째 조서를 통해 유다인이 대적에 맞서 스스로를 보호하고 승리할 수 있는 권리를 허락했습니다."}, {"text": "첫 번째 조서를 완벽하게 취소하고 하만의 모든 지위를 원상복구 시켰다.", "isCorrect": false, "rationale": "페르시아의 법상 이미 왕의 인장으로 찍힌 조서는 취소할 수 없었기에 새로운 대항 조서가 필요했습니다."}, {"text": "유다인들이 싸우지 않고 모두 다른 나라로 피신하도록 명령하였다.", "isCorrect": false, "rationale": "두 번째 조서는 도망치는 것이 아니라 당당히 모여 생명을 지키고 대적을 이기도록 명했습니다."}, {"text": "유다인들에게 무기를 반납하고 하만의 신하들에게 굴복하도록 명령하였다.", "isCorrect": false, "rationale": "두 번째 조서는 대적에게 맞서 대항할 수 있는 생명과 승리의 길이 열린 조서입니다."}], "hint": "이미 반포된 사망의 조서에 맞서 유다인들이 생명을 지키기 위해 취할 수 있게 된 행동을 떠올려 보세요."}, {"type": "fill_in_the_blank", "question": "로마서 8장 2절에서는 '이는 그리스도 예수 안에 있는 생명의 성령의 법이 ___와 사망의 법에서 너를 해방하였음이라'고 선포합니다.", "bestAnswer": "죄", "acceptableAnswers": ["죄"], "rationale": "로마서 8장 2절은 예수 그리스도로 말미암아 주어진 생명의 성령의 법이 우리를 죄와 사망의 법에서 완전하게 해방시켰음을 증언합니다.", "hint": "사망과 함께 인간을 얽매고 있던 구약의 율법적 상태를 뜻하는 단어입니다."}, {"type": "multiple_choice", "question": "성경에서 말하는 '죄와 사망의 법'과 '생명의 성령의 법'에 대한 설명으로 가장 올바른 것은 무엇인가요?", "answerOptions": [{"text": "생명의 성령의 법은 예수 그리스도의 은혜로 죄 사함과 의로움을 거저 주어 우리를 해방시키는 법이다.", "isCorrect": true, "rationale": "예수님 안에서 새로 주어진 생명의 성령의 법은 인간의 행위가 아닌 하나님의 은혜와 구원을 다루는 새 언약의 법입니다."}, {"text": "죄와 사망의 법은 인간이 스스로 노력하면 충분히 지켜서 구원에 이를 수 있는 법이다.", "isCorrect": false, "rationale": "율법 아래에서는 인간의 노력으로 죄와 사망의 결과에서 벗어날 수 없습니다."}, {"text": "두 법은 서로 동일한 목적을 가지고 있어 어느 법을 따르든 결과가 같다.", "isCorrect": false, "rationale": "하나는 인간을 정죄로 이끄는 법이고, 다른 하나는 생명과 해방을 주는 법으로 완전히 다릅니다."}, {"text": "생명의 성령의 법은 구원받은 후에도 매일 죄를 짓지 않아야만 효력이 유지되는 법이다.", "isCorrect": false, "rationale": "생명의 성령의 법은 조건부 법이 아니라 예수님이 십자가에서 완전히 이루신 영원한 은혜의 법입니다."}], "hint": "인간의 행위와 노력에 매인 법과 예수님의 십자가로 이루어진 은혜의 법의 차이를 생각해 보세요."}, {"type": "multiple_select", "question": "에스더서에 나타난 하나님의 역사와 반전의 특징에 대한 올바른 설명을 모두 고르세요.", "answerOptions": [{"text": "에스더서 본문에는 '하나님'이라는 단어가 직접 등장하지 않는다.", "isCorrect": true, "rationale": "에스더서에는 하나님이라는 명칭이 직접 언급되지 않지만 그분의 손길과 영적 전쟁이 매우 세밀하게 묘사되어 있습니다."}, {"text": "모르드개의 조서가 반포되자 유다인들의 마음은 두려움에서 기쁨과 평안으로 바뀌었다.", "isCorrect": true, "rationale": "사망의 조서 때문에 절망하던 유다인들은 생명을 지킬 수 있는 새 조서를 통해 슬픔이 기쁨으로 역전되는 경험을 했습니다."}, {"text": "인간에게 길이 끝난 절망적인 상황에서도 하나님은 새로운 법(조서)으로 구원의 길을 여신다.", "isCorrect": true, "rationale": "인간의 시선으로는 해결 불가능한 사망의 법 앞에서 하나님은 새로운 생명의 조서를 준비하여 승리를 주셨습니다."}, {"text": "에스더는 아무런 죽음의 위험을 무릅쓰지 않고 왕비의 권력만으로 유다인을 구했다.", "isCorrect": false, "rationale": "에스더는 '죽으면 죽으리이다'라는 마음으로 금식하며 목숨을 걸고 왕 앞에 나아갔습니다."}], "hint": "에스더서의 독특한 서술 방식과 조서가 바뀜으로 인해 일어난 반전의 변화를 떠올려 보세요.", "hasAllOfTheAbove": false, "hasNoneOfTheAbove": false}, {"type": "short_answer", "question": "사도행전 9장에서 베드로가 8년 동안 중풍병으로 누워 있던 애니아를 찾아가 '애니아야 예수 그리스도께서 너를 낫게 하시니 일어나 네 자리를 정돈하라'고 말했을 때, 이 선포에 담긴 의미는 무엇인가요?", "grading": {"modelAnswer": "애니아가 눈으로 볼 때는 여전히 누워 있는 중풍병자처럼 보이지만, 예수 그리스도께서 이미 그를 고치셨으므로 더 이상 병자가 아니라 건강한 사람이라는 선포입니다.", "rationale": "베드로의 선포는 눈앞의 병든 형편을 보는 것이 아니라 예수 그리스도가 이루신 완성을 바탕으로 애니아가 이미 건강해졌음을 밝히는 믿음의 선포입니다.", "requiredAttributes": ["예수 그리스도가 애니아가 이미 낫게 하셨다(고치셨다)는 사실", "애니아가 더 이상 중풍병자가 아닌 건강한 사람이라는 신분의 변화"], "errors": {"misconceptions": ["애니아가 열심히 기도하고 노력해야 나중에 나을 것이라는 뜻으로 해석하는 경우"], "bluffs": ["베드로의 개인적인 의술이나 능력으로 병을 고쳐주었다고 쓰는 경우"]}}, "hint": "베드로가 말한 시점에 애니아가 이미 병자인지, 아니면 예수님 안에서 건강한 사람인지에 집중해 보세요."}, {"type": "fill_in_the_blank", "question": "사탄은 항상 문제, 연약함, 질병과 같은 눈앞의 ___을 보게 만들어 우리를 절망케 하지만, 성도는 말씀과 예수 그리스도 안에서 나의 진짜 모습을 바라보아야 합니다.", "bestAnswer": "형편", "acceptableAnswers": ["형편", "환경"], "rationale": "사탄은 우리를 속이기 위해 눈에 보이는 불리한 상황이나 형편을 자꾸 의식하게 만듭니다.", "hint": "눈에 보이는 시련, 문제, 상황 등을 통틀어 표현하는 단어입니다."}, {"type": "multiple_choice", "question": "이사야 53장 4절 '그는 실로 우리의 질고를 지고 우리의 슬픔을 당하였거늘'이라는 말씀처럼, 예수님이 십자가에서 직접 맡아 처리하신 것은 무엇인가요?", "answerOptions": [{"text": "인간이 당해야 할 질병, 고통, 슬픔과 죄의 짐", "isCorrect": true, "rationale": "예수님은 십자가에서 우리가 지고 있던 모든 질고, 슬픔, 죄를 친히 짊어지심으로 우리에게 평안과 자유를 주셨습니다."}, {"text": "세상에서 성공하기 위해 필요한 명예와 권력", "isCorrect": false, "rationale": "십자가는 세상의 물질적 성공이나 권력을 획득하기 위한 수단이 아닙니다."}, {"text": "율법을 하나씩 지켜나가는 인간의 도덕적 행위", "isCorrect": false, "rationale": "예수님은 우리의 죄와 질고를 대신 담당하신 것이지 인간의 율법적 행위를 십자가에 달으신 것이 아닙니다."}, {"text": "하만이 만든 사망의 조서를 집행하는 권한", "isCorrect": false, "rationale": "하만의 조서는 성경 비유 속 사탄의 사망 권세를 뜻하며 예수님이 담당하신 우리의 질고와는 구별됩니다."}], "hint": "예수님이 십자가에서 우리 대신 지신 짐이 무엇인지 본문 구절을 떠올려 보세요."}, {"type": "multiple_choice", "question": "로마서 8장 35절과 39절에서 강조하듯 환난이나 곤고, 핍박이나 그 어떤 피조물이라도 우리를 결코 끊을 수 없는 것은 무엇인가요?", "answerOptions": [{"text": "그리스도 예수 안에 있는 하나님의 사랑", "isCorrect": true, "rationale": "로마서 8장은 예수 그리스도 안에 있는 하나님의 사랑에서 그 어떤 시련이나 피조물도 우리를 끊을 수 없다고 분명히 선언합니다."}, {"text": "인간이 가진 강한 의지와 도덕적 결단력", "isCorrect": false, "rationale": "인간의 의지나 결단력은 형편에 따라 쉽게 흔들리고 끊어질 수 있습니다."}, {"text": "하만이 왕에게 받은 총리의 절대적인 정치적 권력", "isCorrect": false, "rationale": "하만의 권력은 한순간에 무너진 세상의 권력일 뿐입니다."}, {"text": "율법을 하나도 어기지 않고 스스로를 지키는 행위", "isCorrect": false, "rationale": "율법 아래에서의 행위는 결코 완전한 보장이 되지 못합니다."}], "hint": "예수님 안에 거하는 성도에게 영원히 유지되는 하나님의 마음을 생각해 보세요."}, {"type": "short_answer", "question": "자기 모습이나 형편을 바라보는 신앙과 '예수 안에서 나를 바라보는 신앙'의 차이점을 한두 문장으로 설명하세요.", "grading": {"modelAnswer": "자기 형편을 보는 신앙은 눈에 보이는 연약함과 문제에 매여 절망하지만, 예수 안에서 나를 보는 신앙은 내가 어떠하든 예수님이 십자가에서 이루신 의로움과 온전함을 믿고 담대히 살아가는 것입니다.", "rationale": "눈앞의 형편을 바라보면 절망할 수밖에 없으나, 예수님 안에 있는 나의 신분(의인, 온전함, 건강함)을 바라보는 것이 성경이 말하는 올바른 믿음입니다.", "requiredAttributes": ["눈에 보이는 자신의 연약함이나 형편에 매이지 않음", "예수 그리스도 안에서 주어진 의롭고 온전한 신분/약속을 믿음"], "errors": {"misconceptions": ["자신의 행위를 개선해서 더 좋은 형편을 만드는 것이 믿음이라고 착각하는 경우"], "bluffs": ["단순히 긍정적인 생각을 가지면 마음이 편해진다는 식의 세상적 처세술로 설명하는 경우"]}}, "hint": "눈에 보이는 내 모습(부족함, 병, 문제)과 예수님의 십자가로 완성된 내 모습의 차이에 집중하세요."}]}, V={"est 8:9": "그 때 시완월 곧 삼월 이십삼일에 왕의 서기관이 소집되고 모르드개가 시키는 대로 조서를 써서 인도로부터 구스까지의 백이십칠 지방 유다인과 대신과 지방관과 관원에게 전할새 각 지방의 문자와 각 민족의 언어와 유다인의 문자와 언어로 쓰되", "est 8:10": "아하수에로 왕의 명의로 쓰고 왕의 반지로 인을 치고 그 조서를 역졸들에게 부쳐 전하게 하니 그들은 왕궁에서 길러서 왕의 일에 쓰는 준마를 타는 자들이라", "est 8:11": "조서에는 왕이 여러 고을에 있는 유다인에게 허락하여 그들이 함께 모여 스스로 생명을 보호하여 각 지방의 백성 중 세력을 가지고 그들을 치려하는 자들과 그들의 처자를 죽이고 도륙하고 진멸하고 그 재산을 탈취하게 하되", "est 8:12": "아하수에로 왕의 각 지방에서 아달월 곧 십이월 십삼일 하루 동안에 하게 하였고", "est 8:13": "이 조서 초본을 각 지방에 전하고 각 민족에게 반포하고 유다인들에게 준비하였다가 그 날에 대적에게 원수를 갚게 한지라", "est 8:14": "왕의 어명이 매우 급하매 역졸이 왕의 일에 쓰는 준마를 타고 빨리 나가고 그 조서가 도성 수산에도 반포되니라", "rom 8:1": "그러므로 이제 그리스도 예수 안에 있는 자에게는 결코 정죄함이 없나니", "rom 8:2": "이는 그리스도 예수 안에 있는 생명의 성령의 법이 죄와 사망의 법에서 너를 해방하였음이라", "rom 8:35": "누가 우리를 그리스도의 사랑에서 끊으리요 환난이나 곤고나 박해나 기근이나 적신이나 위험이나 칼이랴", "rom 8:39": "높음이나 깊음이나 다른 어떤 피조물이라도 우리를 우리 주 그리스도 예수 안에 있는 하나님의 사랑에서 끊을 수 없으리라", "act 9:32": "그 때에 베드로가 사방으로 두루 다니다가 룻다에 사는 성도들에게도 내려갔더니", "act 9:33": "거기서 애니아라 하는 사람을 만나매 그는 중풍병으로 침상 위에 누운 지 여덟 해라", "act 9:34": "베드로가 이르되 애니아야 예수 그리스도께서 너를 낫게 하시니 일어나 네 자리를 정돈하라 한대 곧 일어나니", "isa 53:4": "그는 실로 우리의 질고를 지고 우리의 슬픔을 당하였거늘 우리는 생각하기를 그는 징벌을 받아 하나님께 맞으며 고난을 당한다 하였노라", "isa 53:5": "그가 찔림은 우리의 허물 때문이요 그가 상함은 우리의 죄악 때문이라 그가 징계를 받으므로 우리는 평화를 누리고 그가 채찍에 맞으므로 우리는 나음을 받았도다", "1co 15:45": "기록된 바 첫 사람 아담은 생령이 되었다 함과 같이 마지막 아담은 살려 주는 영이 되었나니", "heb 10:14": "그가 거룩하게 된 자들을 한 번의 제사로 영원히 온전하게 하셨느니라", "heb 11:1": "믿음은 바라는 것들의 실상이요 보이지 않는 것들의 증거니", "heb 5:13": "이는 젖을 먹는 자마다 어린 아이니 의의 말씀을 경험하지 못한 자요", "est 4:14": "이 때에 네가 만일 잠잠하여 말이 없으면 유다인은 다른 데로 말미암아 놓임과 구원을 얻으려니와 너와 네 아버지 집은 멸망하리라 네가 왕후의 자리를 얻은 것이 이 때를 위함이 아닌지 누가 알겠느냐 하니", "est 4:16": "당신은 가서 수산에 있는 유다인을 다 모으고 나를 위하여 금식하되 밤낮 삼 일을 먹지도 말고 마시지도 마소서 나도 나의 시녀와 더불어 이렇게 금식한 후에 규례를 어기고 왕에게 나아가리니 죽으면 죽으리이다 하니라", "est 3:13": "이에 그 조서를 역졸에게 맡겨 왕의 각 지방에 보내니 열두째 달 곧 아달월 십삼일 하루 동안에 모든 유다인을 젊은이 늙은이 어린이 여인들을 막론하고 죽이고 도륙하고 진멸하고 또 그 재산을 탈취하라 하였고", "est 8:8": "너희는 왕의 명의로 유다인에게 조서를 뜻대로 쓰고 왕의 반지로 인을 칠지어다 왕의 이름을 쓰고 왕의 반지로 인친 조서는 누구든지 철회할 수 없음이니라 하니라"}, MM={"name": "두 가지 조서 (에스더 8:9-14)", "children": [{"name": "에스더서의 영적 전쟁", "children": [{"name": "하나님 단어 미등장"}, {"name": "하만(사탄) vs 모르드개(성령)의 대립"}, {"name": "극적인 반전 (사망에서 생명으로)"}]}, {"name": "두 가지 조서의 비교", "children": [{"name": "하만의 조서 (첫 번째 조서)", "children": [{"name": "아달월 13일 유다인 진멸 명시"}, {"name": "사망의 조서 (취소 불가)"}, {"name": "죄와 사망의 법 (율법)"}, {"name": "인간의 절망적 형편"}]}, {"name": "모르드개의 조서 (두 번째 조서)", "children": [{"name": "유다인의 대적 소탕 및 생명 보호 허락"}, {"name": "생명의 조서 (반전과 구원)"}, {"name": "생명의 성령의 법 (은혜의 법)"}, {"name": "예수 안에서의 해방과 자유"}]}]}, {"name": "신앙과 말씀의 경험", "children": [{"name": "성막의 구경꾼을 벗어남", "children": [{"name": "문, 번제단, 물두멍, 성소를 통과"}, {"name": "예수님을 삶 속에서 직접 경험"}]}, {"name": "믿음의 성장 과정", "children": [{"name": "어린아이(젖)에서 단단한 식물로"}, {"name": "아브라함의 약속 경험 과정"}, {"name": "문제와 어려움을 통한 하나님 경험"}]}]}, {"name": "형편 vs 예수 안에서의 실상", "children": [{"name": "사탄이 주는 시각", "children": [{"name": "형편, 문제, 질병, 가난에 매임"}, {"name": "자신의 부족함과 죄인이라는 생각에 갇힘"}]}, {"name": "하나님이 주시는 시각", "children": [{"name": "애니아: 중풍병자 아닌 건강한 자"}, {"name": "암 환자/알코올 중독자: 예수 안에서 온전함"}, {"name": "예수님의 대속 (질고와 슬픔을 담당)"}, {"name": "끊을 수 없는 하나님의 사랑 (로마서 8장)"}]}]}]};
 const $=s=>document.querySelector(s);
+const fmt=s=>{s=+s;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):String(m).padStart(2,'0'))+':'+String(x).padStart(2,'0')};
 
-/* verses */
-$('#passage').innerHTML=[9,10,11,12,13,14].map(n=>`<li><b>${n}</b><span>${V['est 8:'+n]}</span></li>`).join('');
-const VMAP={'v-heb5':'heb 5:13','v-rom1':'rom 8:1','v-rom2':'rom 8:2','v-1co':'1co 15:45','v-isa':'isa 53:4','v-heb11':'heb 11:1','v-rom35':'rom 8:35','v-rom39':'rom 8:39','v-heb10':'heb 10:14'};
-for(const [id,k] of Object.entries(VMAP))document.getElementById(id).textContent=V[k];
-$('#v-act').textContent=[32,33,34].map(n=>V['act 9:'+n]).join(' ');
-$('#vHaman').textContent=V['est 3:13'];$('#vMord').textContent=V['est 8:11'];
-
-/* player */
-const canEmbed=/^https?:/.test(location.protocol);let ytp=null,ready=false,pending=null;
-const pw=$('#pwrap'),note=$('#pnote'),isNarrow=()=>innerWidth<=1080;
-if(canEmbed){
-  window.onYouTubeIframeAPIReady=()=>{ytp=new YT.Player('player',{videoId:VID,playerVars:{rel:0,playsinline:1,modestbranding:1},events:{onReady:()=>{ready=true;if(pending!==null){go(pending);pending=null}},onStateChange:e=>{playing=e.data===1;floatCheck()}}})};
-  const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
-  note.innerHTML='본문의 <b>▶ 시간</b> 버튼을 누르면 이 영상이 그 장면으로 이동합니다.';
-}else{
-  $('#player').outerHTML=`<a class="ph" href="${PAGE||'https://www.youtube.com/watch?v='+VID}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${VID}/hqdefault.jpg" alt=""><span class="play"><svg viewBox="0 0 10 10" width="24" height="24"><path d="M3 1.5 L9 5 L3 8.5Z" fill="#fff"/></svg></span></a>`;
-  note.innerHTML=PAGE?`파일로 열면 유튜브 정책상 이 안에서 재생되지 않습니다. <a href="${PAGE}" target="_blank" rel="noopener">온라인 페이지로 열기</a>를 누르면 페이지 안에서 바로 재생됩니다.`:'파일로 열면 버튼을 누를 때 유튜브가 새 탭에서 그 장면부터 열립니다.';
-}
-let playing=false,closed=false,want=false;
-function go(t){ytp.seekTo(t,true);ytp.playVideo()}
-function jump(t){t=+t;closed=false;want=true;
-  if(!canEmbed){window.open(`https://www.youtube.com/watch?v=${VID}&t=${t}s`,'_blank','noopener');return}
-  if(ready)go(t);else pending=t;
-  if(isNarrow()){const r=$('.pslot').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)pw.classList.add('float')}
-}
-function floatCheck(){if(!canEmbed||!isNarrow()){pw.classList.remove('float');return}const r=$('.pslot').getBoundingClientRect();const off=r.bottom<60||r.top>innerHeight;if(!off)want=false;pw.classList.toggle('float',off&&(playing||want)&&!closed)}
-$('#pClose').onclick=()=>{closed=true;pw.classList.remove('float');ytp&&ytp.pauseVideo()};
-function bind(root=document){root.querySelectorAll('[data-t]').forEach(b=>{if(b.dataset.b)return;b.dataset.b=1;if(b.classList.contains('vt')&&!b.innerHTML.trim())b.innerHTML=ICON('i-play')+fmt(b.dataset.t);b.addEventListener('click',e=>{e.stopPropagation();jump(b.dataset.t)})})}
-
-/* flow + toc */
-const MV=[['m1','i-tent','구경꾼이 아닌 신앙',122],['m2','i-scroll','에스더서의 두 조서',661],['m3','i-scale','두 가지 법',1080],['m4','i-eye','내가 보는 나, 예수 안의 나',1682],['m5','i-swap','살려 주는 영',2552],['m6','i-anchor','믿음, 예수 안에서 사는 법',2973]];
-$('#flowBox').innerHTML=MV.map((m,i)=>`<a class="fstep" href="#${m[0]}" style="text-decoration:none;color:inherit"><span class="dot">${ICON(m[1])}</span><span class="no">STEP ${i+1}</span><b>${m[2]}</b><span class="t">${fmt(m[3])}부터</span></a>`).join('');
-$('#toc').innerHTML=MV.map((m,i)=>`<button data-go="${m[0]}"><i>${i+1}</i><span>${m[2]}</span><small>${fmt(m[3])}</small></button>`).join('');
-document.querySelectorAll('#toc button').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.go).scrollIntoView({behavior:'smooth'}));
-
-/* scroll: progress, nav, toc, float */
-const prog=$('#prog'),links=[...document.querySelectorAll('header.bar nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href'))),tocB=[...document.querySelectorAll('#toc button')];
+/* nav, progress, reveal */
+const prog=$('#prog'),links=[...document.querySelectorAll('nav.tabs a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
 function onScroll(){const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
   let idx=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)idx=i});links.forEach((a,i)=>a.classList.toggle('on',i===idx));
-  const on=links[idx],bar=on.parentElement;if(on.offsetLeft<bar.scrollLeft||on.offsetLeft+on.offsetWidth>bar.scrollLeft+bar.clientWidth)bar.scrollTo({left:on.offsetLeft-16,behavior:'smooth'});
-  let m=-1;MV.forEach((x,i)=>{if(document.getElementById(x[0]).getBoundingClientRect().top<innerHeight*.35)m=i});tocB.forEach((b,i)=>b.classList.toggle('on',i===m));floatCheck()}
-addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const on=links[idx],bar=on.parentElement;if(on.offsetLeft<bar.scrollLeft||on.offsetLeft+on.offsetWidth>bar.scrollLeft+bar.clientWidth)bar.scrollTo({left:on.offsetLeft-20,behavior:'smooth'});}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*0.08)+'s';io.observe(el)});
 if(location.hash==='#all')document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));
 
-/* tabernacle */
-const TB={
- out:['i-tent','밖에서 구경하는 사람','성막을 밖에서 구경하면 흰 휘장만 둘러쳐 있어서 안에 어떤 것들이 들어 있는지 전혀 볼 수가 없습니다.'],
- gate:['i-door','문','구경꾼이 아닌 사람은 문을 통과해 들어갑니다. 성막 전체가 예수님을 나타내고, 그 하나하나에도 예수님이 나타나 있습니다.'],
- altar:['i-fire','번제단','자신을 온전히 하나님 앞에 제물로 드려서 우리 죄를 씻으신 예수님'],
- laver:['i-drop','물두멍','다시 한번 우리 자신을 내려놓고, 예수님으로 하는 신앙을 가르치는 예수님'],
- bread:['i-bread','떡상 · 성소 북쪽','생명의 떡 되신 예수님'],
- lamp:['i-lamp','등대 · 성소 남쪽','빛 되신 예수님'],
- incense:['i-pray','향단 · 성소 가운데','중보의 기도 되시는 예수님'],
- ark:['i-box','법궤 · 지성소','성소를 지나 지성소에 들어가면 법궤가 있습니다.']
-};
-(()=>{const st=$('#tabStage'),info=$('#tabInfo'),chips=$('#tabChips'),order=['gate','altar','laver','bread','lamp','incense','ark'],seen=new Set();
- chips.innerHTML=order.map(k=>`<span data-k="${k}">${TB[k][1].split(' · ')[0]}</span>`).join('');
- function show(k){const x=TB[k];if(k!=='out')seen.add(k);st.querySelectorAll('.hot').forEach(h=>h.classList.toggle('on',h.dataset.k===k));chips.querySelectorAll('span').forEach(c=>c.classList.toggle('seen',seen.has(c.dataset.k)));
-  const ins=st.classList.contains('inside');const nx=order[(order.indexOf(k)+1)%order.length];
-  info.innerHTML=`<span class="ic">${ICON(x[0])}</span><h5>${x[1]}</h5><p>${x[2]}</p><div class="ctrl">${ins?`<button class="btn" id="tbNext">다음: ${TB[nx][1].split(' · ')[0]}</button><button class="btn ghost" id="tbOut">밖으로</button>`:'<button class="btn" id="tbIn">문으로 들어가기</button>'}<button class="vt" data-t="242"></button></div>`;bind(info);
-  const i=$('#tbIn'),o=$('#tbOut'),n=$('#tbNext');if(i)i.onclick=()=>{st.classList.add('inside');show('gate')};if(o)o.onclick=()=>{st.classList.remove('inside');show('out')};if(n)n.onclick=()=>show(nx)}
- st.querySelectorAll('.hot').forEach(h=>h.addEventListener('click',()=>{if(st.classList.contains('inside'))show(h.dataset.k)}));show('out')})();
+/* video modal */
+const CH=[[2,'본문 낭독 · 에스더 8장 9~14절'],[122,'에스더서의 영적 전쟁 · 성막의 구경꾼'],[661,'하만의 조서와 에스더'],[1080,'죄와 사망의 법, 생명의 성령의 법'],[1682,'내가 보는 나, 예수 안의 나 · 애니아'],[2552,'살려 주는 영, 대신 지신 예수님'],[2973,'믿음, 예수 안에서 사는 법']];
+const vm=$('#vm'),vp=$('#vplayer'),canEmbed=/^https?:/.test(location.protocol);
+$('#chap').innerHTML=CH.map(c=>`<button class="c" data-v="${c[0]}"><small>${fmt(c[0])}</small><span>${c[1]}</span></button>`).join('');
+function openV(t){t=+t||0;
+  if(canEmbed){vp.innerHTML=`<iframe src="https://www.youtube.com/embed/${VID}?start=${t}&autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="설교 영상"></iframe>`}
+  else{const href=PAGE?PAGE+'#video-'+t:`https://www.youtube.com/watch?v=${VID}&t=${t}s`;vp.innerHTML=`<a class="ph" href="${href}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${VID}/hqdefault.jpg" alt=""><span>파일로 열면 이 안에서 재생되지 않아요.<br>눌러서 온라인 페이지에서 보기 ↗</span></a>`}
+  document.querySelectorAll('#chap .c').forEach(b=>{const s=+b.dataset.v,n=b.nextElementSibling;b.classList.toggle('on',t>=s&&(!n||t<+n.dataset.v))});
+  vm.classList.add('open');document.body.style.overflow='hidden'}
+function closeV(){vm.classList.remove('open');vp.innerHTML='';document.body.style.overflow=''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){e.preventDefault();openV(b.dataset.v)}});
+$('#vx').onclick=closeV;vm.addEventListener('click',e=>{if(e.target===vm)closeV()});addEventListener('keydown',e=>{if(e.key==='Escape')closeV()});
+{const m=location.hash.match(/^#video-(\d+)/);if(m&&canEmbed)setTimeout(()=>openV(m[1]),400)}
+const VL=t=>`<button class="vlink" data-v="${t}"><i></i>영상 ${fmt(t)}</button>`;
 
-/* story steps */
-const ST=[
- ['i-flame','하만의 분노','dark','분노와 음모','왕의 신임을 얻어 총리가 된 하만. 다른 민족들은 다 굴복하는데 모르드개만 굴복하지 않았습니다. 알아보니 모르드개는 유다인이었습니다. 하만은 “모르드개만 죽일 게 아니라 유다인을 전부 죽여야겠다”고 마음먹습니다.',721],
- ['i-scroll','사망의 조서','dark','절망','하만은 왕에게서 조서를 받아 냅니다. 아달월 13일에 유다인을 남녀노소 막론하고 다 죽이고 재산을 빼앗으라는 조서. 왕이 직접 인을 찍어 왕이라도 바꿀 수 없는 완벽한 함정이었습니다. 유다인은 살아 있지만 이미 죽은 목숨이었습니다.',784],
- ['i-crown','에스더의 결심','dark','두려움 속 결단','왕이 부르지 않았는데 나가면, 금홀을 내밀지 않는 한 왕비라도 죽습니다. 주저하는 에스더에게 모르드개가 조서 내용을 정확히 말해 줍니다. “한 명도 예외가 없으니 너도 결국 죽는다.” 에스더는 “죽으면 죽으리라” 하고 3일 금식 기도한 뒤 왕 앞에 나갑니다.',902],
- ['i-moon','잠 못 이룬 왕','bright','반전의 시작','그 사이 왕은 잠이 오지 않아 궁중 일기를 읽다가, 모르드개가 빅단과 데레스의 왕 암살 음모를 막았는데도 아무 상을 받지 못한 것을 알게 됩니다. 이를 계기로 모르드개가 등장합니다.',961],
- ['i-pen','두 번째 조서','bright','하나님의 길','유다인을 살릴 방법도 길도 없었습니다. 사망의 조서는 바꾸거나 취소할 수 없었기 때문입니다. 그러나 하나님의 지혜는 또 다른 조서를 썼습니다. 같은 아달월 13일, 유다인이 자기를 치려는 자들을 칠 수 있게 하는 조서였습니다.',1021],
- ['i-sun','완전한 반전','bright','생명 · 기쁨 · 평안','준마를 탄 역졸들이 두 번째 조서를 전하자, 유다인들은 사망에서 생명으로, 슬픔에서 기쁨으로, 두려움에서 평안으로 바뀌었습니다.',1052]
+/* decree experience */
+(()=>{const st=$('#stage'),svg=st.querySelector('svg'),steps=[...document.querySelectorAll('#exp .step')],nx=$('#eNext'),words=$('#words');
+ const labels=['취소해 보기 ✋','두 번째 조서 쓰기 ✍️','역졸 보내기 🐎','다 했어요 ✨'];let s=0,timers=[],raf=0;
+ const road=svg.querySelector('#road'),rider=svg.querySelector('#riderIn'),wins=[...svg.querySelectorAll('#towns > g')],L=road.getTotalLength();
+ function place(p){const pt=road.getPointAtLength(p*.9*L);rider.setAttribute('transform',`translate(${pt.x} ${pt.y}) scale(1.3)`)}
+ function ride(){const t0=performance.now(),D=3600;const lit=new Set();
+   (function f(now){const p=Math.min(1,(now-t0)/D);place(p);const x=road.getPointAtLength(p*.9*L).x+14;
+     wins.forEach((g,i)=>{const gx=g.transform.baseVal[0].matrix.e;if(x>=gx-6&&!lit.has(i)){lit.add(i);g.querySelectorAll('.win').forEach(w=>w.classList.add('on'));g.querySelector('.glow').classList.add('on')}});
+     if(p>.6)svg.classList.add('lit');if(p<1)raf=requestAnimationFrame(f);else{words.classList.add('flipped');nx.textContent='다 전해졌어요 ✨';steps[3].querySelector('b').textContent='생명의 조서가 전해졌어요'}})(t0)}
+ function render(){steps.forEach((el,i)=>el.classList.toggle('on',i===s));svg.classList.remove('s1','s2','s3');void svg.offsetWidth;if(s)svg.classList.add('s'+s);
+   nx.textContent=s===3?'역졸이 달려가는 중…':labels[s];nx.disabled=s===3;if(s===3)ride()}
+ nx.onclick=()=>{if(s<3){s++;render()}};
+ $('#eReset').onclick=()=>{cancelAnimationFrame(raf);s=0;steps[3].querySelector('b').textContent='역졸이 달려갑니다';svg.classList.remove('lit');words.classList.remove('flipped');svg.querySelectorAll('.win,.glow').forEach(w=>w.classList.remove('on'));place(0);render()};
+ place(0);render()})();
+
+/* stories */
+const STORIES=[
+ {g:0,ic:'ic-people',t:'유다인들',a:'아달월 13일, 남녀노소 다 죽이라는 왕의 조서. 왕도 바꿀 수 없는 완벽한 함정이었어요. 유다인들은 울고불고 슬퍼하며 금식하고 재를 무릅쓰고 통곡했습니다.',b:'모르드개의 두 번째 조서가 반포되자, 같은 형편 같은 사람들인데 “이제 우리 살았다. 이제 우리 평안이다. 우리 기쁨이다. 우리 감사하다. 우리 은혜다.”가 되었습니다.',v:'est 8:14',r:'에스더 8장 14절',t2:1620},
+ {g:0,ic:'ic-mat',t:'애니아',a:'구원받은 성도였지만 중풍병으로 8년을 누워 있었어요. “나는 구원은 받았지만 참 불행하다.” 기도해도 안 낫자 “하나님이 내 기도를 안 들어 주시는 모양이다, 나를 안 도우시는 모양이다” 하고 속았습니다.',b:'베드로가 말합니다. “일어나 네 자리를 정돈하라.” 예수님이 너를 고치셨으니 너는 중풍병자가 아니라 건강한 사람이라는 것입니다. “예수 안에서 너는 병자가 아니야. 예수 안에서 너는 온전한 사람이야.”',v:'act 9:34',r:'사도행전 9장 34절',t2:1805},
+ {g:1,ic:'ic-tent',t:'성막 앞의 구경꾼',a:'동명대학교 성막 전시회에서 부산의 약 1,600여 명을 모시고 복음을 전했어요. 밖에서 구경하면 흰 휘장만 둘러쳐 있어서, 안에 무엇이 있는지 전혀 볼 수 없습니다.',b:'문을 지나면 번제단, 물두멍, 떡상, 등대, 향단, 법궤. 하나하나에 예수님이 나타나 있어요. 신앙은 구경하는 게 아니라 실제로 마음과 삶 속에서 경험하는 것입니다.',v:'heb 5:13',r:'히브리서 5장 13절',t2:180},
+ {g:1,ic:'ic-cal',t:'열아홉 살의 깨달음',a:'“어릴 때부터 교회 다니면서 ‘주여 죄인입니다. 주여 연약합니다. 주여 부족합니다.’ 저를 바꾸고 고치려고 막 애를 써 왔는데 안 되는 거예요. 교회 가서 무릎만 꿇으면 제 마음에서 탄식이 나오는 거예요.”',b:'“19살 될 때까지 깨닫지를 못했던 거예요. 그때 <span class=\'nw\'>77년 5월</span> 첫째 주에, 이 성경 속에 또 다른 법이 있는데 … 하나님이 예수님으로 말미암아 주신 은혜의 법, 생명의 법, 성령의 법인 거예요.”',v:'rom 8:2',r:'로마서 8장 2절',t2:1440},
+ {g:1,ic:'ic-doc',t:'어떤 의사의 이야기',a:'“당뇨 걸려 가지고 병원에 가 보세요. 평생 죽을 때까지 당뇨 약 먹다가 죽습니다. … 암에 걸려 가지고 병원에 가 보세요. 평생 방사선 치료, 항암 치료 1차 2차 하다가 병 못 고칩니다.”',b:'“하나님이 우리에게 생명을 주실 때 그 생명이 병을 이길 수 있도록 해 주셨다. ‘다 나았다고 해라. 믿어라. 건강하다고 믿어라.’” 병원 가지 말라는 게 아니라, 신앙은 마음으로 이루어지는 것이라는 이야기예요.',v:'isa 53:5',r:'이사야 53장 5절',t2:1263},
+ {g:1,ic:'ic-hosp',t:'암 병동에서',a:'암이라는 말을 듣는 순간 마음은 바로 죽음까지 갑니다. 삼성병원 암 병동에 가 보면 병 때문만이 아니라 마음이 다 죽어서 얼굴 밝은 사람이 아무도 없습니다. “이런 힘든 분에게 내가 무슨 이야기를 해야 되냐.”',b:'“내가 이분을 만나는 것은 아무 의미가 없다. 내 마음 안에 예수님이 살아 계시기 때문에 내가 예수님으로 이분을 만나는 거다.” “예수님 안에는 죄인만 없는 게 아니고 암 환자가 없어요. 건강한 사람밖에 없어요.”',v:'isa 53:4',r:'이사야 53장 4절',t2:1952},
+ {g:1,ic:'ic-whole',t:'심홍섭 목사님',a:'20년 알코올 중독자. “온전한데 내가 이렇게 살아? 온전한데 내가 이래 술에서 못 벗어나 가지고 병원을 다니고 하루에 소주를 열 병씩 마시고.” 자기 모습은 아무리 봐도 온전치 않았습니다.',b:'히브리서 10장 14절, “자네 온전한 사람이야.” “말씀이 온전하다면 온전한 거다. 그거예요. 예수님이 나를 낫게 하셨다면 나는 건강한 사람이다.”',v:'heb 10:14',r:'히브리서 10장 14절',t2:3542},
+ {g:1,ic:'ic-coin',t:'“자네는 부유한 사람이야”',a:'“저는 정말 어려서부터 가난한 사람이고, 돈 벌 능력도 없고 돈 벌 재주도 없고. … 크리스마스 때 컴퓨터로 추첨해서 맥북도 주고 하잖아요. 이 교회 안에서 몇십 년 동안 한 번도 당첨된 적이 없어요.”',b:'“근데 목사님이 제게 가르쳐 주신 것은 ‘자네는 부유한 사람이야.’” 예수 안에서 나는 가난한 사람이 아니라 모든 것을 가진 자입니다.',v:'heb 11:1',r:'히브리서 11장 1절',t2:3000},
+ {g:1,ic:'ic-storm',t:'다 망했다고 생각했을 때',a:'“저도 여러분하고 똑같아요. 여러분보다 못해요, 정말. 근데 제가 다 망했다, 그렇게 생각했어요. … 저는 모든 걸 잃어버렸다고, 나에게는 고통밖에 없다고 생각을 했습니다.”',b:'“네가 볼 때 너 망했는지 몰라도 예수님은 망할 수 없는 분이다. 너는 다 실패했다. 그렇지만 예수님은 실패할 수 없는 분이다. 너는 가난하지만 예수 안에서 너는 모든 것을 가진 자다.”',v:'rom 8:39',r:'로마서 8장 39절',t2:3210},
+ {g:1,ic:'ic-forum',t:'비즈니스 포럼에서',solo:'“어저께 우리 비즈니스 포럼을 참석했습니다. … 4시에 시작하면 6시는 마쳐야 되는데 5시 40분에 저를 불러내면서 ‘지금 이 시간 가장 중요한 시간입니다.’ 그래서 제가 한마디 했어요. 제일 중요한 시간이라 해 놓고는 시간 제일 조금밖에 안 준다고. … 저는 대전에 와서 살면서 어떤 생각으로 사느냐면, <b>하나님이 예수 안에서 나를 많은 사람을 부유하게 하는 자로 살게 하셨다.</b> 다른 건 몰라요. 그 마음 가지고 사는 거예요.”',t2:2403},
+ {g:1,ic:'ic-sprout',t:'청년, 다음 세대',solo:'“저는 특히 청년들이 관심이 많아요. 그렇다고 실버 관심 없다는 이야기 아니에요. 앞으로 우리 청년들이 우리 교회를 이끌어 갈 다음 세대인데, 하나님이 이 사람들을 복되고 은혜롭고 기쁘고 감사하게 살 수 있도록 준비를 다 해 놓고 길을 열어 가시는 거예요. 목사님이 우리 IYF 출신들이 다음 세대를 이끌어 가는 지도자가 되고 리더가 된다고 하셨다면, 하나님이 이 사람들을 어떻게 그렇게 만들어 가실까? 저는 그거 생각하며 매일같이 꿈같은 시간을 보내는 거예요.”',t2:2492}
 ];
-(()=>{const sb=$('#steps'),sg=$('#stage');sb.innerHTML=ST.map((s,i)=>`<button class="${s[2]}" data-i="${i}"><span class="c">${ICON(s[0])}</span>${s[1]}</button>`).join('');
- function sel(k){[...sb.children].forEach((b,j)=>{b.classList.toggle('on',j===k);b.classList.toggle('past',j<k)});const s=ST[k];sg.className='stage '+s[2];
-  sg.innerHTML=`<span class="mood">${ICON(s[2]==='dark'?'i-moon':'i-sun')}${s[3]}</span><h5>${k+1}. ${s[1]}</h5><p>${s[4]}</p><div class="bar"><button class="vt" data-t="${s[5]}"></button><span style="display:flex;gap:.4rem"><button class="btn ghost" id="stP" ${k?'':'disabled'}>이전</button><button class="btn" id="stN" ${k<ST.length-1?'':'disabled'}>다음 장면</button></span></div>`;
-  sg.style.animation='none';sg.offsetHeight;sg.style.animation='fade .4s';bind(sg);$('#stP').onclick=()=>sel(k-1);$('#stN').onclick=()=>sel(k+1)}
- [...sb.children].forEach((b,i)=>b.onclick=()=>sel(i));sel(0)})();
+(()=>{const tabs=$('#stabs'),box=$('#stories'),gb=[...document.querySelectorAll('#sgroup button')];let g=0;
+ STORIES.forEach((s,i)=>{const b=document.createElement('button');b.role='tab';b.dataset.i=i;b.innerHTML=`<svg aria-hidden="true"><use href="#${s.ic}"/></svg>${s.t}`;b.onclick=()=>sel(i);tabs.appendChild(b);
+  const a=document.createElement('article');a.className='card story'+(s.solo?' solo':'');
+  a.innerHTML=`<div class="top"><h3><svg aria-hidden="true"><use href="#${s.ic}"/></svg>${s.t}</h3>${VL(s.t2)}</div>`+(s.solo?`<div class="say">${s.solo}</div>`:`<div class="side a"><small>하만의 조서로 볼 때</small>${s.a}</div><div class="side b"><small>두 번째 조서로 볼 때</small>${s.b}</div><blockquote class="verse-in">${V[s.v]}<cite>${s.r} (개역개정)</cite></blockquote>`);box.appendChild(a)});
+ function sel(i){[...tabs.children].forEach((b,j)=>b.classList.toggle('on',i===j));[...box.children].forEach((a,j)=>a.classList.toggle('on',i===j))}
+ function grp(k){g=k;gb.forEach((b,j)=>b.classList.toggle('on',j===k));let first=-1;[...tabs.children].forEach((b,j)=>{const show=STORIES[j].g===k;b.style.display=show?'':'none';if(show&&first<0)first=j});tabs.scrollLeft=0;sel(first)}
+ gb.forEach((b,j)=>b.onclick=()=>grp(j));grp(0)})();
 
-/* decree */
-(()=>{const d=$('#dec'),t=$('#toast'),c=$('#dCancel'),is=$('#dIssue');
- c.onclick=()=>{const s=$('#sHaman');s.classList.remove('shake');s.offsetWidth;s.classList.add('shake');t.innerHTML='취소할 수 없습니다. “왕의 이름을 쓰고 왕의 반지로 인친 조서는 누구든지 철회할 수 없음이니라” (에 8:8)';t.classList.add('show');is.disabled=false};
- is.onclick=()=>{is.disabled=true;c.disabled=true;is.textContent='반포 완료';t.classList.remove('show');d.classList.add('run');setTimeout(()=>d.classList.add('issued'),900)};
- $('#dReset').onclick=()=>{d.classList.remove('run','issued');c.disabled=false;is.disabled=true;is.textContent='두 번째 조서 반포하기';t.classList.remove('show')}})();
-
-/* ends flip */
-document.querySelectorAll('#ends .fw').forEach(f=>f.onclick=()=>f.classList.toggle('on'));
-
-/* lens */
-const LN=[
- ['애니아 · 중풍병 8년','나는 구원은 받았지만 참 불행하다. 왜 이런 몹쓸 병에 걸렸을까.','너는 중풍병자가 아니야. 예수님이 너를 고치셨으니 너는 건강한 사람이야.',1865],
- ['암이 있는 사람','암이 있으니까 나는 암 환자다.','암이 있지만 예수님 안에 있기 때문에 나는 건강한 사람이다.',2314],
- ['아는 것 없는 나','잘 모르고, 아는 게 없다.','하나님이 예수 안에서 나를 많은 사람을 부유하게 하는 자로 살게 하셨다.',2433]
+/* turn slider */
+const TURN=[
+ {h:'사망의 조서 앞에서',p:'아달월 13일이면 남녀노소 다 죽는다는 조서. 살아 있지만 이미 죽은 목숨이었어요. “아, 우리는 이제 죽었다. 우리 이제 망했다. 다 끝났다. 포로로 잡혀 와 이제 겨우 먹고 살 만하게 터전을 잡았는데 우리 다 죽는단 말이냐.”',v:'est 3:13',r:'에스더 3장 13절'},
+ {h:'죽으면 죽으리라',p:'왕이 부르지 않았는데 나가면 왕비라도 죽습니다. 에스더는 3일 금식하고 왕 앞에 나갑니다. 인간의 길은 끝났지만, 하나님은 끝나지 않으셨어요. 형편은 아직 그대로입니다.',v:'est 4:16',r:'에스더 4장 16절'},
+ {h:'두 번째 조서를 받고',p:'벽에 붙은 사망의 조서도, 집도, 아달월 13일도 그대로예요. 그런데 두 번째 조서를 손에 든 사람들은 “이제 우리 살았다. 평안이다. 기쁨이다. 감사하다. 은혜다.” 사망에서 생명으로, 슬픔에서 기쁨으로 바뀌었습니다.',v:'rom 8:2',r:'로마서 8장 2절',punch:'형편이 바뀐 게 아니라, 붙든 조서가 바뀌었습니다.'}
 ];
-(()=>{const box=$('#lenses'),sw=$('#lsw');let m=0;
- function draw(){box.classList.toggle('j',m===1);sw.classList.toggle('j',m===1);sw.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.m===m));
-  box.innerHTML=LN.map(x=>`<div class="lc"><span class="who">${x[0]}</span><p class="say">“${m?x[2]:x[1]}”</p><button class="vt" data-t="${x[3]}"></button></div>`).join('');bind(box)}
- sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{m=+b.dataset.m;draw()});draw()})();
+(()=>{const r=$('#turnR'),t=$('#turnT'),$$=id=>document.getElementById(id);
+ function draw(){const k=+r.value,x=TURN[k];
+  $$('f0').style.opacity=k===0?1:0;$$('f1').style.opacity=k===1?1:0;$$('f2').style.opacity=k===2?1:0;
+  $$('w1').style.opacity=k===1?1:0;$$('w2').style.opacity=k===2?1:0;$$('sunw').style.opacity=k===2?1:0;$$('cdl').style.opacity=k===1?1:0;
+  $$('wallD').style.opacity=k===2?.5:1;$$('beam').style.opacity=k===2?.45:0;document.querySelectorAll('.ticks span').forEach((s,j)=>s.classList.toggle('on',j===k));$$('dim').style.opacity=k===0?.22:k===1?.1:0;
+  t.innerHTML=`<h3>${x.h}</h3><p>${x.p}</p><blockquote class="verse-in">${V[x.v]}<cite>${x.r} (개역개정)</cite></blockquote><div class="punch ${x.punch?'show':''}">${x.punch||''}</div>`}
+ r.oninput=draw;draw()})();
 
-/* exchange */
-(()=>{const pairs=[['슬픔','기쁨'],['고통','평안'],['저주','축복']];const J=$('#xJ'),U=$('#xU'),x=$('#xch'),btn=$('#xBtn');let done=false;
- function draw(){J.innerHTML=pairs.map(p=>`<span class="xi ${done?'bad':'good'}">${done?p[0]:p[1]}</span>`).join('');U.innerHTML=pairs.map(p=>`<span class="xi ${done?'good':'bad'}">${done?p[1]:p[0]}</span>`).join('')}
- btn.onclick=()=>{const items=[...x.querySelectorAll('.xi')],dx=U.getBoundingClientRect().left-J.getBoundingClientRect().left;
-  items.forEach((el,i)=>{el.style.transform=`translateX(${i<3?dx:-dx}px)`});x.classList.add('done');
-  setTimeout(()=>{done=!done;draw();btn.textContent=done?'처음으로':'바꾸기';x.classList.remove('done')},900)};draw()})();
+/* mindmap */
+(()=>{$('#mmRoot').innerHTML=`<svg viewBox="0 0 64 64" width="20" height="20"><use href="#sealG"/></svg>${MM.name}`;
+ $('#mmCols').innerHTML=MM.children.map((b,i)=>`<div class="mm-b c${i}"><h4><em>${i+1}</em>${b.name}</h4>${(b.children||[]).map(n=>`<div class="mm-n"><button><span class="ar">›</span><span>${n.name}</span></button>${n.children?`<ul>${n.children.map(l=>`<li>${l.name}${l.children?' — '+l.children.map(z=>z.name).join(', '):''}</li>`).join('')}</ul>`:''}</div>`).join('')}</div>`).join('');
+ document.querySelectorAll('.mm-n>button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+ let all=false;$('#mmAll').onclick=e=>{all=!all;document.querySelectorAll('.mm-n').forEach(n=>n.classList.toggle('open',all));e.target.textContent=all?'모두 접기':'모두 펼치기'}})();
 
-/* choice */
-const CH=[
- ['암이 있을 때','암이 있으니까 나는 암 환자로 산다','암이 있지만 예수님 안에서 나는 건강하다, 다 나았다고 믿고 산다','암 환자로 살면 모든 불행, 모든 고통, 모든 슬픔, 사망까지 다 연결됩니다. 예수님 안에서는 암 환자가 아니라 건강한 사람입니다.',2973],
- ['죄를 지었을 때','죄를 지었으니 죄인으로 살다가 죽는다','죄를 지었지만 그 죄도 예수님이 다 짊어지셨기에, 예수 안에서 의인이 되어 살다가 천국 간다','예수 안에 있는 자에게는 결코 정죄함이 없습니다. 그 죄도 예수님이 다 짊어지셨습니다.',2995],
- ['가진 것이 없을 때','나는 가난한 사람이다','예수 안에서 나는 부유한 사람, 모든 것을 가진 자다','“자네는 부유한 사람이야.” 너는 가난하지만 예수 안에서 너는 모든 것을 가진 자입니다.',3092]
-];
-(()=>{const box=$('#choice');box.innerHTML=CH.map((c,i)=>`<div class="cq"><h5>${i+1}. ${c[0]}</h5><div class="opts"><button data-v="0">${c[1]}</button><button data-v="1">${c[2]}</button></div><div class="ans">${c[3]} <button class="vt" data-t="${c[4]}"></button></div></div>`).join('');bind(box);
- box.querySelectorAll('.cq').forEach(q=>q.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{q.querySelectorAll('.opts button').forEach(o=>{o.classList.toggle('pick',o===b);o.classList.toggle('dim',o!==b)});q.querySelector('.ans').classList.add('show')}))})();
+/* verse cards */
+const VC=[['est 8:8','에스더 8장 8절','철회할 수 없는 조서','왕의 반지로 인친 조서는 누구도 되돌릴 수 없어요.'],['rom 8:2','로마서 8장 2절','두 번째 조서','생명의 성령의 법이 죄와 사망의 법에서 나를 해방했어요.'],['rom 8:1','로마서 8장 1절','정죄함이 없다','예수 안에 있는 사람은 어떤 경우에도 죄로 정할 수 없어요.'],['isa 53:4','이사야 53장 4절','대신 지신 예수님','슬픔은 예수님의 것, 기쁨은 우리의 것이 되었어요.'],['act 9:34','사도행전 9장 34절','일어나 자리를 정돈하라','예수 안에서 너는 병자가 아니라 건강한 사람이야.'],['heb 11:1','히브리서 11장 1절','믿음은 실상','내 눈에 보이는 것보다 말씀이 실상이에요.'],['heb 10:14','히브리서 10장 14절','영원히 온전하게','말씀이 온전하다면 온전한 거예요.'],['rom 8:39','로마서 8장 39절','끊을 수 없는 사랑','어떤 형편도 예수 안의 사랑에서 나를 끊지 못해요.']];
+$('#verses').innerHTML=VC.map(c=>`<div class="flip reveal" tabindex="0" role="button" aria-label="${c[1]} 카드 뒤집기"><div class="in"><div class="f"><span class="ref">${c[1]}</span><h4>${c[2]}</h4><p>${c[3]}</p><span class="tap">눌러서 말씀 보기 ↻</span></div><div class="b"><p>${V[c[0]]}</p><span class="ref">${c[1]} · 개역개정</span></div></div></div>`).join('');
+document.querySelectorAll('.flip').forEach(f=>{io.observe(f);if(location.hash==='#all')f.classList.add('in');f.onclick=()=>f.classList.toggle('on');f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f.classList.toggle('on')}}});
+
+/* check */
+const CK=[['실수했을 때','또 이랬네. 나는 원래 이런 사람이야.','그 실수도 예수님이 지셨어. 예수 안에서 나는 의롭다.'],['아프거나 힘든 일이 생기면','왜 하필 나한테 이런 일이 생기지?','이 일로 하나님은 나에게 무엇을 경험하게 하실까?'],['기도해도 안 바뀔 때','하나님이 나를 안 도우시나 봐.','말씀은 뭐라고 하시는지 다시 펴 본다.'],['친구와 비교될 때','나는 가진 것도 잘하는 것도 없어.','예수 안에서 나는 모든 것을 가진 사람이다.'],['시험·진로가 막막할 때','이제 다 끝났다.','내 길이 끝나도 하나님은 끝나지 않으셨다.'],['예배·말씀 시간에','구경하듯 듣고 넘긴다.','내 이야기로 받아 경험해 본다.']];
+(()=>{const box=$('#qlist'),ans=Array(CK.length).fill(null);
+ box.innerHTML=CK.map((c,i)=>`<div class="qrow"><p>${i+1}. ${c[0]}</p><div class="seg"><button class="a" data-i="${i}">“${c[1]}”</button><button class="b" data-i="${i}">“${c[2]}”</button></div></div>`).join('');
+ box.querySelectorAll('.seg button').forEach(b=>{b.removeAttribute('data-v');b.onclick=()=>{const i=+b.dataset.i;ans[i]=b.classList.contains('b')?1:0;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));upd()}});
+ function upd(){const n=ans.filter(x=>x!==null).length,y=ans.filter(x=>x===1).length;$('#garc').style.strokeDashoffset=314-314*(n?y/CK.length:0);$('#gpct').textContent=`${y} / ${CK.length}`;$('#gseal').style.opacity=.25+.75*(y/CK.length);
+  let t='하나씩 골라 보세요',d=`${CK.length-n}개 남았어요.`;
+  if(n===CK.length){if(y>=5){t='두 번째 조서를 붙들고 있어요';d='형편보다 말씀을 보고 있네요. 오늘도 예수 안의 나로 살아 봐요.'}else if(y>=3){t='두 조서 사이에서 오가고 있어요';d='누구나 그래요. 하만의 조서 쪽을 고른 상황에서 두 번째 조서는 뭐라고 하는지 말씀 카드를 다시 펴 보세요.'}else{t='하만의 조서가 크게 들리고 있어요';d='괜찮아요. 유다인들도 처음엔 그랬어요. 두 번째 조서는 이미 반포되었습니다. 이야기 탭의 애니아를 다시 읽어 보세요.'}}
+  $('#gtitle').textContent=t;$('#gdesc').textContent=d}})();
 
 /* quiz */
 const QTS=[784,1021,1080,1131,122,1805,1682,2791,3360,1682];
@@ -791,7 +829,7 @@ const QTS=[784,1021,1080,1131,122,1805,1682,2791,3360,1682];
  const norm=s=>(s||'').replace(/[\s.·,'"“”‘’!?]/g,'');
  qs.forEach((q,n)=>{if(q.answerOptions){const a=q.answerOptions;for(let k=a.length-1;k>0;k--){const j=(n*7+k*3)%(k+1);[a[k],a[j]]=[a[j],a[k]]}}});
  function draw(){if(i>=qs.length)return end();const q=qs[i];let body='';
-  if(q.answerOptions)body=`<div class="opts2">${q.answerOptions.map((o,k)=>`<button class="opt" data-k="${'ABCDEFG'[k]}" data-i="${k}">${o.text}<span class="why" hidden>${o.rationale||''}</span></button>`).join('')}</div>`;
+  if(q.answerOptions)body=`<div class="opts">${q.answerOptions.map((o,k)=>`<button class="opt" data-k="${'ABCDEFG'[k]}" data-i="${k}">${o.text}<span class="why" hidden>${o.rationale||''}</span></button>`).join('')}</div>`;
   else if(q.type==='fill_in_the_blank')body=`<input class="qin" id="qa" placeholder="빈칸에 들어갈 말을 적어 보세요" autocomplete="off">`;
   else body=`<textarea class="qin" id="qa" placeholder="내 생각을 짧게 적어 보세요"></textarea>`;
   box.innerHTML=`<div class="qtop"><div class="qbar"><i style="width:${i/qs.length*100}%"></i></div><span class="qnum">${i+1} / ${qs.length}</span></div><span class="qtype">${TY[q.type]||'문제'}</span><div class="qq">${q.question}</div>${body}<div class="hint" id="hint">${q.hint||''}</div><div class="fb" id="fb"></div><div class="qctrl"><div class="l"><button class="btn ghost" id="hb">힌트</button>${i>0?'<button class="btn ghost" id="pb">이전</button>':''}</div><div class="l"><button class="btn" id="cb">${q.type==='short_answer'?'예시 답안 보기':'정답 확인'}</button><button class="btn" id="nb" hidden>${i===qs.length-1?'결과 보기':'다음'}</button></div></div>`;
@@ -799,7 +837,7 @@ const QTS=[784,1021,1080,1131,122,1805,1682,2791,3360,1682];
   box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const k=+b.dataset.i;if(multi){sel.has(k)?sel.delete(k):sel.add(k);b.classList.toggle('sel')}else{sel.clear();sel.add(k);box.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}});
   $('#hb').onclick=()=>$('#hint').classList.toggle('show');const pb=$('#pb');if(pb)pb.onclick=()=>{i--;draw()};
   const fb=$('#fb'),cb=$('#cb'),nb=$('#nb');nb.onclick=()=>{i++;draw();$('#quiz').scrollIntoView({behavior:'smooth'})};
-  const tsb=`<div><button class="vt" data-t="${QTS[i]}"></button></div>`;
+  const tsb=`<div>${VL(QTS[i])}</div>`;
   cb.onclick=()=>{let ok=null;
    if(q.answerOptions){if(!sel.size){fb.className='fb info show';fb.textContent='먼저 답을 골라 주세요.';return}
     const correct=new Set(q.answerOptions.map((o,k)=>o.isCorrect?k:-1).filter(k=>k>=0));ok=sel.size===correct.size&&[...sel].every(k=>correct.has(k));
@@ -809,7 +847,7 @@ const QTS=[784,1021,1080,1131,122,1805,1682,2791,3360,1682];
     const acc=[q.bestAnswer,...(q.acceptableAnswers||[])].map(norm);ok=acc.some(a=>a&&v===a);
     fb.className='fb show '+(ok?'good':'bad');fb.innerHTML=`<b>${ok?'정답이에요!':'정답은 “'+q.bestAnswer+'”이에요.'}</b><br>${q.rationale||''}`+tsb}
    else{const g=q.grading||{};fb.className='fb show info';fb.innerHTML=`<b>예시 답안</b><br>${g.modelAnswer||''}${g.requiredAttributes?'<br><br><b>이런 내용이 들어가면 좋아요</b><ul>'+g.requiredAttributes.map(x=>'<li>'+x+'</li>').join('')+'</ul>':''}`+tsb}
-   bind(fb);if(!answered[i]&&ok)score++;answered[i]=true;cb.hidden=true;nb.hidden=false}}
+   if(!answered[i]&&ok)score++;answered[i]=true;cb.hidden=true;nb.hidden=false}}
  function end(){const graded=qs.filter(q=>q.type!=='short_answer').length;const msg=score>=graded-1?'두 번째 조서를 꼭 붙든 사람!':score>=graded/2?'잘했어요! 한 번 더 보면 완벽해요':'괜찮아요. 위로 올라가 다시 살펴봐요';
   box.innerHTML=`<div class="result"><div class="big">${score} / ${graded}</div><p style="font-weight:700;font-size:1.1rem;margin:.4rem 0">${msg}</p><p style="color:var(--ink2);font-size:.9rem">채점 문제 ${graded}개 중 ${score}개 정답 · 서술형 ${qs.length-graded}문제는 예시 답안과 비교해 보세요.</p><div style="margin-top:1.2rem"><button class="btn" id="rb">다시 풀기</button></div></div>`;
   $('#rb').onclick=()=>{i=0;score=0;answered.fill(false);draw()}}
@@ -818,9 +856,7 @@ const QTS=[784,1021,1080,1131,122,1805,1682,2791,3360,1682];
 /* pledge */
 $('#pMake').onclick=()=>{const o=$('#pOld').value.trim(),n=$('#pNew').value.trim(),w=$('#pName').value.trim(),s=$('#pScroll');
  $('#pOldT').textContent=o||'나는 늘 부족한 사람이다';$('#pNewT').textContent='예수 안에서 나는 '+(n||'결코 정죄함이 없는 사람이다.').replace(/^예수 안에서 나는\s*/,'');
- $('#pWho').textContent=(w?w+' · ':'')+'왕의 이름으로 반포함';s.classList.remove('stamped');s.offsetWidth;s.classList.add('stamped')};
-
-bind();
+ $('#pWho').textContent=(w?w+' · ':'')+'왕의 이름으로 반포함';s.classList.remove('stamped');void s.offsetWidth;s.classList.add('stamped')};
 </script>
 </body>
 </html>
